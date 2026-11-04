@@ -19,7 +19,7 @@ PYTHONPATH=src python3.12 -m unittest discover -s tests/regression
 PYTHONPATH=src python3.12 scripts/verify.py
 PYTHONPATH=src python3.12 scripts/replay.py main-v1
 PYTHONPATH=src python3.12 scripts/analyze.py main-v1 --check
-PYTHONPATH=src python3.12 scripts/source_export_v3.py --python /opt/homebrew/bin/python3.11
+PYTHONPATH=src python3.12 scripts/source_export_v3.py --python python3.11
 git diff --check
 ```
 

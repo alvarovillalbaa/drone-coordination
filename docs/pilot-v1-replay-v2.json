@@ -1,0 +1,12 @@
+{
+  "fresh_timing_replication": false,
+  "latency_input_sha256": "c5a2445aded2a4ee158d27e5c9191646615186f9c9a127856524c999959de693",
+  "numeric_comparison": "Discrete exact; 2e-11 absolute + relative floats",
+  "outcome_sha256": "7aa2bbf108181f85cb8c73f05787965da30fd26cc3c889b5b0d51d2adb9e5d2e",
+  "proof": "All assignments, trajectories, events and metrics recomputed under the original measured latency input; no outcome copy-through.",
+  "protocol": "ae04-replay-v2",
+  "scheduled_slots_recomputed": 48,
+  "source_binding": "original freeze.json validated",
+  "stage": "pilot-v1",
+  "status": "PASS"
+}

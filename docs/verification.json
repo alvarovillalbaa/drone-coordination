@@ -1,0 +1,44 @@
+{
+  "FND01_validator_revision": "0060f9af3a4158136b546f2b8ca195c49182d498",
+  "checks": {
+    "FND01_envelopes": 13,
+    "FND01_tamper_rejections": 3,
+    "chart_xml": "PASS",
+    "copied_ZIP_sources": "byte-identical",
+    "git_diff_check": "PASS",
+    "independent_representative_vehicle_intervals": 220800,
+    "main_execution_failures": 0,
+    "main_recomputed_slots": 480,
+    "main_scheduled_slots": 480,
+    "pilot_recomputed_slots": 48,
+    "replay_regression_tests": 2,
+    "source_syntax": "PASS",
+    "unit_tests": 16
+  },
+  "not_verified": [
+    "fresh installation",
+    "fresh timing replication",
+    "hosted CI",
+    "LLM usefulness",
+    "independent flight-model validation",
+    "physical/product qualification"
+  ],
+  "publication": "Pending exact-head PR integration",
+  "requirements": {
+    "G0-G5": "PASS computational evidence; human scientific review deferred by explicit user instruction",
+    "R1": "PASS trace replay under complete frozen inputs including measured latency; fresh timing is separate",
+    "R2": "PASS contract rejection and auditable accepted plans",
+    "R3": "PASS three tuned classical and one learned candidate",
+    "R4": "PASS all four sizes, separate 2/8 acceleration fidelity",
+    "R5": "PASS defined denominators, map uncertainty, censoring, failures",
+    "R6": "PASS negative/insufficient findings retained",
+    "T1-T5": "PASS computational deliverables; see docs/acceptance.md"
+  },
+  "source_export_proof": {
+    "path": "docs/source-export-v3.json",
+    "sha256": "331859f2076a07e19ce69f7ad5a6e14411e88b869b7ba7bcc58a72a7b9ba150e",
+    "source_revision": "baae9ba56f30f1966df57daa103e6eb91ccab336"
+  },
+  "source_scope": "All frozen scientific files unchanged from successful export; subsequent changes only evidence and documentation.",
+  "spec": "AE-04"
+}

@@ -1,0 +1,24 @@
+{
+  "acceptance_map": "docs/acceptance.md",
+  "development_delivery": "verified_ready_for_integration",
+  "empirical_validation": false,
+  "fresh_installation": false,
+  "fresh_timing_replication": false,
+  "hosted_ci": false,
+  "human_research_review": "deferred_by_user",
+  "physical_or_product_qualification": false,
+  "pr_url": "https://github.com/alvarovillalbaa/drone-coordination/pull/1",
+  "replay_protocol": "ae04-replay-v2",
+  "repository": "alvarovillalbaa/drone-coordination",
+  "required_remaining_development_actions": [
+    "Verify exact PR head, merge and verify remote tree"
+  ],
+  "source_export": "docs/source-export-v3.json",
+  "source_export_protocol": "ae04-source-export-v3",
+  "spec": "AE-04",
+  "study": "main-v1",
+  "thesis": "reports/thesis.md",
+  "verification": "docs/verification.json",
+  "version": "0.1.0",
+  "visibility": "private"
+}

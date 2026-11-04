@@ -21,7 +21,7 @@
         "tests/regression"
       ],
       "exit_code": 1,
-      "stderr_tail": " (most recent call last):\n  File \"/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/unittest/loader.py\", line 419, in _find_test_path\n    module = self._get_module_from_name(name)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/unittest/loader.py\", line 362, in _get_module_from_name\n    __import__(name)\n  File \"/private/var/folders/km/3jyzf1ld1qldxnwks1mv2skr0000gn/T/ae04-replay-v2-uj90fnxt/source/tests/regression/test_replay_clock.py\", line 7, in <module>\n    from unittest.mock import patch\n  File \"/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/unittest/mock.py\", line 26, in <module>\n    import asyncio\n  File \"/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/__init__.py\", line 8, in <module>\n    from .base_events import *\n  File \"/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/base_events.py\", line 35, in <module>\n    import ssl\n  File \"/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/ssl.py\", line 1006, in <module>\n    class SSLSocket(socket):\nTypeError: function() argument 'code' must be code, not str\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (errors=1)\n",
+      "stderr_tail": " (most recent call last):\n  File \"<python-stdlib>/unittest/loader.py\", line 419, in _find_test_path\n    module = self._get_module_from_name(name)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<python-stdlib>/unittest/loader.py\", line 362, in _get_module_from_name\n    __import__(name)\n  File \"<source-export>/tests/regression/test_replay_clock.py\", line 7, in <module>\n    from unittest.mock import patch\n  File \"<python-stdlib>/unittest/mock.py\", line 26, in <module>\n    import asyncio\n  File \"<python-stdlib>/asyncio/__init__.py\", line 8, in <module>\n    from .base_events import *\n  File \"<python-stdlib>/asyncio/base_events.py\", line 35, in <module>\n    import ssl\n  File \"<python-stdlib>/ssl.py\", line 1006, in <module>\n    class SSLSocket(socket):\nTypeError: function() argument 'code' must be code, not str\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (errors=1)\n",
       "stdout_tail": ""
     }
   ],
@@ -29,6 +29,7 @@
   "fresh_installation": false,
   "fresh_timing_replication": false,
   "network": "socket creation and DNS denied",
+  "path_redaction": "Machine-specific traceback directories redacted; exception and source filenames preserved.",
   "physical_validation": false,
   "protocol": "ae04-replay-v2",
   "python": "Python 3.11.16",

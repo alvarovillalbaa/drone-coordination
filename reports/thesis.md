@@ -139,3 +139,8 @@ both the ≤2 s and >2 s outcomes and restoration of the normal clock afterwards
 The failed export and direct clock diagnosis are preserved in `docs/`.
 This is deterministic trace replay under complete frozen inputs; it is not
 independent timing replication, nor a fresh measurement of latency on Python 3.11.
+The first revised export also exposed a harness-only issue: replacing the socket
+class with a function prevented the standard-library SSL import used by mock
+regression tests. Export v3 preserves the socket type while denying construction,
+checks that denial explicitly and retains the failed v2 receipt. No simulation,
+timeout threshold, outcome or numeric comparison was changed by that correction.
