@@ -1,0 +1,25 @@
+{
+  "zip": "eng-research-specs-2026-10-28.zip",
+  "copied_sources": [
+    {
+      "source": "eng-research-specs-2026-10-28/01-research-method.md",
+      "sha256": "4b81599ed7548e9200e8efd3319737c00a8a6ad8f9478b28cfb0787c1cd59d8e",
+      "exact_bytes": true
+    },
+    {
+      "source": "eng-research-specs-2026-10-28/02-interface-contracts.md",
+      "sha256": "0f63455ea2dc622dcb3ea37f90b3dc419acb79120f09c9a920577dc908d68499",
+      "exact_bytes": true
+    },
+    {
+      "source": "eng-research-specs-2026-10-28/03-execution-plan.md",
+      "sha256": "53847ec5dfab0ce285f18b45ec6d4ddf0dfa150ff4a448a9abf910d7a1d08945",
+      "exact_bytes": true
+    },
+    {
+      "source": "eng-research-specs-2026-10-28/specs/aerospace/AE-04-drone-coordination.md",
+      "sha256": "8ad0a33942c3418246d14860c1a9d754ef726f4f101843a69a542cfecefac094",
+      "exact_bytes": true
+    }
+  ]
+}

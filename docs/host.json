@@ -1,0 +1,12 @@
+{
+  "computer": "MacBook Pro",
+  "model": "Mac14,7",
+  "chip": "Apple M2",
+  "processor_layout": "8 cores: 4 performance, 4 efficiency",
+  "memory": "8 GB",
+  "os": "macOS 26.5.2 arm64",
+  "primary_python": "3.12.14",
+  "source": "system_profiler SPHardwareDataType, selected non-identifying fields only; platform module runtime receipt",
+  "timing_limits": "Reference serial Python allocator on a shared host; no isolated CPU, distributed hardware, real link or operational latency claim.",
+  "storage_preflight": {"free_gib": 23.5, "required_with_reserve_gib": 34.0, "new_installation": false}
+}
