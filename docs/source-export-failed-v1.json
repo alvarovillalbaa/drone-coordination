@@ -1,0 +1,12 @@
+{
+  "status": "FAIL",
+  "source_revision": "8f145bd782afd3f806a4c36b13b8b73f2f982c24",
+  "second_interpreter": "CPython 3.11",
+  "network": "socket creation and DNS denied",
+  "passed": ["16 unit tests", "offline CLI fixture"],
+  "failed_command": "scripts/study.py replay pilot-v1",
+  "mismatch": "root[28].result.events length",
+  "reason": "The original replay recomputed host latency and used it for timeout decisions. Host performance is not a seeded simulator variable.",
+  "disposition": "Preserve all original protocols, source bindings, outcomes and timings. Add a separately versioned replay protocol using the measured latency tape, with timing digests verified and all assignments/state/events recomputed. Fresh-compute replication remains distinct.",
+  "temporary_export": "removed by task-owned TemporaryDirectory on failure"
+}

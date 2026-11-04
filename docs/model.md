@@ -92,3 +92,13 @@ minimum among broad-phase candidates; null means none were within that search,
 not infinite physical separation. Pair-step counts are not unique accidents.
 All simulated vehicles remain obstacles after stopping. These are hypothetical
 synthetic experiments, without empirical calibration or flight qualification.
+
+Replay v2 treats original host planning latencies as measured exogenous inputs,
+just like communication fault observations. It substitutes the simulation's
+clock reference only during replay, checks its digest, consumes every clock
+sample and recomputes every decision and state. This preserves actual timeout
+outcomes. It never copies an expected assignment/result into the simulator or
+raises a live deadline. Fresh-clock execution can produce different timeout
+outcomes on another interpreter/host; the failed first export is preserved.
+Deterministic baseline assignment and aggregate trace replay are established
+under identical complete inputs, not a promise of identical future host timing.

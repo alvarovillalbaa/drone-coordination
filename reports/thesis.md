@@ -126,3 +126,16 @@ authorized. Model validation, LLM usefulness, user value and willingness to pay
 remain unproven. Source replay is an installation-free gitless export on a second
 existing interpreter, not a fresh-install or hosted-CI claim. Human scientific
 review was deferred by explicit user instruction.
+
+## Replay deviation and final proof boundary
+
+The first Python 3.11 export passed unit tests and the CLI, then failed pilot
+replay at event-list length in row 28. The original replay incorrectly remeasured
+host latency instead of replaying that measured input. The corrected replay-v2
+protocol leaves all original source/protocol/outcome/timing bytes unchanged,
+validates their hashes, replays the recorded latency tape and recomputes every
+assignment, trajectory, validation event and metric. Clock regression tests check
+both the ≤2 s and >2 s outcomes and restoration of the normal clock afterwards.
+The failed export and direct clock diagnosis are preserved in `docs/`.
+This is deterministic trace replay under complete frozen inputs; it is not
+independent timing replication, nor a fresh measurement of latency on Python 3.11.

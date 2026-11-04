@@ -1,0 +1,35 @@
+{
+  "arm": "greedy",
+  "diagnosis": "Wall-clock deadline outcomes require recorded clock inputs for deterministic trace replay; fresh measurement is a separate experiment.",
+  "fresh_event_count": 16,
+  "fresh_planning_seconds": [
+    0.020035749999806285,
+    0.5318887080065906,
+    2.103761999984272,
+    2.2086635410087183,
+    2.116447333013639,
+    2.074368334026076,
+    0.5355370410252362,
+    0.55639687506482,
+    0.25953895796556026,
+    0.8904300419380888
+  ],
+  "fresh_timeouts": 4,
+  "original_event_count": 17,
+  "original_planning_seconds": [
+    0.020242791972123086,
+    0.5413188340608031,
+    2.155885040992871,
+    2.3202443330083042,
+    2.012409499962814,
+    1.8961282909149304,
+    0.492332375026308,
+    0.5389195829629898,
+    0.22837250004522502,
+    0.7755407920340076
+  ],
+  "original_python": "3.12.14",
+  "original_timeouts": 3,
+  "rerun_python": "3.11",
+  "scenario": "map-101-n256-p5-kinematic"
+}

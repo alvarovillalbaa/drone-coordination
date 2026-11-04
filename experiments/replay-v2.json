@@ -1,0 +1,14 @@
+{
+  "computation": "Recompute allocators, physics, acceptance/rejection, metrics and full recorded representative trajectories. Substitute only the recorded measured clock during replay; consume every sample. No expected outcome is an execution input.",
+  "gate": "Discrete values exact, floats within original 2e-11 absolute+relative. No mismatch exclusions, timeout removal, retries or threshold relaxation.",
+  "inputs": "Original freeze.json plus receipt-bound runs.json.gz and timings.json for each stage.",
+  "limits": "Deterministic trace replay under measured latency inputs; no fresh timing, installation, physical validation or independent scientific replication claim.",
+  "protocol_id": "ae04-replay-v2",
+  "reason": "Host wall-clock latency cannot be regenerated from a random seed; the v1 fresh-clock export changed timeout events.",
+  "scope": "Trace replay only; original pilot/main source, protocols, outcomes and timing measurements remain immutable. No new scientific outcome or favorable budget change.",
+  "source_bindings": {
+    "scripts/replay.py": "4300bf1135e31486fc7173030b1475365f0b76e0401d2ae04dc8e39989577135",
+    "scripts/source_export_v2.py": "21540f00397102eefbcb977c4b54b33628bcc3f591cb322a92c722f66483476e",
+    "tests/regression/test_replay_clock.py": "8b35316357740b72c60f97d84b63d402e49e54f88bdb84ba55a3368490cf86ba"
+  }
+}
