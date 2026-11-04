@@ -23,7 +23,7 @@
     "independent flight-model validation",
     "physical/product qualification"
   ],
-  "publication": "Pending exact-head PR integration",
+  "publication": "Private PR #1 merged at bb05053c51fcb8145b8761685499b26145f151e3; remote merge tree matches checked PR head exactly; see docs/publication.json",
   "requirements": {
     "G0-G5": "PASS computational evidence; human scientific review deferred by explicit user instruction",
     "R1": "PASS trace replay under complete frozen inputs including measured latency; fresh timing is separate",

@@ -1,0 +1,20 @@
+{
+  "checked_pr_head": "22f48efd8c6ba724ef3a705f0d328ddac093c4ce",
+  "followup_scope": "Only release status, verification publication field and this publication receipt. Scientific files, frozen inputs and outcomes unchanged.",
+  "hosted_ci_claimed": false,
+  "hosted_status_checks": 0,
+  "hosted_workflows": 0,
+  "human_research_review": "deferred_by_user",
+  "merge_guard": "GitHub expected_head_sha matched checked local head; mergeable true; no administrator override",
+  "merge_sha": "bb05053c51fcb8145b8761685499b26145f151e3",
+  "merged_tree_sha": "1ba626dc5c1d2083a855b8f9af9685d2bb467561",
+  "post_merge_tree": "Identical to checked PR head",
+  "pr_url": "https://github.com/alvarovillalbaa/drone-coordination/pull/1",
+  "remote_PR_state": "closed and merged, verified through GitHub connector",
+  "repository": "alvarovillalbaa/drone-coordination",
+  "source_export": "docs/source-export-v3.json",
+  "spec": "AE-04",
+  "temporary_exports_remaining": [],
+  "verification": "docs/verification.json",
+  "visibility": "private"
+}
