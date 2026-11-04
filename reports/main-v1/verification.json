@@ -1,0 +1,211 @@
+{
+  "frames_checked": 3200,
+  "max_decimal_dynamics_absolute_residual_m": 2.842170943040401e-14,
+  "max_decimal_energy_absolute_residual_wh": 7.549516567451064e-15,
+  "physical_validation": false,
+  "refinement": [
+    {
+      "energy_relative_1s_vs_quarter": 0.0036137480948087303,
+      "fleet": 2,
+      "method": "greedy",
+      "resolutions": [
+        {
+          "collisions": 0,
+          "completion": 1.0,
+          "dt_s": 1.0,
+          "energy_wh": 8.130636631042394
+        },
+        {
+          "collisions": 0,
+          "completion": 0.5,
+          "dt_s": 0.5,
+          "energy_wh": 8.128269045127233
+        },
+        {
+          "collisions": 0,
+          "completion": 1.0,
+          "dt_s": 0.25,
+          "energy_wh": 8.101360355492375
+        }
+      ]
+    },
+    {
+      "energy_relative_1s_vs_quarter": 0.0036137480948087303,
+      "fleet": 2,
+      "method": "auction",
+      "resolutions": [
+        {
+          "collisions": 0,
+          "completion": 1.0,
+          "dt_s": 1.0,
+          "energy_wh": 8.130636631042394
+        },
+        {
+          "collisions": 0,
+          "completion": 0.5,
+          "dt_s": 0.5,
+          "energy_wh": 8.128269045127233
+        },
+        {
+          "collisions": 0,
+          "completion": 1.0,
+          "dt_s": 0.25,
+          "energy_wh": 8.101360355492375
+        }
+      ]
+    },
+    {
+      "energy_relative_1s_vs_quarter": 0.0036119481785518125,
+      "fleet": 2,
+      "method": "decentralized",
+      "resolutions": [
+        {
+          "collisions": 0,
+          "completion": 1.0,
+          "dt_s": 1.0,
+          "energy_wh": 8.170321490882277
+        },
+        {
+          "collisions": 0,
+          "completion": 1.0,
+          "dt_s": 0.5,
+          "energy_wh": 8.157836045407409
+        },
+        {
+          "collisions": 0,
+          "completion": 1.0,
+          "dt_s": 0.25,
+          "energy_wh": 8.140916920838313
+        }
+      ]
+    },
+    {
+      "energy_relative_1s_vs_quarter": 0.0036137480948087303,
+      "fleet": 2,
+      "method": "learned",
+      "resolutions": [
+        {
+          "collisions": 0,
+          "completion": 1.0,
+          "dt_s": 1.0,
+          "energy_wh": 8.130636631042394
+        },
+        {
+          "collisions": 0,
+          "completion": 0.5,
+          "dt_s": 0.5,
+          "energy_wh": 8.128269045127233
+        },
+        {
+          "collisions": 0,
+          "completion": 1.0,
+          "dt_s": 0.25,
+          "energy_wh": 8.101360355492375
+        }
+      ]
+    },
+    {
+      "energy_relative_1s_vs_quarter": 0.000755297178967702,
+      "fleet": 8,
+      "method": "greedy",
+      "resolutions": [
+        {
+          "collisions": 0,
+          "completion": 0.625,
+          "dt_s": 1.0,
+          "energy_wh": 32.399760360734454
+        },
+        {
+          "collisions": 0,
+          "completion": 0.75,
+          "dt_s": 0.5,
+          "energy_wh": 32.338711913014556
+        },
+        {
+          "collisions": 4,
+          "completion": 1.0,
+          "dt_s": 0.25,
+          "energy_wh": 32.375307382400315
+        }
+      ]
+    },
+    {
+      "energy_relative_1s_vs_quarter": 0.006409398248873585,
+      "fleet": 8,
+      "method": "auction",
+      "resolutions": [
+        {
+          "collisions": 1,
+          "completion": 1.0,
+          "dt_s": 1.0,
+          "energy_wh": 32.44716912760711
+        },
+        {
+          "collisions": 0,
+          "completion": 1.0,
+          "dt_s": 0.5,
+          "energy_wh": 32.28354575718587
+        },
+        {
+          "collisions": 0,
+          "completion": 1.0,
+          "dt_s": 0.25,
+          "energy_wh": 32.24052675190072
+        }
+      ]
+    },
+    {
+      "energy_relative_1s_vs_quarter": 0.006066078606888298,
+      "fleet": 8,
+      "method": "decentralized",
+      "resolutions": [
+        {
+          "collisions": 0,
+          "completion": 0.75,
+          "dt_s": 1.0,
+          "energy_wh": 32.40615148152885
+        },
+        {
+          "collisions": 0,
+          "completion": 0.625,
+          "dt_s": 0.5,
+          "energy_wh": 32.20335445825746
+        },
+        {
+          "collisions": 0,
+          "completion": 0.625,
+          "dt_s": 0.25,
+          "energy_wh": 32.210758488549814
+        }
+      ]
+    },
+    {
+      "energy_relative_1s_vs_quarter": 0.005672480969028474,
+      "fleet": 8,
+      "method": "learned",
+      "resolutions": [
+        {
+          "collisions": 29,
+          "completion": 0.875,
+          "dt_s": 1.0,
+          "energy_wh": 32.42652316144003
+        },
+        {
+          "collisions": 0,
+          "completion": 0.875,
+          "dt_s": 0.5,
+          "energy_wh": 32.31755706952603
+        },
+        {
+          "collisions": 280,
+          "completion": 0.875,
+          "dt_s": 0.25,
+          "energy_wh": 32.24362183023547
+        }
+      ]
+    }
+  ],
+  "scheduled_slots_checked": 480,
+  "stage": "main-v1",
+  "vehicle_intervals_checked": 220800
+}

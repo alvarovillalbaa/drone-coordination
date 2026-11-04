@@ -1,0 +1,7 @@
+{
+  "envelopes": 13,
+  "environment": "Existing compatible read-only FND-01 validator, no installation",
+  "linked_bundle": "PASS",
+  "status": "PASS",
+  "tamper_rejections": 3
+}
