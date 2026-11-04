@@ -1,0 +1,16 @@
+{
+  "ablations": false,
+  "analysis": "Exploratory whole-map paired summaries; never confirmatory evidence.",
+  "budget": "48 episodes, four methods, 80 simulated seconds, two host seconds per proposal, zero retries/providers/spend.",
+  "independent_unit": "Three synthetic maps; four fleet variants nested.",
+  "map_seeds": [
+    100,
+    101,
+    102
+  ],
+  "protocol_id": "ae04-pilot-v1",
+  "purpose": "Estimate paired completion variance, latency and failure modes before choosing final precision and budget.",
+  "splits": "Training seeds 20..23; pilot seeds 100..102; no heldout main outcomes used.",
+  "stage": "pilot",
+  "stopping": "Exhaust scheduled matrix; retain timeouts, simulator failures, stale plans and aborted missions."
+}

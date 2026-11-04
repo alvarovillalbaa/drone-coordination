@@ -1,0 +1,3334 @@
+{
+  "H1_decentralized_minus_auction_latency_growth_s": {
+    "bootstrap_draws": 2000,
+    "confidence": 0.975,
+    "estimate": 0.09023706937053551,
+    "independent_maps": 3,
+    "lower": -0.02079754089936614,
+    "upper": 0.1722923330962658
+  },
+  "H2_learned_minus_auction_heldout_size_completion": {
+    "bootstrap_draws": 2000,
+    "confidence": 0.975,
+    "estimate": -0.015625,
+    "independent_maps": 3,
+    "lower": -0.0390625,
+    "upper": 0.0
+  },
+  "attempted": 48,
+  "execution_failures": 0,
+  "generalization": [
+    {
+      "learned_minus_auction_completion": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": -0.16666666666666666,
+        "independent_maps": 3,
+        "lower": -0.4375,
+        "upper": 0.0
+      },
+      "subset": "seen-sizes"
+    },
+    {
+      "learned_minus_auction_completion": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": -0.015625,
+        "independent_maps": 3,
+        "lower": -0.0390625,
+        "upper": 0.0
+      },
+      "subset": "unseen-sizes"
+    },
+    {
+      "learned_minus_auction_completion": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": 0.0,
+        "independent_maps": 1,
+        "lower": 0.0,
+        "upper": 0.0
+      },
+      "subset": "heldout-communications"
+    },
+    {
+      "learned_minus_auction_completion": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": -0.05078125,
+        "independent_maps": 1,
+        "lower": -0.05078125,
+        "upper": -0.05078125
+      },
+      "subset": "heldout-corridor-family"
+    }
+  ],
+  "independence": "Whole seed/map bootstrap; fleet variants nested. Synthetic conditional intervals only.",
+  "missing_policy": "Zero-completion energy ratios undefined and counted. Execution failures retained in scheduled denominator; conditional means explicitly diagnostic.",
+  "multiplicity": "Two primary 97.5% intervals (Bonferroni); all other contrasts descriptive.",
+  "paired_effects": [
+    {
+      "arm_minus_base": "decentralized - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": 0.006510416666666667,
+        "independent_maps": 3,
+        "lower": -0.0615234375,
+        "upper": 0.0810546875
+      },
+      "metric": "completion_fraction",
+      "missing_pairs": 0
+    },
+    {
+      "arm_minus_base": "decentralized - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": 0.006510416666666667,
+        "independent_maps": 3,
+        "lower": -0.046875,
+        "upper": 0.06640625
+      },
+      "metric": "coverage_fraction",
+      "missing_pairs": 0
+    },
+    {
+      "arm_minus_base": "decentralized - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": 0.7856713192704708,
+        "independent_maps": 3,
+        "lower": 0.0,
+        "upper": 1.3720247433835606
+      },
+      "metric": "energy_wh",
+      "missing_pairs": 0
+    },
+    {
+      "arm_minus_base": "decentralized - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": 2.7106073817183787,
+        "independent_maps": 2,
+        "lower": 1.710763041895297,
+        "upper": 3.7104517215414603
+      },
+      "metric": "energy_per_completed_task_wh",
+      "missing_pairs": 6
+    },
+    {
+      "arm_minus_base": "decentralized - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": 9.416666666666666,
+        "independent_maps": 3,
+        "lower": 0.0,
+        "upper": 28.25
+      },
+      "metric": "makespan_s",
+      "missing_pairs": 0
+    },
+    {
+      "arm_minus_base": "decentralized - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": -32.166666666666664,
+        "independent_maps": 3,
+        "lower": -51.75,
+        "upper": 0.0
+      },
+      "metric": "deadline_misses",
+      "missing_pairs": 0
+    },
+    {
+      "arm_minus_base": "decentralized - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": 12.416666666666666,
+        "independent_maps": 3,
+        "lower": 0.0,
+        "upper": 22.0
+      },
+      "metric": "collision_pair_steps",
+      "missing_pairs": 0
+    },
+    {
+      "arm_minus_base": "decentralized - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": 33.333333333333336,
+        "independent_maps": 3,
+        "lower": 0.0,
+        "upper": 58.75
+      },
+      "metric": "separation_violation_pair_s",
+      "missing_pairs": 0
+    },
+    {
+      "arm_minus_base": "decentralized - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": 9.0,
+        "independent_maps": 3,
+        "lower": -6.75,
+        "upper": 33.75
+      },
+      "metric": "obstacle_steps",
+      "missing_pairs": 0
+    },
+    {
+      "arm_minus_base": "decentralized - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": 53.083333333333336,
+        "independent_maps": 3,
+        "lower": 0.0,
+        "upper": 108.0
+      },
+      "metric": "geofence_steps",
+      "missing_pairs": 0
+    },
+    {
+      "arm_minus_base": "decentralized - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": -2907225.3333333335,
+        "independent_maps": 3,
+        "lower": -3665584.0,
+        "upper": -1406368.0
+      },
+      "metric": "communication_bytes",
+      "missing_pairs": 0
+    },
+    {
+      "arm_minus_base": "decentralized - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": -129.83333333333334,
+        "independent_maps": 3,
+        "lower": -219.0,
+        "upper": 0.0
+      },
+      "metric": "fallback_steps",
+      "missing_pairs": 0
+    },
+    {
+      "arm_minus_base": "decentralized - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": 0.0,
+        "independent_maps": 3,
+        "lower": 0.0,
+        "upper": 0.0
+      },
+      "metric": "aborted",
+      "missing_pairs": 0
+    },
+    {
+      "arm_minus_base": "decentralized - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": 0.021863684252214927,
+        "independent_maps": 3,
+        "lower": -0.005521041486645117,
+        "upper": 0.04312908323481679
+      },
+      "metric": "max_planning_s",
+      "missing_pairs": 0
+    },
+    {
+      "arm_minus_base": "decentralized - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": -0.031310767255490646,
+        "independent_maps": 3,
+        "lower": -0.08921701076906174,
+        "upper": 0.0006979169847909361
+      },
+      "metric": "p95_planning_s",
+      "missing_pairs": 0
+    },
+    {
+      "arm_minus_base": "learned - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": -0.09114583333333333,
+        "independent_maps": 3,
+        "lower": -0.22265625,
+        "upper": 0.0
+      },
+      "metric": "completion_fraction",
+      "missing_pairs": 0
+    },
+    {
+      "arm_minus_base": "learned - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": -0.08802083333333334,
+        "independent_maps": 3,
+        "lower": -0.24375,
+        "upper": 0.0
+      },
+      "metric": "coverage_fraction",
+      "missing_pairs": 0
+    },
+    {
+      "arm_minus_base": "learned - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": 0.01645848598348317,
+        "independent_maps": 3,
+        "lower": 0.0,
+        "upper": 0.02834703108773251
+      },
+      "metric": "energy_wh",
+      "missing_pairs": 0
+    },
+    {
+      "arm_minus_base": "learned - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": 1.148465830141224,
+        "independent_maps": 2,
+        "lower": 0.48938714662465205,
+        "upper": 1.8075445136577961
+      },
+      "metric": "energy_per_completed_task_wh",
+      "missing_pairs": 6
+    },
+    {
+      "arm_minus_base": "learned - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": 9.416666666666666,
+        "independent_maps": 3,
+        "lower": 0.0,
+        "upper": 28.25
+      },
+      "metric": "makespan_s",
+      "missing_pairs": 0
+    },
+    {
+      "arm_minus_base": "learned - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": 1.0833333333333333,
+        "independent_maps": 3,
+        "lower": 0.0,
+        "upper": 2.25
+      },
+      "metric": "deadline_misses",
+      "missing_pairs": 0
+    },
+    {
+      "arm_minus_base": "learned - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": 0.0,
+        "independent_maps": 3,
+        "lower": 0.0,
+        "upper": 0.0
+      },
+      "metric": "collision_pair_steps",
+      "missing_pairs": 0
+    },
+    {
+      "arm_minus_base": "learned - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": 6.916666666666667,
+        "independent_maps": 3,
+        "lower": 0.0,
+        "upper": 18.0
+      },
+      "metric": "separation_violation_pair_s",
+      "missing_pairs": 0
+    },
+    {
+      "arm_minus_base": "learned - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": -3.8333333333333335,
+        "independent_maps": 3,
+        "lower": -12.0,
+        "upper": 0.5
+      },
+      "metric": "obstacle_steps",
+      "missing_pairs": 0
+    },
+    {
+      "arm_minus_base": "learned - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": -0.8333333333333334,
+        "independent_maps": 3,
+        "lower": -15.75,
+        "upper": 13.25
+      },
+      "metric": "geofence_steps",
+      "missing_pairs": 0
+    },
+    {
+      "arm_minus_base": "learned - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": 1112.0,
+        "independent_maps": 3,
+        "lower": 0.0,
+        "upper": 2760.0
+      },
+      "metric": "communication_bytes",
+      "missing_pairs": 0
+    },
+    {
+      "arm_minus_base": "learned - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": 0.4166666666666667,
+        "independent_maps": 3,
+        "lower": -1.75,
+        "upper": 3.0
+      },
+      "metric": "fallback_steps",
+      "missing_pairs": 0
+    },
+    {
+      "arm_minus_base": "learned - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": 0.0,
+        "independent_maps": 3,
+        "lower": 0.0,
+        "upper": 0.0
+      },
+      "metric": "aborted",
+      "missing_pairs": 0
+    },
+    {
+      "arm_minus_base": "learned - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": 0.022385763993952423,
+        "independent_maps": 3,
+        "lower": 0.010491531022125855,
+        "upper": 0.03651278174947947
+      },
+      "metric": "max_planning_s",
+      "missing_pairs": 0
+    },
+    {
+      "arm_minus_base": "learned - auction",
+      "dynamics": "kinematic",
+      "eligible_episodes": 12,
+      "interval": {
+        "bootstrap_draws": 2000,
+        "confidence": 0.975,
+        "estimate": 0.020070861258621637,
+        "independent_maps": 3,
+        "lower": 0.010683708562282845,
+        "upper": 0.03814863524166867
+      },
+      "metric": "p95_planning_s",
+      "missing_pairs": 0
+    }
+  ],
+  "scheduled": 48,
+  "stage": "pilot-v1",
+  "table": [
+    {
+      "arm": "auction",
+      "censored_makespans": 2,
+      "collision_maps": 0,
+      "dynamics": "kinematic",
+      "episodes": 3,
+      "fleet": 4,
+      "metrics": {
+        "aborted": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.6666666666666666,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1.0
+          },
+          "undefined_episodes": 0
+        },
+        "collision_pair_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        },
+        "communication_bytes": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 3789.3333333333335,
+            "independent_maps": 3,
+            "lower": 2720.0,
+            "upper": 5344.0
+          },
+          "undefined_episodes": 0
+        },
+        "completion_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.5833333333333334,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1.0
+          },
+          "undefined_episodes": 0
+        },
+        "coverage_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.5333333333333333,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1.0
+          },
+          "undefined_episodes": 0
+        },
+        "deadline_misses": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 1.6666666666666667,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 4.0
+          },
+          "undefined_episodes": 0
+        },
+        "energy_per_completed_task_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 4.213528182446136,
+            "independent_maps": 2,
+            "lower": 3.078587213680953,
+            "upper": 5.348469151211319
+          },
+          "undefined_episodes": 1
+        },
+        "energy_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 11.786585436119257,
+            "independent_maps": 3,
+            "lower": 7.0000000000000036,
+            "upper": 16.045407453633956
+          },
+          "undefined_episodes": 0
+        },
+        "fallback_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 311.0,
+            "independent_maps": 3,
+            "lower": 303.0,
+            "upper": 320.0
+          },
+          "undefined_episodes": 0
+        },
+        "geofence_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 26.333333333333332,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 71.0
+          },
+          "undefined_episodes": 0
+        },
+        "makespan_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 65.66666666666667,
+            "independent_maps": 3,
+            "lower": 37.0,
+            "upper": 80.0
+          },
+          "undefined_episodes": 0
+        },
+        "max_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.00036711102196325857,
+            "independent_maps": 3,
+            "lower": 1.7000013031065464e-05,
+            "upper": 0.0006463330937549472
+          },
+          "undefined_episodes": 0
+        },
+        "obstacle_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 23.333333333333332,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 39.0
+          },
+          "undefined_episodes": 0
+        },
+        "p95_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.00023794430308043957,
+            "independent_maps": 3,
+            "lower": 1.6125035472214222e-05,
+            "upper": 0.0004326249472796917
+          },
+          "undefined_episodes": 0
+        },
+        "separation_violation_pair_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        }
+      },
+      "zero_failure_exact_one_sided_95_upper": 0.6315968501359612
+    },
+    {
+      "arm": "decentralized",
+      "censored_makespans": 3,
+      "collision_maps": 0,
+      "dynamics": "kinematic",
+      "episodes": 3,
+      "fleet": 4,
+      "metrics": {
+        "aborted": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.6666666666666666,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1.0
+          },
+          "undefined_episodes": 0
+        },
+        "collision_pair_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        },
+        "communication_bytes": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 1514.6666666666667,
+            "independent_maps": 3,
+            "lower": 1120.0,
+            "upper": 1792.0
+          },
+          "undefined_episodes": 0
+        },
+        "completion_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.3333333333333333,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.75
+          },
+          "undefined_episodes": 0
+        },
+        "coverage_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.3333333333333333,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.6
+          },
+          "undefined_episodes": 0
+        },
+        "deadline_misses": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 2.6666666666666665,
+            "independent_maps": 3,
+            "lower": 1.0,
+            "upper": 4.0
+          },
+          "undefined_episodes": 0
+        },
+        "energy_per_completed_task_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 8.857657458302093,
+            "independent_maps": 2,
+            "lower": 5.348469151211319,
+            "upper": 12.366845765392869
+          },
+          "undefined_episodes": 1
+        },
+        "energy_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 11.804084406342277,
+            "independent_maps": 3,
+            "lower": 7.0000000000000036,
+            "upper": 16.045407453633956
+          },
+          "undefined_episodes": 0
+        },
+        "fallback_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 311.0,
+            "independent_maps": 3,
+            "lower": 303.0,
+            "upper": 320.0
+          },
+          "undefined_episodes": 0
+        },
+        "geofence_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 26.333333333333332,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 71.0
+          },
+          "undefined_episodes": 0
+        },
+        "makespan_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 80.0,
+            "independent_maps": 3,
+            "lower": 80.0,
+            "upper": 80.0
+          },
+          "undefined_episodes": 0
+        },
+        "max_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.00010761133550355832,
+            "independent_maps": 3,
+            "lower": 1.737498678267002e-05,
+            "upper": 0.00020670902449637651
+          },
+          "undefined_episodes": 0
+        },
+        "obstacle_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 11.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 31.0
+          },
+          "undefined_episodes": 0
+        },
+        "p95_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.00010265297411630551,
+            "independent_maps": 3,
+            "lower": 1.7208978533744812e-05,
+            "upper": 0.0002051249612122774
+          },
+          "undefined_episodes": 0
+        },
+        "separation_violation_pair_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        }
+      },
+      "zero_failure_exact_one_sided_95_upper": 0.6315968501359612
+    },
+    {
+      "arm": "greedy",
+      "censored_makespans": 2,
+      "collision_maps": 0,
+      "dynamics": "kinematic",
+      "episodes": 3,
+      "fleet": 4,
+      "metrics": {
+        "aborted": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.6666666666666666,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1.0
+          },
+          "undefined_episodes": 0
+        },
+        "collision_pair_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        },
+        "communication_bytes": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 2453.3333333333335,
+            "independent_maps": 3,
+            "lower": 1760.0,
+            "upper": 3104.0
+          },
+          "undefined_episodes": 0
+        },
+        "completion_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.5833333333333334,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1.0
+          },
+          "undefined_episodes": 0
+        },
+        "coverage_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.5333333333333333,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1.0
+          },
+          "undefined_episodes": 0
+        },
+        "deadline_misses": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 1.6666666666666667,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 4.0
+          },
+          "undefined_episodes": 0
+        },
+        "energy_per_completed_task_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 4.228492897416464,
+            "independent_maps": 2,
+            "lower": 3.10851664362161,
+            "upper": 5.348469151211319
+          },
+          "undefined_episodes": 1
+        },
+        "energy_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 11.8264913427068,
+            "independent_maps": 3,
+            "lower": 7.0000000000000036,
+            "upper": 16.045407453633956
+          },
+          "undefined_episodes": 0
+        },
+        "fallback_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 307.3333333333333,
+            "independent_maps": 3,
+            "lower": 292.0,
+            "upper": 320.0
+          },
+          "undefined_episodes": 0
+        },
+        "geofence_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 26.333333333333332,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 71.0
+          },
+          "undefined_episodes": 0
+        },
+        "makespan_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 77.33333333333333,
+            "independent_maps": 3,
+            "lower": 72.0,
+            "upper": 80.0
+          },
+          "undefined_episodes": 0
+        },
+        "max_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0003156109790628155,
+            "independent_maps": 3,
+            "lower": 1.6499892808496952e-05,
+            "upper": 0.000641374965198338
+          },
+          "undefined_episodes": 0
+        },
+        "obstacle_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 23.333333333333332,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 39.0
+          },
+          "undefined_episodes": 0
+        },
+        "p95_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.00024182004077980915,
+            "independent_maps": 3,
+            "lower": 1.4459015801548958e-05,
+            "upper": 0.0006111670518293977
+          },
+          "undefined_episodes": 0
+        },
+        "separation_violation_pair_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        }
+      },
+      "zero_failure_exact_one_sided_95_upper": 0.6315968501359612
+    },
+    {
+      "arm": "learned",
+      "censored_makespans": 3,
+      "collision_maps": 0,
+      "dynamics": "kinematic",
+      "episodes": 3,
+      "fleet": 4,
+      "metrics": {
+        "aborted": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.6666666666666666,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1.0
+          },
+          "undefined_episodes": 0
+        },
+        "collision_pair_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        },
+        "communication_bytes": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 4101.333333333333,
+            "independent_maps": 3,
+            "lower": 2720.0,
+            "upper": 5632.0
+          },
+          "undefined_episodes": 0
+        },
+        "completion_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.3333333333333333,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.5
+          },
+          "undefined_episodes": 0
+        },
+        "coverage_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.3333333333333333,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.5
+          },
+          "undefined_episodes": 0
+        },
+        "deadline_misses": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 2.6666666666666665,
+            "independent_maps": 3,
+            "lower": 2.0,
+            "upper": 4.0
+          },
+          "undefined_episodes": 0
+        },
+        "energy_per_completed_task_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 7.094433406798295,
+            "independent_maps": 2,
+            "lower": 6.169431871540156,
+            "upper": 8.019434942056433
+          },
+          "undefined_episodes": 1
+        },
+        "energy_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 11.79257787573106,
+            "independent_maps": 3,
+            "lower": 7.0000000000000036,
+            "upper": 16.038869884112867
+          },
+          "undefined_episodes": 0
+        },
+        "fallback_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 312.6666666666667,
+            "independent_maps": 3,
+            "lower": 305.0,
+            "upper": 320.0
+          },
+          "undefined_episodes": 0
+        },
+        "geofence_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 30.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 82.0
+          },
+          "undefined_episodes": 0
+        },
+        "makespan_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 80.0,
+            "independent_maps": 3,
+            "lower": 80.0,
+            "upper": 80.0
+          },
+          "undefined_episodes": 0
+        },
+        "max_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0002644863755752643,
+            "independent_maps": 3,
+            "lower": 7.42500415071845e-05,
+            "upper": 0.0003931670216843486
+          },
+          "undefined_episodes": 0
+        },
+        "obstacle_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 24.333333333333332,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 39.0
+          },
+          "undefined_episodes": 0
+        },
+        "p95_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.00018994467488179603,
+            "independent_maps": 3,
+            "lower": 2.6541994884610176e-05,
+            "upper": 0.00038466695696115494
+          },
+          "undefined_episodes": 0
+        },
+        "separation_violation_pair_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 3.6666666666666665,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 11.0
+          },
+          "undefined_episodes": 0
+        }
+      },
+      "zero_failure_exact_one_sided_95_upper": 0.6315968501359612
+    },
+    {
+      "arm": "auction",
+      "censored_makespans": 2,
+      "collision_maps": 0,
+      "dynamics": "kinematic",
+      "episodes": 3,
+      "fleet": 16,
+      "metrics": {
+        "aborted": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.6666666666666666,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1.0
+          },
+          "undefined_episodes": 0
+        },
+        "collision_pair_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        },
+        "communication_bytes": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 41373.333333333336,
+            "independent_maps": 3,
+            "lower": 26240.0,
+            "upper": 59392.0
+          },
+          "undefined_episodes": 0
+        },
+        "completion_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.5,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1.0
+          },
+          "undefined_episodes": 0
+        },
+        "coverage_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.45,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1.0
+          },
+          "undefined_episodes": 0
+        },
+        "deadline_misses": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 8.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 16.0
+          },
+          "undefined_episodes": 0
+        },
+        "energy_per_completed_task_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 5.897141879033491,
+            "independent_maps": 2,
+            "lower": 3.780803278374422,
+            "upper": 8.01348047969256
+          },
+          "undefined_episodes": 1
+        },
+        "energy_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 50.86689876384375,
+            "independent_maps": 3,
+            "lower": 28.000000000000014,
+            "upper": 64.10784383754049
+          },
+          "undefined_episodes": 0
+        },
+        "fallback_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 1251.3333333333333,
+            "independent_maps": 3,
+            "lower": 1222.0,
+            "upper": 1280.0
+          },
+          "undefined_episodes": 0
+        },
+        "geofence_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 156.66666666666666,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 271.0
+          },
+          "undefined_episodes": 0
+        },
+        "makespan_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 71.0,
+            "independent_maps": 3,
+            "lower": 53.0,
+            "upper": 80.0
+          },
+          "undefined_episodes": 0
+        },
+        "max_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.001610916651164492,
+            "independent_maps": 3,
+            "lower": 0.0001372500555589795,
+            "upper": 0.0035715829581022263
+          },
+          "undefined_episodes": 0
+        },
+        "obstacle_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 52.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 109.0
+          },
+          "undefined_episodes": 0
+        },
+        "p95_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0012170553673058748,
+            "independent_maps": 3,
+            "lower": 0.00013266608584672213,
+            "upper": 0.002528749988414347
+          },
+          "undefined_episodes": 0
+        },
+        "separation_violation_pair_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        }
+      },
+      "zero_failure_exact_one_sided_95_upper": 0.6315968501359612
+    },
+    {
+      "arm": "decentralized",
+      "censored_makespans": 3,
+      "collision_maps": 0,
+      "dynamics": "kinematic",
+      "episodes": 3,
+      "fleet": 16,
+      "metrics": {
+        "aborted": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.6666666666666666,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1.0
+          },
+          "undefined_episodes": 0
+        },
+        "collision_pair_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        },
+        "communication_bytes": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 6378.666666666667,
+            "independent_maps": 3,
+            "lower": 4128.0,
+            "upper": 7680.0
+          },
+          "undefined_episodes": 0
+        },
+        "completion_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.3541666666666667,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.6875
+          },
+          "undefined_episodes": 0
+        },
+        "coverage_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.26666666666666666,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.575
+          },
+          "undefined_episodes": 0
+        },
+        "deadline_misses": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 10.333333333333334,
+            "independent_maps": 3,
+            "lower": 5.0,
+            "upper": 16.0
+          },
+          "undefined_episodes": 0
+        },
+        "energy_per_completed_task_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 8.084623082216993,
+            "independent_maps": 2,
+            "lower": 5.491779499694608,
+            "upper": 10.677466664739377
+          },
+          "undefined_episodes": 1
+        },
+        "energy_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 50.82479149502566,
+            "independent_maps": 3,
+            "lower": 28.000000000000014,
+            "upper": 64.06479998843626
+          },
+          "undefined_episodes": 0
+        },
+        "fallback_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 1260.6666666666667,
+            "independent_maps": 3,
+            "lower": 1241.0,
+            "upper": 1280.0
+          },
+          "undefined_episodes": 0
+        },
+        "geofence_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 136.66666666666666,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 269.0
+          },
+          "undefined_episodes": 0
+        },
+        "makespan_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 80.0,
+            "independent_maps": 3,
+            "lower": 80.0,
+            "upper": 80.0
+          },
+          "undefined_episodes": 0
+        },
+        "max_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0010958056664094329,
+            "independent_maps": 3,
+            "lower": 0.00011629203800112009,
+            "upper": 0.0019169170409440994
+          },
+          "undefined_episodes": 0
+        },
+        "obstacle_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 41.666666666666664,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 106.0
+          },
+          "undefined_episodes": 0
+        },
+        "p95_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.001064083306118846,
+            "independent_maps": 3,
+            "lower": 9.700004011392593e-05,
+            "upper": 0.0018584999488666654
+          },
+          "undefined_episodes": 0
+        },
+        "separation_violation_pair_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        }
+      },
+      "zero_failure_exact_one_sided_95_upper": 0.6315968501359612
+    },
+    {
+      "arm": "greedy",
+      "censored_makespans": 3,
+      "collision_maps": 0,
+      "dynamics": "kinematic",
+      "episodes": 3,
+      "fleet": 16,
+      "metrics": {
+        "aborted": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.6666666666666666,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1.0
+          },
+          "undefined_episodes": 0
+        },
+        "collision_pair_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        },
+        "communication_bytes": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 10848.0,
+            "independent_maps": 3,
+            "lower": 6880.0,
+            "upper": 13216.0
+          },
+          "undefined_episodes": 0
+        },
+        "completion_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.3541666666666667,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.5625
+          },
+          "undefined_episodes": 0
+        },
+        "coverage_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.2916666666666667,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.45
+          },
+          "undefined_episodes": 0
+        },
+        "deadline_misses": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 10.333333333333334,
+            "independent_maps": 3,
+            "lower": 7.0,
+            "upper": 16.0
+          },
+          "undefined_episodes": 0
+        },
+        "energy_per_completed_task_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 7.365432790322345,
+            "independent_maps": 2,
+            "lower": 6.713344062134094,
+            "upper": 8.017521518510595
+          },
+          "undefined_episodes": 1
+        },
+        "energy_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 50.85342290243054,
+            "independent_maps": 3,
+            "lower": 28.000000000000014,
+            "upper": 64.14017214808476
+          },
+          "undefined_episodes": 0
+        },
+        "fallback_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 1257.6666666666667,
+            "independent_maps": 3,
+            "lower": 1242.0,
+            "upper": 1280.0
+          },
+          "undefined_episodes": 0
+        },
+        "geofence_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 156.66666666666666,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 269.0
+          },
+          "undefined_episodes": 0
+        },
+        "makespan_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 80.0,
+            "independent_maps": 3,
+            "lower": 80.0,
+            "upper": 80.0
+          },
+          "undefined_episodes": 0
+        },
+        "max_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0026468333477775254,
+            "independent_maps": 3,
+            "lower": 0.00011308304965496063,
+            "upper": 0.005376624991185963
+          },
+          "undefined_episodes": 0
+        },
+        "obstacle_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 50.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 105.0
+          },
+          "undefined_episodes": 0
+        },
+        "p95_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.002139125019311905,
+            "independent_maps": 3,
+            "lower": 8.508400060236454e-05,
+            "upper": 0.004795290995389223
+          },
+          "undefined_episodes": 0
+        },
+        "separation_violation_pair_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        }
+      },
+      "zero_failure_exact_one_sided_95_upper": 0.6315968501359612
+    },
+    {
+      "arm": "learned",
+      "censored_makespans": 3,
+      "collision_maps": 0,
+      "dynamics": "kinematic",
+      "episodes": 3,
+      "fleet": 16,
+      "metrics": {
+        "aborted": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.6666666666666666,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1.0
+          },
+          "undefined_episodes": 0
+        },
+        "collision_pair_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        },
+        "communication_bytes": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 42421.333333333336,
+            "independent_maps": 3,
+            "lower": 26240.0,
+            "upper": 57856.0
+          },
+          "undefined_episodes": 0
+        },
+        "completion_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.4166666666666667,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.625
+          },
+          "undefined_episodes": 0
+        },
+        "coverage_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.3416666666666667,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.55
+          },
+          "undefined_episodes": 0
+        },
+        "deadline_misses": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 9.333333333333334,
+            "independent_maps": 3,
+            "lower": 6.0,
+            "upper": 16.0
+          },
+          "undefined_episodes": 0
+        },
+        "energy_per_completed_task_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 6.2347699399142,
+            "independent_maps": 2,
+            "lower": 6.048768032860772,
+            "upper": 6.420771846967627
+          },
+          "undefined_episodes": 1
+        },
+        "energy_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 50.898466266094665,
+            "independent_maps": 3,
+            "lower": 28.000000000000014,
+            "upper": 64.20771846967627
+          },
+          "undefined_episodes": 0
+        },
+        "fallback_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 1252.3333333333333,
+            "independent_maps": 3,
+            "lower": 1235.0,
+            "upper": 1280.0
+          },
+          "undefined_episodes": 0
+        },
+        "geofence_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 153.66666666666666,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 255.0
+          },
+          "undefined_episodes": 0
+        },
+        "makespan_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 80.0,
+            "independent_maps": 3,
+            "lower": 80.0,
+            "upper": 80.0
+          },
+          "undefined_episodes": 0
+        },
+        "max_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0018929306728144486,
+            "independent_maps": 3,
+            "lower": 0.00030279194470494986,
+            "upper": 0.004012125078588724
+          },
+          "undefined_episodes": 0
+        },
+        "obstacle_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 55.666666666666664,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 119.0
+          },
+          "undefined_episodes": 0
+        },
+        "p95_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0015819447192673881,
+            "independent_maps": 3,
+            "lower": 0.000299417064525187,
+            "upper": 0.003313250024802983
+          },
+          "undefined_episodes": 0
+        },
+        "separation_violation_pair_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 9.666666666666666,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 29.0
+          },
+          "undefined_episodes": 0
+        }
+      },
+      "zero_failure_exact_one_sided_95_upper": 0.6315968501359612
+    },
+    {
+      "arm": "auction",
+      "censored_makespans": 2,
+      "collision_maps": 0,
+      "dynamics": "kinematic",
+      "episodes": 3,
+      "fleet": 64,
+      "metrics": {
+        "aborted": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.6666666666666666,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1.0
+          },
+          "undefined_episodes": 0
+        },
+        "collision_pair_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        },
+        "communication_bytes": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 414237.3333333333,
+            "independent_maps": 3,
+            "lower": 350720.0,
+            "upper": 451672.0
+          },
+          "undefined_episodes": 0
+        },
+        "completion_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.6458333333333334,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1.0
+          },
+          "undefined_episodes": 0
+        },
+        "coverage_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.6333333333333333,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1.0
+          },
+          "undefined_episodes": 0
+        },
+        "deadline_misses": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 22.666666666666668,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 64.0
+          },
+          "undefined_episodes": 0
+        },
+        "energy_per_completed_task_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 4.120543023010256,
+            "independent_maps": 2,
+            "lower": 3.956149159076232,
+            "upper": 4.284936886944282
+          },
+          "undefined_episodes": 1
+        },
+        "energy_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 207.4299197991786,
+            "independent_maps": 3,
+            "lower": 112.00000000000006,
+            "upper": 257.0962132166569
+          },
+          "undefined_episodes": 0
+        },
+        "fallback_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 4974.333333333333,
+            "independent_maps": 3,
+            "lower": 4901.0,
+            "upper": 5120.0
+          },
+          "undefined_episodes": 0
+        },
+        "geofence_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 445.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 893.0
+          },
+          "undefined_episodes": 0
+        },
+        "makespan_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 65.66666666666667,
+            "independent_maps": 3,
+            "lower": 37.0,
+            "upper": 80.0
+          },
+          "undefined_episodes": 0
+        },
+        "max_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.018550805320652824,
+            "independent_maps": 3,
+            "lower": 0.0024109999649226665,
+            "upper": 0.03794679103884846
+          },
+          "undefined_episodes": 0
+        },
+        "obstacle_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 216.33333333333334,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 582.0
+          },
+          "undefined_episodes": 0
+        },
+        "p95_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0063021530319626136,
+            "independent_maps": 3,
+            "lower": 0.0023772920249029994,
+            "upper": 0.008884042035788298
+          },
+          "undefined_episodes": 0
+        },
+        "separation_violation_pair_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        }
+      },
+      "zero_failure_exact_one_sided_95_upper": 0.6315968501359612
+    },
+    {
+      "arm": "decentralized",
+      "censored_makespans": 3,
+      "collision_maps": 0,
+      "dynamics": "kinematic",
+      "episodes": 3,
+      "fleet": 64,
+      "metrics": {
+        "aborted": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.6666666666666666,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1.0
+          },
+          "undefined_episodes": 0
+        },
+        "collision_pair_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        },
+        "communication_bytes": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 25525.333333333332,
+            "independent_maps": 3,
+            "lower": 16640.0,
+            "upper": 31008.0
+          },
+          "undefined_episodes": 0
+        },
+        "completion_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.5208333333333334,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.96875
+          },
+          "undefined_episodes": 0
+        },
+        "coverage_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.5083333333333333,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.9875
+          },
+          "undefined_episodes": 0
+        },
+        "deadline_misses": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 30.666666666666668,
+            "independent_maps": 3,
+            "lower": 2.0,
+            "upper": 64.0
+          },
+          "undefined_episodes": 0
+        },
+        "energy_per_completed_task_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 5.420754689125934,
+            "independent_maps": 2,
+            "lower": 4.088269550668511,
+            "upper": 6.753239827583356
+          },
+          "undefined_episodes": 1
+        },
+        "energy_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 207.36527519653842,
+            "independent_maps": 3,
+            "lower": 112.00000000000006,
+            "upper": 256.62311344816754
+          },
+          "undefined_episodes": 0
+        },
+        "fallback_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 4991.0,
+            "independent_maps": 3,
+            "lower": 4884.0,
+            "upper": 5120.0
+          },
+          "undefined_episodes": 0
+        },
+        "geofence_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 397.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 683.0
+          },
+          "undefined_episodes": 0
+        },
+        "makespan_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 80.0,
+            "independent_maps": 3,
+            "lower": 80.0,
+            "upper": 80.0
+          },
+          "undefined_episodes": 0
+        },
+        "max_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.016802583316651482,
+            "independent_maps": 3,
+            "lower": 0.0011445829877629876,
+            "upper": 0.03277966694440693
+          },
+          "undefined_episodes": 0
+        },
+        "obstacle_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 155.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 398.0
+          },
+          "undefined_episodes": 0
+        },
+        "p95_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.01376463903579861,
+            "independent_maps": 3,
+            "lower": 0.0011283750645816326,
+            "upper": 0.03197162505239248
+          },
+          "undefined_episodes": 0
+        },
+        "separation_violation_pair_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        }
+      },
+      "zero_failure_exact_one_sided_95_upper": 0.6315968501359612
+    },
+    {
+      "arm": "greedy",
+      "censored_makespans": 3,
+      "collision_maps": 0,
+      "dynamics": "kinematic",
+      "episodes": 3,
+      "fleet": 64,
+      "metrics": {
+        "aborted": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.6666666666666666,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1.0
+          },
+          "undefined_episodes": 0
+        },
+        "collision_pair_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        },
+        "communication_bytes": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 41941.333333333336,
+            "independent_maps": 3,
+            "lower": 27360.0,
+            "upper": 49312.0
+          },
+          "undefined_episodes": 0
+        },
+        "completion_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.5833333333333334,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.953125
+          },
+          "undefined_episodes": 0
+        },
+        "coverage_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.5770833333333333,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.98125
+          },
+          "undefined_episodes": 0
+        },
+        "deadline_misses": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 26.666666666666668,
+            "independent_maps": 3,
+            "lower": 3.0,
+            "upper": 64.0
+          },
+          "undefined_episodes": 0
+        },
+        "energy_per_completed_task_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 4.600759749283485,
+            "independent_maps": 2,
+            "lower": 4.156848229876939,
+            "upper": 5.044671268690031
+          },
+          "undefined_episodes": 1
+        },
+        "energy_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 207.6153255752283,
+            "independent_maps": 3,
+            "lower": 112.00000000000006,
+            "upper": 257.2782347031916
+          },
+          "undefined_episodes": 0
+        },
+        "fallback_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 4966.333333333333,
+            "independent_maps": 3,
+            "lower": 4876.0,
+            "upper": 5120.0
+          },
+          "undefined_episodes": 0
+        },
+        "geofence_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 401.3333333333333,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 787.0
+          },
+          "undefined_episodes": 0
+        },
+        "makespan_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 80.0,
+            "independent_maps": 3,
+            "lower": 80.0,
+            "upper": 80.0
+          },
+          "undefined_episodes": 0
+        },
+        "max_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.05034323638149848,
+            "independent_maps": 3,
+            "lower": 0.0010008750250563025,
+            "upper": 0.11393350001890212
+          },
+          "undefined_episodes": 0
+        },
+        "obstacle_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 208.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 544.0
+          },
+          "undefined_episodes": 0
+        },
+        "p95_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.01751966669689864,
+            "independent_maps": 3,
+            "lower": 0.0009548329981043935,
+            "upper": 0.02692345902323723
+          },
+          "undefined_episodes": 0
+        },
+        "separation_violation_pair_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 20.666666666666668,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 62.0
+          },
+          "undefined_episodes": 0
+        }
+      },
+      "zero_failure_exact_one_sided_95_upper": 0.6315968501359612
+    },
+    {
+      "arm": "learned",
+      "censored_makespans": 3,
+      "collision_maps": 0,
+      "dynamics": "kinematic",
+      "episodes": 3,
+      "fleet": 64,
+      "metrics": {
+        "aborted": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.6666666666666666,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1.0
+          },
+          "undefined_episodes": 0
+        },
+        "collision_pair_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        },
+        "communication_bytes": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 417325.3333333333,
+            "independent_maps": 3,
+            "lower": 350720.0,
+            "upper": 452608.0
+          },
+          "undefined_episodes": 0
+        },
+        "completion_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.6145833333333334,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.984375
+          },
+          "undefined_episodes": 0
+        },
+        "coverage_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.5895833333333333,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.975
+          },
+          "undefined_episodes": 0
+        },
+        "deadline_misses": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 24.666666666666668,
+            "independent_maps": 3,
+            "lower": 1.0,
+            "upper": 64.0
+          },
+          "undefined_episodes": 0
+        },
+        "energy_per_completed_task_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 4.347407228201062,
+            "independent_maps": 2,
+            "lower": 4.019973287704068,
+            "upper": 4.674841168698057
+          },
+          "undefined_episodes": 1
+        },
+        "energy_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 207.45819380124982,
+            "independent_maps": 3,
+            "lower": 112.00000000000006,
+            "upper": 257.11626427839315
+          },
+          "undefined_episodes": 0
+        },
+        "fallback_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 4973.333333333333,
+            "independent_maps": 3,
+            "lower": 4898.0,
+            "upper": 5120.0
+          },
+          "undefined_episodes": 0
+        },
+        "geofence_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 441.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 835.0
+          },
+          "undefined_episodes": 0
+        },
+        "makespan_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 80.0,
+            "independent_maps": 3,
+            "lower": 80.0,
+            "upper": 80.0
+          },
+          "undefined_episodes": 0
+        },
+        "max_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.03337319428101182,
+            "independent_maps": 3,
+            "lower": 0.019927415996789932,
+            "upper": 0.04362674988806248
+          },
+          "undefined_episodes": 0
+        },
+        "obstacle_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 196.33333333333334,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 521.0
+          },
+          "undefined_episodes": 0
+        },
+        "p95_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.009216236028199395,
+            "independent_maps": 3,
+            "lower": 0.004860791959799826,
+            "upper": 0.011662833043374121
+          },
+          "undefined_episodes": 0
+        },
+        "separation_violation_pair_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 14.333333333333334,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 43.0
+          },
+          "undefined_episodes": 0
+        }
+      },
+      "zero_failure_exact_one_sided_95_upper": 0.6315968501359612
+    },
+    {
+      "arm": "auction",
+      "censored_makespans": 3,
+      "collision_maps": 0,
+      "dynamics": "kinematic",
+      "episodes": 3,
+      "fleet": 256,
+      "metrics": {
+        "aborted": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.6666666666666666,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1.0
+          },
+          "undefined_episodes": 0
+        },
+        "collision_pair_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        },
+        "communication_bytes": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 11304093.333333334,
+            "independent_maps": 3,
+            "lower": 5335040.0,
+            "upper": 14313472.0
+          },
+          "undefined_episodes": 0
+        },
+        "completion_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        },
+        "coverage_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        },
+        "deadline_misses": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 256.0,
+            "independent_maps": 3,
+            "lower": 256.0,
+            "upper": 256.0
+          },
+          "undefined_episodes": 0
+        },
+        "energy_per_completed_task_wh": {
+          "interval": null,
+          "undefined_episodes": 3
+        },
+        "energy_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 830.7334421241264,
+            "independent_maps": 3,
+            "lower": 448.0000000000002,
+            "upper": 1023.9999999999984
+          },
+          "undefined_episodes": 0
+        },
+        "fallback_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 20480.0,
+            "independent_maps": 3,
+            "lower": 20480.0,
+            "upper": 20480.0
+          },
+          "undefined_episodes": 0
+        },
+        "geofence_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 709.6666666666666,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1563.0
+          },
+          "undefined_episodes": 0
+        },
+        "makespan_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 80.0,
+            "independent_maps": 3,
+            "lower": 80.0,
+            "upper": 80.0
+          },
+          "undefined_episodes": 0
+        },
+        "max_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.2573800553412487,
+            "independent_maps": 3,
+            "lower": 0.03776350000407547,
+            "upper": 0.574305666028522
+          },
+          "undefined_episodes": 0
+        },
+        "obstacle_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 223.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 639.0
+          },
+          "undefined_episodes": 0
+        },
+        "p95_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.24713700000817576,
+            "independent_maps": 3,
+            "lower": 0.037192582967691123,
+            "upper": 0.5526421670801938
+          },
+          "undefined_episodes": 0
+        },
+        "separation_violation_pair_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        }
+      },
+      "zero_failure_exact_one_sided_95_upper": 0.6315968501359612
+    },
+    {
+      "arm": "decentralized",
+      "censored_makespans": 3,
+      "collision_maps": 2,
+      "dynamics": "kinematic",
+      "episodes": 3,
+      "fleet": 256,
+      "metrics": {
+        "aborted": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.6666666666666666,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1.0
+          },
+          "undefined_episodes": 0
+        },
+        "collision_pair_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 49.666666666666664,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 88.0
+          },
+          "undefined_episodes": 0
+        },
+        "communication_bytes": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 101173.33333333333,
+            "independent_maps": 3,
+            "lower": 67360.0,
+            "upper": 120448.0
+          },
+          "undefined_episodes": 0
+        },
+        "completion_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.546875,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.84765625
+          },
+          "undefined_episodes": 0
+        },
+        "coverage_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.534375,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.85
+          },
+          "undefined_episodes": 0
+        },
+        "deadline_misses": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 116.0,
+            "independent_maps": 3,
+            "lower": 39.0,
+            "upper": 256.0
+          },
+          "undefined_episodes": 0
+        },
+        "energy_per_completed_task_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 4.895908174738851,
+            "independent_maps": 2,
+            "lower": 4.725530140239756,
+            "upper": 5.066286209237948
+          },
+          "undefined_episodes": 1
+        },
+        "energy_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 833.9653803024436,
+            "independent_maps": 3,
+            "lower": 448.0000000000002,
+            "upper": 1028.4561004753034
+          },
+          "undefined_episodes": 0
+        },
+        "fallback_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 19934.666666666668,
+            "independent_maps": 3,
+            "lower": 19602.0,
+            "upper": 20480.0
+          },
+          "undefined_episodes": 0
+        },
+        "geofence_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 990.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1980.0
+          },
+          "undefined_episodes": 0
+        },
+        "makespan_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 80.0,
+            "independent_maps": 3,
+            "lower": 80.0,
+            "upper": 80.0
+          },
+          "undefined_episodes": 0
+        },
+        "max_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.3473576250253245,
+            "independent_maps": 3,
+            "lower": 0.016966334078460932,
+            "upper": 0.6932907910086215
+          },
+          "undefined_episodes": 0
+        },
+        "obstacle_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 343.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 961.0
+          },
+          "undefined_episodes": 0
+        },
+        "p95_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.11471970837252836,
+            "independent_maps": 3,
+            "lower": 0.01682325010187924,
+            "upper": 0.1735842910129577
+          },
+          "undefined_episodes": 0
+        },
+        "separation_violation_pair_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 133.33333333333334,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 235.0
+          },
+          "undefined_episodes": 0
+        }
+      },
+      "zero_failure_exact_one_sided_95_upper": null
+    },
+    {
+      "arm": "greedy",
+      "censored_makespans": 3,
+      "collision_maps": 0,
+      "dynamics": "kinematic",
+      "episodes": 3,
+      "fleet": 256,
+      "metrics": {
+        "aborted": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.6666666666666666,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1.0
+          },
+          "undefined_episodes": 0
+        },
+        "collision_pair_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        },
+        "communication_bytes": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 179264.0,
+            "independent_maps": 3,
+            "lower": 109280.0,
+            "upper": 228128.0
+          },
+          "undefined_episodes": 0
+        },
+        "completion_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.2994791666666667,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.8984375
+          },
+          "undefined_episodes": 0
+        },
+        "coverage_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.2994791666666667,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.8984375
+          },
+          "undefined_episodes": 0
+        },
+        "deadline_misses": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 179.33333333333334,
+            "independent_maps": 3,
+            "lower": 26.0,
+            "upper": 256.0
+          },
+          "undefined_episodes": 0
+        },
+        "energy_per_completed_task_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 4.454428060989057,
+            "independent_maps": 1,
+            "lower": 4.454428060989057,
+            "upper": 4.454428060989057
+          },
+          "undefined_episodes": 2
+        },
+        "energy_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 832.1728180091606,
+            "independent_maps": 3,
+            "lower": 448.0000000000002,
+            "upper": 1024.5184540274831
+          },
+          "undefined_episodes": 0
+        },
+        "fallback_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 20202.333333333332,
+            "independent_maps": 3,
+            "lower": 19647.0,
+            "upper": 20480.0
+          },
+          "undefined_episodes": 0
+        },
+        "geofence_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 878.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1563.0
+          },
+          "undefined_episodes": 0
+        },
+        "makespan_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 80.0,
+            "independent_maps": 3,
+            "lower": 80.0,
+            "upper": 80.0
+          },
+          "undefined_episodes": 0
+        },
+        "max_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 1.1016658053267747,
+            "independent_maps": 3,
+            "lower": 0.015536874998360872,
+            "upper": 2.3202443330083042
+          },
+          "undefined_episodes": 0
+        },
+        "obstacle_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 232.66666666666666,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 639.0
+          },
+          "undefined_episodes": 0
+        },
+        "p95_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.9242226939726,
+            "independent_maps": 3,
+            "lower": 0.015483415918424726,
+            "upper": 2.155885040992871
+          },
+          "undefined_episodes": 0
+        },
+        "separation_violation_pair_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 19.333333333333332,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 58.0
+          },
+          "undefined_episodes": 0
+        }
+      },
+      "zero_failure_exact_one_sided_95_upper": 0.6315968501359612
+    },
+    {
+      "arm": "learned",
+      "censored_makespans": 3,
+      "collision_maps": 0,
+      "dynamics": "kinematic",
+      "episodes": 3,
+      "fleet": 256,
+      "metrics": {
+        "aborted": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.6666666666666666,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1.0
+          },
+          "undefined_episodes": 0
+        },
+        "collision_pair_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        },
+        "communication_bytes": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 11304093.333333334,
+            "independent_maps": 3,
+            "lower": 5335040.0,
+            "upper": 14313472.0
+          },
+          "undefined_episodes": 0
+        },
+        "completion_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        },
+        "coverage_fraction": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        },
+        "deadline_misses": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 256.0,
+            "independent_maps": 3,
+            "lower": 256.0,
+            "upper": 256.0
+          },
+          "undefined_episodes": 0
+        },
+        "energy_per_completed_task_wh": {
+          "interval": null,
+          "undefined_episodes": 3
+        },
+        "energy_wh": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 830.7334421241264,
+            "independent_maps": 3,
+            "lower": 448.0000000000002,
+            "upper": 1023.9999999999984
+          },
+          "undefined_episodes": 0
+        },
+        "fallback_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 20480.0,
+            "independent_maps": 3,
+            "lower": 20480.0,
+            "upper": 20480.0
+          },
+          "undefined_episodes": 0
+        },
+        "geofence_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 709.6666666666666,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 1563.0
+          },
+          "undefined_episodes": 0
+        },
+        "makespan_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 80.0,
+            "independent_maps": 3,
+            "lower": 80.0,
+            "upper": 80.0
+          },
+          "undefined_episodes": 0
+        },
+        "max_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.33192133298143744,
+            "independent_maps": 3,
+            "lower": 0.08399820793420076,
+            "upper": 0.7142811249941587
+          },
+          "undefined_episodes": 0
+        },
+        "obstacle_steps": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 223.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 639.0
+          },
+          "undefined_episodes": 0
+        },
+        "p95_planning_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.32418947232266265,
+            "independent_maps": 3,
+            "lower": 0.08005287498235703,
+            "upper": 0.7017213749932125
+          },
+          "undefined_episodes": 0
+        },
+        "separation_violation_pair_s": {
+          "interval": {
+            "bootstrap_draws": 2000,
+            "confidence": 0.95,
+            "estimate": 0.0,
+            "independent_maps": 3,
+            "lower": 0.0,
+            "upper": 0.0
+          },
+          "undefined_episodes": 0
+        }
+      },
+      "zero_failure_exact_one_sided_95_upper": 0.6315968501359612
+    }
+  ],
+  "timing_host": {
+    "elapsed_s": 30.947878791950643,
+    "host": "macOS-26.5.2-arm64-arm-64bit",
+    "processor": "arm",
+    "python": "3.12.14"
+  },
+  "unattempted": 0
+}
