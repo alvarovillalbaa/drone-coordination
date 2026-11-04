@@ -1,0 +1,27 @@
+# Source register
+
+Last updated: 2026-11-04
+
+The ZIP snapshot owns research intent and acceptance. Files beside this register
+are exact extracted bytes from `eng-research-specs-2026-10-28.zip`; the Notion
+source was not independently retrieved. Mission, power, communication and noise
+coefficients are authored synthetic T2 assumptions, with no empirical provenance.
+No real flight data, imagery, private locations or human labels are ingested.
+Private research and offline reproduction are authorized; no public code/data
+redistribution license is assigned. Retain immutable lineage; corrections create
+a new dataset/study version. No personal-data deletion lineage is applicable.
+
+- [ORCA authors' project](https://gamma-web.iacs.umd.edu/ORCA/), inspected
+  2026-11-04: reciprocal avoidance uses shared responsibility and a constrained
+  velocity selection. Our simple reciprocal repulsion baseline is independently
+  authored and is not ORCA; no source code, empirical timing or guarantee is reused.
+- [PX4 multi-vehicle simulation](https://docs.px4.io/main/en/simulation/multi-vehicle-simulation),
+  inspected 2026-11-04: candidate route for a future flight-stack extension.
+  No PX4 dependency/integration was installed, run or qualified. This release's
+  acceleration adapter is a lower-fidelity local model. A future PX4 study must
+  pin an exact tested release and define its own workload/evidence gates.
+
+Method references do not validate authored vehicle coefficients or prove flight
+applicability. All research exchanges are versioned files; no sibling import is
+required at runtime. AE-01/EN-02 cards and FND-02 providers are optional and are
+not claimed as tested integrations here.

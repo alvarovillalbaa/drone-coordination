@@ -1,0 +1,36 @@
+{
+  "code": {
+    "environment.json": "34a284d0f17eaedf3cd50e63e8392a6a7c3f570ebe47a9a2f08c4e2a94b3494c",
+    "scripts/analyze.py": "6f613e8c011bb1777cc9d6f77b4ce2235728c2e3ea62d62fb18179743ded7d8c",
+    "scripts/common.py": "c950d0516da04a958d3f944ec08928eacaa76b036116d987912979e6513bec45",
+    "scripts/source_export.py": "70ec7fea3499ad98643ac865ae975d717aef0063ce9518bfdbb71c838121e54c",
+    "scripts/study.py": "dc54fc8d2f1112e3f08a193df3370ac68e32c5922e622eaa1812bf215cff1d52",
+    "scripts/train.py": "c6e6569c4d6c6d60208f5cb6261341a32802bcba2b89aef081cb46d3eb21ceb3",
+    "scripts/verify.py": "27d875c2dbaaaf98c69b6045409dfc77eaade0f10c67e77583240e53c93c1a0d",
+    "src/drone_coordination/__init__.py": "04a7281894e01371d910c51d8d6cb42cec354251bd74b7cbe91c6c4e0778317d",
+    "src/drone_coordination/__main__.py": "0fc03c84d1f8def83e1e60dd4c0fed0282d5b32bfee171abfad11ae48ca52e1f",
+    "src/drone_coordination/allocation.py": "648696a812fd55b5adfbb5e161493233475db50448e3c9280cd8d6d05a64e27d",
+    "src/drone_coordination/contracts.py": "a1c9f34ae034cfaf47649395c02e2cd8eb8322603d941723694007b8521a7b1b",
+    "src/drone_coordination/geometry.py": "57dc5d5e6e86d42f6974674986b7c722a187725262ae765649c0595c12e0c765",
+    "src/drone_coordination/scenarios.py": "6305266fdeb763022a76585218c1fdbe81acd8ee9b08fbf026bfdfc8abed3301",
+    "src/drone_coordination/simulation.py": "0b7e3b3ecd4133714e92a8bffe415135a363332b818b8016509f56d33aa749a6",
+    "tests/unit/test_workbench.py": "c510e1f57980b2afb4d75752b5d523831dd999c84b6f8756d755c23a97d6cbeb"
+  },
+  "host": "macOS-26.5.2-arm64-arm-64bit",
+  "python": "3.12.14",
+  "scheduled_runs": 256,
+  "train_fleets": [
+    4,
+    16
+  ],
+  "train_profiles": [
+    0,
+    1
+  ],
+  "train_seeds": [
+    20,
+    21,
+    22,
+    23
+  ]
+}

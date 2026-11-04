@@ -1,0 +1,554 @@
+{
+  "candidate_count": 8,
+  "information": "Only arrived tasks and noisy current state; memory is previous assignments.",
+  "ledger": [
+    {
+      "outcomes": [
+        {
+          "collision_pair_steps": 0,
+          "completion": 1.0,
+          "max_planning_s": 4.7166948206722736e-05,
+          "scenario_id": "map-20-n4-p0-kinematic",
+          "score": 0.9596444444444445
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.8125,
+          "max_planning_s": 0.0004254169762134552,
+          "scenario_id": "map-20-n16-p0-kinematic",
+          "score": 0.7723443147195798
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 1.0,
+          "max_planning_s": 2.4916953407227993e-05,
+          "scenario_id": "map-21-n4-p1-kinematic",
+          "score": 0.9597033912836134
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.9375,
+          "max_planning_s": 0.0004812499973922968,
+          "scenario_id": "map-21-n16-p1-kinematic",
+          "score": 0.8972649736644795
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 1.0,
+          "max_planning_s": 2.816703636199236e-05,
+          "scenario_id": "map-22-n4-p0-kinematic",
+          "score": 0.9596355808010892
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.875,
+          "max_planning_s": 0.00034612498711794615,
+          "scenario_id": "map-22-n16-p0-kinematic",
+          "score": 0.8348428509344382
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.75,
+          "max_planning_s": 6.308301817625761e-05,
+          "scenario_id": "map-23-n4-p1-kinematic",
+          "score": 0.7097201580632418
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 1.0,
+          "max_planning_s": 0.0012046659830957651,
+          "scenario_id": "map-23-n16-p1-kinematic",
+          "score": 0.9597436168547461
+        }
+      ],
+      "score": 0.8816124163457041,
+      "weights": [
+        1.0,
+        0.25,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "outcomes": [
+        {
+          "collision_pair_steps": 0,
+          "completion": 1.0,
+          "max_planning_s": 2.9082992114126682e-05,
+          "scenario_id": "map-20-n4-p0-kinematic",
+          "score": 0.9596444444444445
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.8125,
+          "max_planning_s": 0.0002770000137388706,
+          "scenario_id": "map-20-n16-p0-kinematic",
+          "score": 0.7723443147195798
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 1.0,
+          "max_planning_s": 2.6916968636214733e-05,
+          "scenario_id": "map-21-n4-p1-kinematic",
+          "score": 0.9597033912836134
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.9375,
+          "max_planning_s": 0.00048400007653981447,
+          "scenario_id": "map-21-n16-p1-kinematic",
+          "score": 0.8972649736644795
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 1.0,
+          "max_planning_s": 3.033305983990431e-05,
+          "scenario_id": "map-22-n4-p0-kinematic",
+          "score": 0.9596355808010892
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.875,
+          "max_planning_s": 0.0003420839784666896,
+          "scenario_id": "map-22-n16-p0-kinematic",
+          "score": 0.8348428509344382
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.75,
+          "max_planning_s": 6.370805203914642e-05,
+          "scenario_id": "map-23-n4-p1-kinematic",
+          "score": 0.7097201580632418
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 1.0,
+          "max_planning_s": 0.0011931669432669878,
+          "scenario_id": "map-23-n16-p1-kinematic",
+          "score": 0.9597436168547461
+        }
+      ],
+      "score": 0.8816124163457041,
+      "weights": [
+        1.0,
+        0.25,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "outcomes": [
+        {
+          "collision_pair_steps": 0,
+          "completion": 1.0,
+          "max_planning_s": 2.837507054209709e-05,
+          "scenario_id": "map-20-n4-p0-kinematic",
+          "score": 0.9596444444444445
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.875,
+          "max_planning_s": 0.00028612499590963125,
+          "scenario_id": "map-20-n16-p0-kinematic",
+          "score": 0.8348269536084687
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 1.0,
+          "max_planning_s": 2.416700590401888e-05,
+          "scenario_id": "map-21-n4-p1-kinematic",
+          "score": 0.9597033912836134
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.9375,
+          "max_planning_s": 0.000494083040393889,
+          "scenario_id": "map-21-n16-p1-kinematic",
+          "score": 0.8972649736644795
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 1.0,
+          "max_planning_s": 2.7916976250708103e-05,
+          "scenario_id": "map-22-n4-p0-kinematic",
+          "score": 0.9596355808010892
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.875,
+          "max_planning_s": 0.0004964160034433007,
+          "scenario_id": "map-22-n16-p0-kinematic",
+          "score": 0.8348428509344382
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.75,
+          "max_planning_s": 9.85830556601286e-05,
+          "scenario_id": "map-23-n4-p1-kinematic",
+          "score": 0.7097201580632418
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.9375,
+          "max_planning_s": 0.0010504579404368997,
+          "scenario_id": "map-23-n16-p1-kinematic",
+          "score": 0.8972341506569563
+        }
+      ],
+      "score": 0.8816090629320915,
+      "weights": [
+        1.0,
+        0.25,
+        2.0,
+        0.0
+      ]
+    },
+    {
+      "outcomes": [
+        {
+          "collision_pair_steps": 0,
+          "completion": 1.0,
+          "max_planning_s": 2.9875081963837147e-05,
+          "scenario_id": "map-20-n4-p0-kinematic",
+          "score": 0.9596444444444445
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.875,
+          "max_planning_s": 0.00031741708517074585,
+          "scenario_id": "map-20-n16-p0-kinematic",
+          "score": 0.8348269536084687
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 1.0,
+          "max_planning_s": 2.5082961656153202e-05,
+          "scenario_id": "map-21-n4-p1-kinematic",
+          "score": 0.9597033912836134
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.9375,
+          "max_planning_s": 0.00048275000881403685,
+          "scenario_id": "map-21-n16-p1-kinematic",
+          "score": 0.8972649736644795
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 1.0,
+          "max_planning_s": 2.837507054209709e-05,
+          "scenario_id": "map-22-n4-p0-kinematic",
+          "score": 0.9596355808010892
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.875,
+          "max_planning_s": 0.00034370901994407177,
+          "scenario_id": "map-22-n16-p0-kinematic",
+          "score": 0.8348428509344382
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.75,
+          "max_planning_s": 6.400002166628838e-05,
+          "scenario_id": "map-23-n4-p1-kinematic",
+          "score": 0.7097201580632418
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.9375,
+          "max_planning_s": 0.001280499971471727,
+          "scenario_id": "map-23-n16-p1-kinematic",
+          "score": 0.8972341506569563
+        }
+      ],
+      "score": 0.8816090629320915,
+      "weights": [
+        1.0,
+        0.25,
+        2.0,
+        1.0
+      ]
+    },
+    {
+      "outcomes": [
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.75,
+          "max_planning_s": 0.00012574996799230576,
+          "scenario_id": "map-20-n4-p0-kinematic",
+          "score": 0.7096470987000936
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.8125,
+          "max_planning_s": 0.0003664169926196337,
+          "scenario_id": "map-20-n16-p0-kinematic",
+          "score": 0.7722534814882254
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 1.0,
+          "max_planning_s": 2.4707987904548645e-05,
+          "scenario_id": "map-21-n4-p1-kinematic",
+          "score": 0.9597033912836134
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.9375,
+          "max_planning_s": 0.0004867500392720103,
+          "scenario_id": "map-21-n16-p1-kinematic",
+          "score": 0.8972649736644795
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 1.0,
+          "max_planning_s": 3.358302637934685e-05,
+          "scenario_id": "map-22-n4-p0-kinematic",
+          "score": 0.9596355808010892
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 1.0,
+          "max_planning_s": 0.00028479204047471285,
+          "scenario_id": "map-22-n16-p0-kinematic",
+          "score": 0.9597887794656811
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.75,
+          "max_planning_s": 6.524997297674417e-05,
+          "scenario_id": "map-23-n4-p1-kinematic",
+          "score": 0.7097201580632418
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.9375,
+          "max_planning_s": 0.0010787079809233546,
+          "scenario_id": "map-23-n16-p1-kinematic",
+          "score": 0.8972281750458627
+        }
+      ],
+      "score": 0.8581552048140358,
+      "weights": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "outcomes": [
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.75,
+          "max_planning_s": 0.00012337497901171446,
+          "scenario_id": "map-20-n4-p0-kinematic",
+          "score": 0.7096470987000936
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.8125,
+          "max_planning_s": 0.0003439169377088547,
+          "scenario_id": "map-20-n16-p0-kinematic",
+          "score": 0.7722534814882254
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 1.0,
+          "max_planning_s": 2.562499139457941e-05,
+          "scenario_id": "map-21-n4-p1-kinematic",
+          "score": 0.9597033912836134
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.9375,
+          "max_planning_s": 0.0004807909717783332,
+          "scenario_id": "map-21-n16-p1-kinematic",
+          "score": 0.8972649736644795
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 1.0,
+          "max_planning_s": 3.112491685897112e-05,
+          "scenario_id": "map-22-n4-p0-kinematic",
+          "score": 0.9596355808010892
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 1.0,
+          "max_planning_s": 0.00028508296236395836,
+          "scenario_id": "map-22-n16-p0-kinematic",
+          "score": 0.9597887794656811
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.75,
+          "max_planning_s": 7.075001485645771e-05,
+          "scenario_id": "map-23-n4-p1-kinematic",
+          "score": 0.7097201580632418
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.9375,
+          "max_planning_s": 0.0010802079923450947,
+          "scenario_id": "map-23-n16-p1-kinematic",
+          "score": 0.8972281750458627
+        }
+      ],
+      "score": 0.8581552048140358,
+      "weights": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "outcomes": [
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.75,
+          "max_planning_s": 0.00012279103975743055,
+          "scenario_id": "map-20-n4-p0-kinematic",
+          "score": 0.7096470987000936
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.8125,
+          "max_planning_s": 0.00036654097493737936,
+          "scenario_id": "map-20-n16-p0-kinematic",
+          "score": 0.7722534814882254
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 1.0,
+          "max_planning_s": 2.4540931917726994e-05,
+          "scenario_id": "map-21-n4-p1-kinematic",
+          "score": 0.9597033912836134
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.9375,
+          "max_planning_s": 0.000478541012853384,
+          "scenario_id": "map-21-n16-p1-kinematic",
+          "score": 0.8972649736644795
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 1.0,
+          "max_planning_s": 2.845795825123787e-05,
+          "scenario_id": "map-22-n4-p0-kinematic",
+          "score": 0.9596355808010892
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 1.0,
+          "max_planning_s": 0.0002994589740410447,
+          "scenario_id": "map-22-n16-p0-kinematic",
+          "score": 0.9597887794656811
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.75,
+          "max_planning_s": 6.499991286545992e-05,
+          "scenario_id": "map-23-n4-p1-kinematic",
+          "score": 0.7097201580632418
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.625,
+          "max_planning_s": 0.0011398749193176627,
+          "scenario_id": "map-23-n16-p1-kinematic",
+          "score": 0.5847858611869012
+        }
+      ],
+      "score": 0.8190999155816656,
+      "weights": [
+        1.0,
+        1.0,
+        2.0,
+        0.0
+      ]
+    },
+    {
+      "outcomes": [
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.75,
+          "max_planning_s": 0.00012458395212888718,
+          "scenario_id": "map-20-n4-p0-kinematic",
+          "score": 0.7096470987000936
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.8125,
+          "max_planning_s": 0.0003416669787839055,
+          "scenario_id": "map-20-n16-p0-kinematic",
+          "score": 0.7722534814882254
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 1.0,
+          "max_planning_s": 2.4707987904548645e-05,
+          "scenario_id": "map-21-n4-p1-kinematic",
+          "score": 0.9597033912836134
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.9375,
+          "max_planning_s": 0.00047991599421948195,
+          "scenario_id": "map-21-n16-p1-kinematic",
+          "score": 0.8972649736644795
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 1.0,
+          "max_planning_s": 2.9125018045306206e-05,
+          "scenario_id": "map-22-n4-p0-kinematic",
+          "score": 0.9596355808010892
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 1.0,
+          "max_planning_s": 0.00028970802668482065,
+          "scenario_id": "map-22-n16-p0-kinematic",
+          "score": 0.9597887794656811
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.75,
+          "max_planning_s": 6.708304863423109e-05,
+          "scenario_id": "map-23-n4-p1-kinematic",
+          "score": 0.7097201580632418
+        },
+        {
+          "collision_pair_steps": 0,
+          "completion": 0.625,
+          "max_planning_s": 0.0010917920153588057,
+          "scenario_id": "map-23-n16-p1-kinematic",
+          "score": 0.5847858611869012
+        }
+      ],
+      "score": 0.8190999155816656,
+      "weights": [
+        1.0,
+        1.0,
+        2.0,
+        1.0
+      ]
+    }
+  ],
+  "limitations": "Empirically selected tiny linear policy; no real-world training, LLM or learned dynamics.",
+  "method": "learned",
+  "schema": "ae04-allocator-card-v1",
+  "selected_index": 0,
+  "selection": "Maximum training objective, ties earliest candidate; no test data.",
+  "training_cases_sha256": "d507d9e55449c6d5fa0cf61d65c1a62ac0d626883187841146ab4480ffffbe95",
+  "weights": [
+    1.0,
+    0.25,
+    0.0,
+    0.0
+  ]
+}
