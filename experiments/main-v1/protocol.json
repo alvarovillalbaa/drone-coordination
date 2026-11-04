@@ -1,0 +1,50 @@
+{
+  "ablations": true,
+  "analysis": "2000 seeded whole-map bootstrap draws, equal-weight layouts; paired per-layout effects average nested fleet variants. Bonferroni 97.5% intervals for two primary hypotheses, descriptive 95% per-level intervals; exact one-sided zero-collision map bound only conditional on synthetic sampling. Undefined ratios counted and never imputed. No optional stopping or outcome exclusions.",
+  "budget_fairness": "Every method receives eight training configurations and same observations, tasks, link, compute limit and fault stream. The decentralized information restriction is an explicit intervention. Actual reference host latency and abstract serialization bytes measured separately; no distributed-hardware speedup claim.",
+  "design": "Fractional sensitivity matrix: four fleets crossed with 12 layouts; profile seed%8 spans density, arrivals, payload heterogeneity, delay/dropout, localization error, wind and two fallback injections. Factors share profiles and are confounded; do not claim isolated causal effects from profile comparisons. Four one-factor learned ablations per lightweight scenario. Separate 2/8 acceleration fleets per layout, four base methods.",
+  "freeze_scope": "All existing source, unit tests, scientific scripts, environment, protocol, cases and allocator cards hashed. New publication/contract/export documentation utilities outside scientific scope may be added and checked separately. Existing frozen files cannot change.",
+  "hypotheses": {
+    "H1": "Decentralized minus auction host maximum planning-latency growth (256 minus 4 vehicles) < 0. Also show coverage, energy, bytes and constraints so latency is not equated with mission superiority.",
+    "H2": "Learned minus auction completion at heldout 64/256 sizes > 0.05, without higher collision-episode rate. Null: no practically useful improvement. Generalization gaps at new maps/communication reported separately.",
+    "RQ3": "No LLM provider is selected or called. Typed proposal validation is implemented; usefulness of an LLM remains untested. The scoped candidate for R3 acceptance is learned allocation."
+  },
+  "independent_unit": "12 independent seeded task/start layouts conditional on three authored map templates; fleet variants and fidelity runs nested. Not drones or timesteps as replicates.",
+  "limits": "No validated aircraft dynamics, PX4 integration, physical test, rare-event operational safety, LLM result, real network/hardware measurement or certification evidence. No proprietary sibling import or service.",
+  "map_seeds": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011
+  ],
+  "metrics": "Completion, Wh/completed task (undefined at zero), censored makespan, worst planning latency and collision/separation constraints are primary family. All scheduled denominators, energy, coverage, bytes, deadline misses, aborts, fallback and latency p95 beside them. Two primary hypothesis intervals adjusted; other metrics descriptive.",
+  "numerical_checks": "Independent Decimal representative energy/dynamics residual <1e-9. Analytic fixtures and swept broad-phase checks. Separate 1/0.5/0.25 s acceleration refinement is discrepancy evidence, not a flight-credibility gate; report discrete completion changes and energy differences.",
+  "protocol_id": "ae04-main-v1",
+  "review": "Human scientific review deferred by explicit user instruction; independent formula/ledger checks and second-interpreter gitless replay required. No physical/product extension.",
+  "rights": "Authored hypothetical T2 private research fixtures; no real people, imagery or flight logs. No public redistribution license assigned.",
+  "sample_size": {
+    "budget": "480 episodes: 48 lightweight cases x8 arms +24 acceleration cases x4 arms. 80 simulated seconds each; 2 host seconds/proposal; no provider calls/retries/spend. Pilot 48 episodes completed on existing CPU in bounded seconds. Main expected under five minutes and compressed evidence under 20 MiB.",
+    "chosen_maps": 12,
+    "normal_planning_approximation": "n=(2.24*SD/0.1)^2 gives 0.22 maps for heldout sizes; conservative all-size SD gives 6.84. Select 12 maps to cover three templates and eight profiles. Three-map pilot is unstable: no population power or rare-event claim.",
+    "pilot_heldout_size_completion_differences": [
+      -0.0078125,
+      -0.0390625,
+      0.0
+    ],
+    "pilot_maps": 3,
+    "pilot_sd_all_size_difference": 0.11668730053767991,
+    "pilot_sd_heldout_size_difference": 0.020669932117692115,
+    "target_completion_halfwidth": 0.1
+  },
+  "splits": "Training seeds 20..23, only 4/16 fleets, profiles 0/1, training-open/training-blocks templates. Pilot seeds 100..102. Main seeds 1000..1011, open/blocks/corridor templates; corridor geometry family, sizes 64/256 and communication delay/dropout regimes 3s/25% and 5s/50% held out from training. All recipes public; no secret real-world holdout.",
+  "stage": "confirmatory_synthetic",
+  "stopping": "Exhaust all 480 scheduled slots, retain timeout/invalid proposal/communication failure/fallback/abort and simulator exception records. No retries or extra favorable cases. Execution exceptions must be investigated and require a new version for corrections."
+}

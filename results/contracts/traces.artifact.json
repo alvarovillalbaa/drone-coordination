@@ -1,0 +1,31 @@
+{
+  "artifact_id": "ae04-traces",
+  "artifact_type": "civilian-fleet-traces",
+  "evidence_class": "simulated",
+  "limitations": [
+    "Authored synthetic scenarios and uncalibrated vehicle/communication coefficients.",
+    "Kinematic scaling and acceleration dynamics are separate; no measured flight validation.",
+    "No LLM, operational safety, certification or product qualification claim."
+  ],
+  "payload_path": "results/main-v1/runs.json.gz",
+  "payload_schema": "urn:ae04:traces:v1",
+  "payload_sha256": "687ea16d431b5a00b70634063c8d805b2c19f0d1e651d17e1c089feaa85d0489",
+  "producer_version": "0.1.0",
+  "project_id": "AE-04",
+  "provenance": {
+    "created_at": "2026-11-04T22:42:17.781958+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "ea5e22253b0ecceac674bee52be587638fd5326c",
+    "source_refs": [
+      "docs/sources/AE-04-drone-coordination.md",
+      "experiments/main-v1/freeze.json"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "communication": "byte",
+    "energy": "Wh",
+    "position": "m ENU",
+    "time": "s"
+  }
+}

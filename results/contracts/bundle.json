@@ -1,0 +1,430 @@
+{
+  "bindings": {
+    "dependency_lock": {
+      "locator": "environment.json",
+      "sha256": "34a284d0f17eaedf3cd50e63e8392a6a7c3f570ebe47a9a2f08c4e2a94b3494c"
+    },
+    "protocol": {
+      "locator": "experiments/main-v1/protocol.json",
+      "sha256": "565ec69c67eaaf6ac5a5f115b304f42c14d2a3becdaa614668abd2ea18ae21a9"
+    }
+  },
+  "dataset": {
+    "accessed_on": "2026-11-04",
+    "dataset_id": "ae04-synthetic-layouts-v1",
+    "evidence_class": "synthetic_fixture",
+    "limitations": [
+      "Authored synthetic scenarios and uncalibrated vehicle/communication coefficients.",
+      "Kinematic scaling and acceleration dynamics are separate; no measured flight validation.",
+      "No LLM, operational safety, certification or product qualification claim."
+    ],
+    "parent_dataset_ids": [],
+    "payload": {
+      "artifact_id": "ae04-scenarios",
+      "hash_scope": "payload",
+      "locator": "experiments/main-v1/cases.json.gz",
+      "sha256": "8bd3cb10512f8984b8cb415afe3f0306e615abbf5cc2dbb1795386dc3082423b"
+    },
+    "project_id": "AE-04",
+    "rights": {
+      "allowed_uses": [
+        "private research",
+        "offline reproduction"
+      ],
+      "basis": "Authored fixtures for user-authorized private research",
+      "redistribution": "requires_review",
+      "status": "permission_confirmed"
+    },
+    "row_count": 72,
+    "schema_version": "0.1.0",
+    "sensitivity": "synthetic_only",
+    "source_url": "urn:ae04:authored:scenarios:v1",
+    "source_version": "1",
+    "split_policy": {
+      "deduplication_policy": "Disjoint training/pilot/main seeds; complete geometry families and sizes held out as declared",
+      "grouping_key": "seeded map layout; fleet and fidelity variants nested",
+      "holdout_access_policy": "Training seeds 20..23, only 4/16 fleets, profiles 0/1, training-open/training-blocks templates. Pilot seeds 100..102. Main seeds 1000..1011, open/blocks/corridor templates; corridor geometry family, sizes 64/256 and communication delay/dropout regimes 3s/25% and 5s/50% held out from training. All recipes public; no secret real-world holdout.",
+      "time_policy": "Mission-relative seconds; all future task arrivals hidden from allocators"
+    },
+    "splits": [
+      {
+        "name": "heldout-synthetic",
+        "record_ids": [
+          "map-1000-n4-p0-kinematic",
+          "map-1000-n16-p0-kinematic",
+          "map-1000-n64-p0-kinematic",
+          "map-1000-n256-p0-kinematic",
+          "map-1000-n2-p0-acceleration",
+          "map-1000-n8-p0-acceleration",
+          "map-1001-n4-p1-kinematic",
+          "map-1001-n16-p1-kinematic",
+          "map-1001-n64-p1-kinematic",
+          "map-1001-n256-p1-kinematic",
+          "map-1001-n2-p1-acceleration",
+          "map-1001-n8-p1-acceleration",
+          "map-1002-n4-p2-kinematic",
+          "map-1002-n16-p2-kinematic",
+          "map-1002-n64-p2-kinematic",
+          "map-1002-n256-p2-kinematic",
+          "map-1002-n2-p2-acceleration",
+          "map-1002-n8-p2-acceleration",
+          "map-1003-n4-p3-kinematic",
+          "map-1003-n16-p3-kinematic",
+          "map-1003-n64-p3-kinematic",
+          "map-1003-n256-p3-kinematic",
+          "map-1003-n2-p3-acceleration",
+          "map-1003-n8-p3-acceleration",
+          "map-1004-n4-p4-kinematic",
+          "map-1004-n16-p4-kinematic",
+          "map-1004-n64-p4-kinematic",
+          "map-1004-n256-p4-kinematic",
+          "map-1004-n2-p4-acceleration",
+          "map-1004-n8-p4-acceleration",
+          "map-1005-n4-p5-kinematic",
+          "map-1005-n16-p5-kinematic",
+          "map-1005-n64-p5-kinematic",
+          "map-1005-n256-p5-kinematic",
+          "map-1005-n2-p5-acceleration",
+          "map-1005-n8-p5-acceleration",
+          "map-1006-n4-p6-kinematic",
+          "map-1006-n16-p6-kinematic",
+          "map-1006-n64-p6-kinematic",
+          "map-1006-n256-p6-kinematic",
+          "map-1006-n2-p6-acceleration",
+          "map-1006-n8-p6-acceleration",
+          "map-1007-n4-p7-kinematic",
+          "map-1007-n16-p7-kinematic",
+          "map-1007-n64-p7-kinematic",
+          "map-1007-n256-p7-kinematic",
+          "map-1007-n2-p7-acceleration",
+          "map-1007-n8-p7-acceleration",
+          "map-1008-n4-p0-kinematic",
+          "map-1008-n16-p0-kinematic",
+          "map-1008-n64-p0-kinematic",
+          "map-1008-n256-p0-kinematic",
+          "map-1008-n2-p0-acceleration",
+          "map-1008-n8-p0-acceleration",
+          "map-1009-n4-p1-kinematic",
+          "map-1009-n16-p1-kinematic",
+          "map-1009-n64-p1-kinematic",
+          "map-1009-n256-p1-kinematic",
+          "map-1009-n2-p1-acceleration",
+          "map-1009-n8-p1-acceleration",
+          "map-1010-n4-p2-kinematic",
+          "map-1010-n16-p2-kinematic",
+          "map-1010-n64-p2-kinematic",
+          "map-1010-n256-p2-kinematic",
+          "map-1010-n2-p2-acceleration",
+          "map-1010-n8-p2-acceleration",
+          "map-1011-n4-p3-kinematic",
+          "map-1011-n16-p3-kinematic",
+          "map-1011-n64-p3-kinematic",
+          "map-1011-n256-p3-kinematic",
+          "map-1011-n2-p3-acceleration",
+          "map-1011-n8-p3-acceleration"
+        ]
+      }
+    ]
+  },
+  "experiment": {
+    "analysis_plan": "2000 seeded whole-map bootstrap draws, equal-weight layouts; paired per-layout effects average nested fleet variants. Bonferroni 97.5% intervals for two primary hypotheses, descriptive 95% per-level intervals; exact one-sided zero-collision map bound only conditional on synthetic sampling. Undefined ratios counted and never imputed. No optional stopping or outcome exclusions.",
+    "arms": [
+      {
+        "arm_id": "auction",
+        "budget": {
+          "max_input_tokens": 0,
+          "max_model_calls": 0,
+          "max_output_tokens": 0,
+          "max_spend": {
+            "amount": 0,
+            "currency": "EUR"
+          },
+          "max_tool_calls": 0,
+          "max_wall_time_ms": 2000
+        },
+        "configuration_ref": "experiments/main-v1/allocators.json",
+        "configuration_sha256": "014d4271cc6b95ea01ebc2e9974f2a4c0747f075ff609baf3d7b05641131366f",
+        "kind": "classical"
+      },
+      {
+        "arm_id": "decentralized",
+        "budget": {
+          "max_input_tokens": 0,
+          "max_model_calls": 0,
+          "max_output_tokens": 0,
+          "max_spend": {
+            "amount": 0,
+            "currency": "EUR"
+          },
+          "max_tool_calls": 0,
+          "max_wall_time_ms": 2000
+        },
+        "configuration_ref": "experiments/main-v1/allocators.json",
+        "configuration_sha256": "014d4271cc6b95ea01ebc2e9974f2a4c0747f075ff609baf3d7b05641131366f",
+        "kind": "classical"
+      },
+      {
+        "arm_id": "greedy",
+        "budget": {
+          "max_input_tokens": 0,
+          "max_model_calls": 0,
+          "max_output_tokens": 0,
+          "max_spend": {
+            "amount": 0,
+            "currency": "EUR"
+          },
+          "max_tool_calls": 0,
+          "max_wall_time_ms": 2000
+        },
+        "configuration_ref": "experiments/main-v1/allocators.json",
+        "configuration_sha256": "014d4271cc6b95ea01ebc2e9974f2a4c0747f075ff609baf3d7b05641131366f",
+        "kind": "classical"
+      },
+      {
+        "arm_id": "learned",
+        "budget": {
+          "max_input_tokens": 0,
+          "max_model_calls": 0,
+          "max_output_tokens": 0,
+          "max_spend": {
+            "amount": 0,
+            "currency": "EUR"
+          },
+          "max_tool_calls": 0,
+          "max_wall_time_ms": 2000
+        },
+        "configuration_ref": "experiments/main-v1/allocators.json",
+        "configuration_sha256": "014d4271cc6b95ea01ebc2e9974f2a4c0747f075ff609baf3d7b05641131366f",
+        "kind": "model"
+      },
+      {
+        "arm_id": "learned-no-comm-fault",
+        "budget": {
+          "max_input_tokens": 0,
+          "max_model_calls": 0,
+          "max_output_tokens": 0,
+          "max_spend": {
+            "amount": 0,
+            "currency": "EUR"
+          },
+          "max_tool_calls": 0,
+          "max_wall_time_ms": 2000
+        },
+        "configuration_ref": "experiments/main-v1/allocators.json",
+        "configuration_sha256": "014d4271cc6b95ea01ebc2e9974f2a4c0747f075ff609baf3d7b05641131366f",
+        "kind": "model"
+      },
+      {
+        "arm_id": "learned-no-filter",
+        "budget": {
+          "max_input_tokens": 0,
+          "max_model_calls": 0,
+          "max_output_tokens": 0,
+          "max_spend": {
+            "amount": 0,
+            "currency": "EUR"
+          },
+          "max_tool_calls": 0,
+          "max_wall_time_ms": 2000
+        },
+        "configuration_ref": "experiments/main-v1/allocators.json",
+        "configuration_sha256": "014d4271cc6b95ea01ebc2e9974f2a4c0747f075ff609baf3d7b05641131366f",
+        "kind": "model"
+      },
+      {
+        "arm_id": "learned-no-memory",
+        "budget": {
+          "max_input_tokens": 0,
+          "max_model_calls": 0,
+          "max_output_tokens": 0,
+          "max_spend": {
+            "amount": 0,
+            "currency": "EUR"
+          },
+          "max_tool_calls": 0,
+          "max_wall_time_ms": 2000
+        },
+        "configuration_ref": "experiments/main-v1/allocators.json",
+        "configuration_sha256": "014d4271cc6b95ea01ebc2e9974f2a4c0747f075ff609baf3d7b05641131366f",
+        "kind": "model"
+      },
+      {
+        "arm_id": "learned-no-reciprocal",
+        "budget": {
+          "max_input_tokens": 0,
+          "max_model_calls": 0,
+          "max_output_tokens": 0,
+          "max_spend": {
+            "amount": 0,
+            "currency": "EUR"
+          },
+          "max_tool_calls": 0,
+          "max_wall_time_ms": 2000
+        },
+        "configuration_ref": "experiments/main-v1/allocators.json",
+        "configuration_sha256": "014d4271cc6b95ea01ebc2e9974f2a4c0747f075ff609baf3d7b05641131366f",
+        "kind": "model"
+      }
+    ],
+    "code_revision": "ea5e22253b0ecceac674bee52be587638fd5326c",
+    "dependency_lock_sha256": "34a284d0f17eaedf3cd50e63e8392a6a7c3f570ebe47a9a2f08c4e2a94b3494c",
+    "experiment_id": "ae04-main-v1",
+    "failure_policy": "Exhaust all 480 scheduled slots, retain timeout/invalid proposal/communication failure/fallback/abort and simulator exception records. No retries or extra favorable cases. Execution exceptions must be investigated and require a new version for corrections.",
+    "independent_unit": "12 independent seeded task/start layouts conditional on three authored map templates; fleet variants and fidelity runs nested. Not drones or timesteps as replicates.",
+    "input_artifacts": [
+      {
+        "artifact_id": "ae04-scenarios",
+        "hash_scope": "payload",
+        "locator": "experiments/main-v1/cases.json.gz",
+        "sha256": "8bd3cb10512f8984b8cb415afe3f0306e615abbf5cc2dbb1795386dc3082423b"
+      }
+    ],
+    "input_manifests": [
+      {
+        "artifact_id": "ae04-scenarios-manifest",
+        "hash_scope": "manifest",
+        "locator": "results/contracts/scenarios.artifact.json",
+        "sha256": "4db080c900439043d2078ab5f5f58213ce36c83e225ca61743b302e335d39748"
+      },
+      {
+        "artifact_id": "ae04-dataset-manifest",
+        "hash_scope": "manifest",
+        "locator": "results/contracts/dataset.json",
+        "sha256": "082c7be218b09db9383d8d6030c2e3e5442306b78206eeae8f7e7801bf9c5c9c"
+      }
+    ],
+    "limitations": [
+      "Authored synthetic scenarios and uncalibrated vehicle/communication coefficients.",
+      "Kinematic scaling and acceleration dynamics are separate; no measured flight validation.",
+      "No LLM, operational safety, certification or product qualification claim."
+    ],
+    "metrics": [
+      {
+        "aggregation": "Equal-weight per-map means over fleet/fidelity variants; diagnostics separated in analysis.",
+        "definition": "Completed tasks divided by all scheduled tasks, with episode means per map.",
+        "denominator": "All scheduled episodes; failures retained; zero completion counted.",
+        "direction": "maximize",
+        "metric_id": "task-completion",
+        "unit": "fraction"
+      }
+    ],
+    "primary_metric_id": "task-completion",
+    "project_id": "AE-04",
+    "protocol_id": "ae04-main-v1",
+    "protocol_sha256": "565ec69c67eaaf6ac5a5f115b304f42c14d2a3becdaa614668abd2ea18ae21a9",
+    "repetitions_per_scenario": 1,
+    "scenario_ids": [
+      "map-1000-n4-p0-kinematic",
+      "map-1000-n16-p0-kinematic",
+      "map-1000-n64-p0-kinematic",
+      "map-1000-n256-p0-kinematic",
+      "map-1000-n2-p0-acceleration",
+      "map-1000-n8-p0-acceleration",
+      "map-1001-n4-p1-kinematic",
+      "map-1001-n16-p1-kinematic",
+      "map-1001-n64-p1-kinematic",
+      "map-1001-n256-p1-kinematic",
+      "map-1001-n2-p1-acceleration",
+      "map-1001-n8-p1-acceleration",
+      "map-1002-n4-p2-kinematic",
+      "map-1002-n16-p2-kinematic",
+      "map-1002-n64-p2-kinematic",
+      "map-1002-n256-p2-kinematic",
+      "map-1002-n2-p2-acceleration",
+      "map-1002-n8-p2-acceleration",
+      "map-1003-n4-p3-kinematic",
+      "map-1003-n16-p3-kinematic",
+      "map-1003-n64-p3-kinematic",
+      "map-1003-n256-p3-kinematic",
+      "map-1003-n2-p3-acceleration",
+      "map-1003-n8-p3-acceleration",
+      "map-1004-n4-p4-kinematic",
+      "map-1004-n16-p4-kinematic",
+      "map-1004-n64-p4-kinematic",
+      "map-1004-n256-p4-kinematic",
+      "map-1004-n2-p4-acceleration",
+      "map-1004-n8-p4-acceleration",
+      "map-1005-n4-p5-kinematic",
+      "map-1005-n16-p5-kinematic",
+      "map-1005-n64-p5-kinematic",
+      "map-1005-n256-p5-kinematic",
+      "map-1005-n2-p5-acceleration",
+      "map-1005-n8-p5-acceleration",
+      "map-1006-n4-p6-kinematic",
+      "map-1006-n16-p6-kinematic",
+      "map-1006-n64-p6-kinematic",
+      "map-1006-n256-p6-kinematic",
+      "map-1006-n2-p6-acceleration",
+      "map-1006-n8-p6-acceleration",
+      "map-1007-n4-p7-kinematic",
+      "map-1007-n16-p7-kinematic",
+      "map-1007-n64-p7-kinematic",
+      "map-1007-n256-p7-kinematic",
+      "map-1007-n2-p7-acceleration",
+      "map-1007-n8-p7-acceleration",
+      "map-1008-n4-p0-kinematic",
+      "map-1008-n16-p0-kinematic",
+      "map-1008-n64-p0-kinematic",
+      "map-1008-n256-p0-kinematic",
+      "map-1008-n2-p0-acceleration",
+      "map-1008-n8-p0-acceleration",
+      "map-1009-n4-p1-kinematic",
+      "map-1009-n16-p1-kinematic",
+      "map-1009-n64-p1-kinematic",
+      "map-1009-n256-p1-kinematic",
+      "map-1009-n2-p1-acceleration",
+      "map-1009-n8-p1-acceleration",
+      "map-1010-n4-p2-kinematic",
+      "map-1010-n16-p2-kinematic",
+      "map-1010-n64-p2-kinematic",
+      "map-1010-n256-p2-kinematic",
+      "map-1010-n2-p2-acceleration",
+      "map-1010-n8-p2-acceleration",
+      "map-1011-n4-p3-kinematic",
+      "map-1011-n16-p3-kinematic",
+      "map-1011-n64-p3-kinematic",
+      "map-1011-n256-p3-kinematic",
+      "map-1011-n2-p3-acceleration",
+      "map-1011-n8-p3-acceleration"
+    ],
+    "schema_version": "0.1.0",
+    "seed_policy": "Frozen synthetic recipes; no random policy responses; whole-seed bootstrap.",
+    "split_policy": "Training seeds 20..23, only 4/16 fleets, profiles 0/1, training-open/training-blocks templates. Pilot seeds 100..102. Main seeds 1000..1011, open/blocks/corridor templates; corridor geometry family, sizes 64/256 and communication delay/dropout regimes 3s/25% and 5s/50% held out from training. All recipes public; no secret real-world holdout.",
+    "stopping_rule": "Exhaust all 480 scheduled slots, retain timeout/invalid proposal/communication failure/fallback/abort and simulator exception records. No retries or extra favorable cases. Execution exceptions must be investigated and require a new version for corrections.",
+    "study_stage": "confirmatory"
+  },
+  "result": {
+    "analysis_artifact": {
+      "artifact_id": "ae04-analysis",
+      "hash_scope": "payload",
+      "locator": "reports/main-v1/analysis.json",
+      "sha256": "25bf499bfaa3412dabf016816d085eef2fc3c9042137f784a80b7d0c7518ee3e"
+    },
+    "arm_id": "auction",
+    "attempted_count": 72,
+    "estimate": {
+      "method": "All scheduled equal-weight map means; detailed per-fidelity uncertainty in analysis.",
+      "status": "reported",
+      "unit": "fraction",
+      "value": 0.3404947916666667
+    },
+    "evidence_class": "simulated",
+    "experiment_id": "ae04-main-v1",
+    "failed_count": 0,
+    "failures": [],
+    "independent_unit_count": 12,
+    "limitations": [
+      "Authored synthetic scenarios and uncalibrated vehicle/communication coefficients.",
+      "Kinematic scaling and acceleration dynamics are separate; no measured flight validation.",
+      "No LLM, operational safety, certification or product qualification claim."
+    ],
+    "metric_id": "task-completion",
+    "project_id": "AE-04",
+    "result_id": "ae04-auction",
+    "scheduled_count": 72,
+    "schema_version": "0.1.0",
+    "unattempted_count": 0,
+    "unattempted_reasons": [],
+    "valid_count": 72
+  }
+}

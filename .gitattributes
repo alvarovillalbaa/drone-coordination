@@ -1,0 +1,2 @@
+# Preserve exact quoted ZIP source bytes, including Markdown hard breaks.
+docs/sources/*.md whitespace=-blank-at-eol

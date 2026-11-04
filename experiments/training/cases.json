@@ -1,0 +1,2846 @@
+[
+  {
+    "accel_m_s2": 2.0,
+    "altitude_m": 20.0,
+    "capacity_wh": 20.0,
+    "cell_m": 8.0,
+    "collision_m": 1.0,
+    "delay_s": 0.0,
+    "dropout": 0.0,
+    "dt_s": 1.0,
+    "dynamics": "kinematic",
+    "family": "training-blocks",
+    "faults": {
+      "localization_loss_s": null,
+      "low_battery_vehicle": null
+    },
+    "frame": "ENU",
+    "horizon_s": 80.0,
+    "hover_w": 180.0,
+    "id": "map-20-n4-p0-kinematic",
+    "localization_sigma_m": 0.0,
+    "move_w_per_m_s2": 2.0,
+    "obstacles_m": [
+      [
+        14.399999999999999,
+        16.799999999999997,
+        21.6,
+        28.799999999999997
+      ]
+    ],
+    "profile": 0,
+    "schema": "ae04-scenario-v1",
+    "seed": 20,
+    "separation_m": 2.5,
+    "size_m": 48.0,
+    "speed_m_s": 5.0,
+    "tasks": [
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t000",
+        "payload": "camera",
+        "position_m": [
+          12.0,
+          28.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 68.0,
+        "id": "t001",
+        "payload": "camera",
+        "position_m": [
+          44.0,
+          12.0
+        ],
+        "priority": 2.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 76.0,
+        "id": "t002",
+        "payload": "camera",
+        "position_m": [
+          36.0,
+          20.0
+        ],
+        "priority": 3.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t003",
+        "payload": "camera",
+        "position_m": [
+          44.0,
+          36.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      }
+    ],
+    "vehicle_class": "multirotor",
+    "vehicles": [
+      {
+        "covariance_m2": 0.0,
+        "id": "v000",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          12.0,
+          12.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v001",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          36.0,
+          12.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v002",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          36.0,
+          36.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v003",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          12.0,
+          20.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "wind_m_s": 0.0
+  },
+  {
+    "accel_m_s2": 2.0,
+    "altitude_m": 20.0,
+    "capacity_wh": 20.0,
+    "cell_m": 8.0,
+    "collision_m": 1.0,
+    "delay_s": 0.0,
+    "dropout": 0.0,
+    "dt_s": 1.0,
+    "dynamics": "kinematic",
+    "family": "training-blocks",
+    "faults": {
+      "localization_loss_s": null,
+      "low_battery_vehicle": null
+    },
+    "frame": "ENU",
+    "horizon_s": 80.0,
+    "hover_w": 180.0,
+    "id": "map-20-n16-p0-kinematic",
+    "localization_sigma_m": 0.0,
+    "move_w_per_m_s2": 2.0,
+    "obstacles_m": [
+      [
+        14.399999999999999,
+        16.799999999999997,
+        21.6,
+        28.799999999999997
+      ]
+    ],
+    "profile": 0,
+    "schema": "ae04-scenario-v1",
+    "seed": 20,
+    "separation_m": 2.5,
+    "size_m": 48.0,
+    "speed_m_s": 5.0,
+    "tasks": [
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t000",
+        "payload": "camera",
+        "position_m": [
+          12.0,
+          28.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 68.0,
+        "id": "t001",
+        "payload": "camera",
+        "position_m": [
+          44.0,
+          12.0
+        ],
+        "priority": 2.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 76.0,
+        "id": "t002",
+        "payload": "camera",
+        "position_m": [
+          36.0,
+          20.0
+        ],
+        "priority": 3.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t003",
+        "payload": "camera",
+        "position_m": [
+          44.0,
+          36.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 68.0,
+        "id": "t004",
+        "payload": "camera",
+        "position_m": [
+          28.0,
+          20.0
+        ],
+        "priority": 2.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 76.0,
+        "id": "t005",
+        "payload": "camera",
+        "position_m": [
+          36.0,
+          12.0
+        ],
+        "priority": 3.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t006",
+        "payload": "camera",
+        "position_m": [
+          12.0,
+          36.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 68.0,
+        "id": "t007",
+        "payload": "camera",
+        "position_m": [
+          28.0,
+          12.0
+        ],
+        "priority": 2.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 76.0,
+        "id": "t008",
+        "payload": "camera",
+        "position_m": [
+          20.0,
+          4.0
+        ],
+        "priority": 3.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t009",
+        "payload": "camera",
+        "position_m": [
+          20.0,
+          36.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 68.0,
+        "id": "t010",
+        "payload": "camera",
+        "position_m": [
+          12.0,
+          4.0
+        ],
+        "priority": 2.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 76.0,
+        "id": "t011",
+        "payload": "camera",
+        "position_m": [
+          4.0,
+          20.0
+        ],
+        "priority": 3.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t012",
+        "payload": "camera",
+        "position_m": [
+          44.0,
+          4.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 68.0,
+        "id": "t013",
+        "payload": "camera",
+        "position_m": [
+          36.0,
+          4.0
+        ],
+        "priority": 2.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 76.0,
+        "id": "t014",
+        "payload": "camera",
+        "position_m": [
+          44.0,
+          20.0
+        ],
+        "priority": 3.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t015",
+        "payload": "camera",
+        "position_m": [
+          4.0,
+          12.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      }
+    ],
+    "vehicle_class": "multirotor",
+    "vehicles": [
+      {
+        "covariance_m2": 0.0,
+        "id": "v000",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          12.0,
+          12.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v001",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          36.0,
+          12.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v002",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          36.0,
+          36.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v003",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          12.0,
+          20.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v004",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          28.0,
+          12.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v005",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          28.0,
+          44.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v006",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          44.0,
+          44.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v007",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          4.0,
+          12.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v008",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          28.0,
+          28.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v009",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          12.0,
+          44.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v010",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          44.0,
+          36.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v011",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          20.0,
+          4.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v012",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          28.0,
+          36.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v013",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          44.0,
+          20.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v014",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          36.0,
+          4.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v015",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          44.0,
+          28.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "wind_m_s": 0.0
+  },
+  {
+    "accel_m_s2": 2.0,
+    "altitude_m": 20.0,
+    "capacity_wh": 20.0,
+    "cell_m": 8.0,
+    "collision_m": 1.0,
+    "delay_s": 1.0,
+    "dropout": 0.1,
+    "dt_s": 1.0,
+    "dynamics": "kinematic",
+    "family": "training-open",
+    "faults": {
+      "localization_loss_s": null,
+      "low_battery_vehicle": null
+    },
+    "frame": "ENU",
+    "horizon_s": 80.0,
+    "hover_w": 180.0,
+    "id": "map-21-n4-p1-kinematic",
+    "localization_sigma_m": 0.1,
+    "move_w_per_m_s2": 2.0,
+    "obstacles_m": [],
+    "profile": 1,
+    "schema": "ae04-scenario-v1",
+    "seed": 21,
+    "separation_m": 2.5,
+    "size_m": 48.0,
+    "speed_m_s": 5.0,
+    "tasks": [
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t000",
+        "payload": "thermal",
+        "position_m": [
+          44.0,
+          28.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 68.0,
+        "id": "t001",
+        "payload": "camera",
+        "position_m": [
+          4.0,
+          20.0
+        ],
+        "priority": 2.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 76.0,
+        "id": "t002",
+        "payload": "camera",
+        "position_m": [
+          36.0,
+          12.0
+        ],
+        "priority": 3.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t003",
+        "payload": "camera",
+        "position_m": [
+          28.0,
+          20.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      }
+    ],
+    "vehicle_class": "multirotor",
+    "vehicles": [
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v000",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          4.0,
+          12.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v001",
+        "mode": "active",
+        "payloads": [
+          "camera"
+        ],
+        "position_m": [
+          12.0,
+          20.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v002",
+        "mode": "active",
+        "payloads": [
+          "camera"
+        ],
+        "position_m": [
+          36.0,
+          4.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v003",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          44.0,
+          20.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "wind_m_s": 0.3
+  },
+  {
+    "accel_m_s2": 2.0,
+    "altitude_m": 20.0,
+    "capacity_wh": 20.0,
+    "cell_m": 8.0,
+    "collision_m": 1.0,
+    "delay_s": 1.0,
+    "dropout": 0.1,
+    "dt_s": 1.0,
+    "dynamics": "kinematic",
+    "family": "training-open",
+    "faults": {
+      "localization_loss_s": null,
+      "low_battery_vehicle": null
+    },
+    "frame": "ENU",
+    "horizon_s": 80.0,
+    "hover_w": 180.0,
+    "id": "map-21-n16-p1-kinematic",
+    "localization_sigma_m": 0.1,
+    "move_w_per_m_s2": 2.0,
+    "obstacles_m": [],
+    "profile": 1,
+    "schema": "ae04-scenario-v1",
+    "seed": 21,
+    "separation_m": 2.5,
+    "size_m": 48.0,
+    "speed_m_s": 5.0,
+    "tasks": [
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t000",
+        "payload": "thermal",
+        "position_m": [
+          44.0,
+          28.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 68.0,
+        "id": "t001",
+        "payload": "camera",
+        "position_m": [
+          4.0,
+          20.0
+        ],
+        "priority": 2.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 76.0,
+        "id": "t002",
+        "payload": "camera",
+        "position_m": [
+          36.0,
+          12.0
+        ],
+        "priority": 3.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t003",
+        "payload": "camera",
+        "position_m": [
+          28.0,
+          20.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 68.0,
+        "id": "t004",
+        "payload": "thermal",
+        "position_m": [
+          44.0,
+          44.0
+        ],
+        "priority": 2.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 76.0,
+        "id": "t005",
+        "payload": "camera",
+        "position_m": [
+          20.0,
+          28.0
+        ],
+        "priority": 3.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t006",
+        "payload": "camera",
+        "position_m": [
+          4.0,
+          4.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 68.0,
+        "id": "t007",
+        "payload": "camera",
+        "position_m": [
+          12.0,
+          28.0
+        ],
+        "priority": 2.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 76.0,
+        "id": "t008",
+        "payload": "thermal",
+        "position_m": [
+          12.0,
+          44.0
+        ],
+        "priority": 3.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t009",
+        "payload": "camera",
+        "position_m": [
+          44.0,
+          36.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 68.0,
+        "id": "t010",
+        "payload": "camera",
+        "position_m": [
+          20.0,
+          44.0
+        ],
+        "priority": 2.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 76.0,
+        "id": "t011",
+        "payload": "camera",
+        "position_m": [
+          4.0,
+          44.0
+        ],
+        "priority": 3.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t012",
+        "payload": "thermal",
+        "position_m": [
+          20.0,
+          20.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 68.0,
+        "id": "t013",
+        "payload": "camera",
+        "position_m": [
+          44.0,
+          20.0
+        ],
+        "priority": 2.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 76.0,
+        "id": "t014",
+        "payload": "camera",
+        "position_m": [
+          28.0,
+          44.0
+        ],
+        "priority": 3.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t015",
+        "payload": "camera",
+        "position_m": [
+          36.0,
+          4.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      }
+    ],
+    "vehicle_class": "multirotor",
+    "vehicles": [
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v000",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          4.0,
+          12.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v001",
+        "mode": "active",
+        "payloads": [
+          "camera"
+        ],
+        "position_m": [
+          12.0,
+          20.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v002",
+        "mode": "active",
+        "payloads": [
+          "camera"
+        ],
+        "position_m": [
+          36.0,
+          4.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v003",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          44.0,
+          20.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v004",
+        "mode": "active",
+        "payloads": [
+          "camera"
+        ],
+        "position_m": [
+          36.0,
+          28.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v005",
+        "mode": "active",
+        "payloads": [
+          "camera"
+        ],
+        "position_m": [
+          28.0,
+          36.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v006",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          44.0,
+          44.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v007",
+        "mode": "active",
+        "payloads": [
+          "camera"
+        ],
+        "position_m": [
+          28.0,
+          28.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v008",
+        "mode": "active",
+        "payloads": [
+          "camera"
+        ],
+        "position_m": [
+          12.0,
+          28.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v009",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          36.0,
+          44.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v010",
+        "mode": "active",
+        "payloads": [
+          "camera"
+        ],
+        "position_m": [
+          28.0,
+          12.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v011",
+        "mode": "active",
+        "payloads": [
+          "camera"
+        ],
+        "position_m": [
+          20.0,
+          44.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v012",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          4.0,
+          28.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v013",
+        "mode": "active",
+        "payloads": [
+          "camera"
+        ],
+        "position_m": [
+          20.0,
+          20.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v014",
+        "mode": "active",
+        "payloads": [
+          "camera"
+        ],
+        "position_m": [
+          20.0,
+          4.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v015",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          4.0,
+          36.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "wind_m_s": 0.3
+  },
+  {
+    "accel_m_s2": 2.0,
+    "altitude_m": 20.0,
+    "capacity_wh": 20.0,
+    "cell_m": 8.0,
+    "collision_m": 1.0,
+    "delay_s": 0.0,
+    "dropout": 0.0,
+    "dt_s": 1.0,
+    "dynamics": "kinematic",
+    "family": "training-blocks",
+    "faults": {
+      "localization_loss_s": null,
+      "low_battery_vehicle": null
+    },
+    "frame": "ENU",
+    "horizon_s": 80.0,
+    "hover_w": 180.0,
+    "id": "map-22-n4-p0-kinematic",
+    "localization_sigma_m": 0.0,
+    "move_w_per_m_s2": 2.0,
+    "obstacles_m": [
+      [
+        14.399999999999999,
+        16.799999999999997,
+        21.6,
+        28.799999999999997
+      ]
+    ],
+    "profile": 0,
+    "schema": "ae04-scenario-v1",
+    "seed": 22,
+    "separation_m": 2.5,
+    "size_m": 48.0,
+    "speed_m_s": 5.0,
+    "tasks": [
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t000",
+        "payload": "camera",
+        "position_m": [
+          36.0,
+          12.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 68.0,
+        "id": "t001",
+        "payload": "camera",
+        "position_m": [
+          36.0,
+          20.0
+        ],
+        "priority": 2.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 76.0,
+        "id": "t002",
+        "payload": "camera",
+        "position_m": [
+          4.0,
+          28.0
+        ],
+        "priority": 3.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t003",
+        "payload": "camera",
+        "position_m": [
+          28.0,
+          12.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      }
+    ],
+    "vehicle_class": "multirotor",
+    "vehicles": [
+      {
+        "covariance_m2": 0.0,
+        "id": "v000",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          36.0,
+          20.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v001",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          44.0,
+          36.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v002",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          28.0,
+          44.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v003",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          28.0,
+          12.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "wind_m_s": 0.0
+  },
+  {
+    "accel_m_s2": 2.0,
+    "altitude_m": 20.0,
+    "capacity_wh": 20.0,
+    "cell_m": 8.0,
+    "collision_m": 1.0,
+    "delay_s": 0.0,
+    "dropout": 0.0,
+    "dt_s": 1.0,
+    "dynamics": "kinematic",
+    "family": "training-blocks",
+    "faults": {
+      "localization_loss_s": null,
+      "low_battery_vehicle": null
+    },
+    "frame": "ENU",
+    "horizon_s": 80.0,
+    "hover_w": 180.0,
+    "id": "map-22-n16-p0-kinematic",
+    "localization_sigma_m": 0.0,
+    "move_w_per_m_s2": 2.0,
+    "obstacles_m": [
+      [
+        14.399999999999999,
+        16.799999999999997,
+        21.6,
+        28.799999999999997
+      ]
+    ],
+    "profile": 0,
+    "schema": "ae04-scenario-v1",
+    "seed": 22,
+    "separation_m": 2.5,
+    "size_m": 48.0,
+    "speed_m_s": 5.0,
+    "tasks": [
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t000",
+        "payload": "camera",
+        "position_m": [
+          36.0,
+          12.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 68.0,
+        "id": "t001",
+        "payload": "camera",
+        "position_m": [
+          36.0,
+          20.0
+        ],
+        "priority": 2.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 76.0,
+        "id": "t002",
+        "payload": "camera",
+        "position_m": [
+          4.0,
+          28.0
+        ],
+        "priority": 3.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t003",
+        "payload": "camera",
+        "position_m": [
+          28.0,
+          12.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 68.0,
+        "id": "t004",
+        "payload": "camera",
+        "position_m": [
+          44.0,
+          4.0
+        ],
+        "priority": 2.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 76.0,
+        "id": "t005",
+        "payload": "camera",
+        "position_m": [
+          4.0,
+          12.0
+        ],
+        "priority": 3.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t006",
+        "payload": "camera",
+        "position_m": [
+          36.0,
+          44.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 68.0,
+        "id": "t007",
+        "payload": "camera",
+        "position_m": [
+          28.0,
+          44.0
+        ],
+        "priority": 2.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 76.0,
+        "id": "t008",
+        "payload": "camera",
+        "position_m": [
+          4.0,
+          44.0
+        ],
+        "priority": 3.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t009",
+        "payload": "camera",
+        "position_m": [
+          20.0,
+          4.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 68.0,
+        "id": "t010",
+        "payload": "camera",
+        "position_m": [
+          20.0,
+          36.0
+        ],
+        "priority": 2.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 76.0,
+        "id": "t011",
+        "payload": "camera",
+        "position_m": [
+          44.0,
+          20.0
+        ],
+        "priority": 3.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t012",
+        "payload": "camera",
+        "position_m": [
+          4.0,
+          20.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 68.0,
+        "id": "t013",
+        "payload": "camera",
+        "position_m": [
+          36.0,
+          4.0
+        ],
+        "priority": 2.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 76.0,
+        "id": "t014",
+        "payload": "camera",
+        "position_m": [
+          12.0,
+          28.0
+        ],
+        "priority": 3.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t015",
+        "payload": "camera",
+        "position_m": [
+          44.0,
+          28.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      }
+    ],
+    "vehicle_class": "multirotor",
+    "vehicles": [
+      {
+        "covariance_m2": 0.0,
+        "id": "v000",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          36.0,
+          20.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v001",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          44.0,
+          36.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v002",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          28.0,
+          44.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v003",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          28.0,
+          12.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v004",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          28.0,
+          20.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v005",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          28.0,
+          4.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v006",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          20.0,
+          4.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v007",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          36.0,
+          44.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v008",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          36.0,
+          36.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v009",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          12.0,
+          4.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v010",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          36.0,
+          28.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v011",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          4.0,
+          36.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v012",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          44.0,
+          12.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v013",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          4.0,
+          4.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v014",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          12.0,
+          28.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.0,
+        "id": "v015",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          44.0,
+          20.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "wind_m_s": 0.0
+  },
+  {
+    "accel_m_s2": 2.0,
+    "altitude_m": 20.0,
+    "capacity_wh": 20.0,
+    "cell_m": 8.0,
+    "collision_m": 1.0,
+    "delay_s": 1.0,
+    "dropout": 0.1,
+    "dt_s": 1.0,
+    "dynamics": "kinematic",
+    "family": "training-open",
+    "faults": {
+      "localization_loss_s": null,
+      "low_battery_vehicle": null
+    },
+    "frame": "ENU",
+    "horizon_s": 80.0,
+    "hover_w": 180.0,
+    "id": "map-23-n4-p1-kinematic",
+    "localization_sigma_m": 0.1,
+    "move_w_per_m_s2": 2.0,
+    "obstacles_m": [],
+    "profile": 1,
+    "schema": "ae04-scenario-v1",
+    "seed": 23,
+    "separation_m": 2.5,
+    "size_m": 48.0,
+    "speed_m_s": 5.0,
+    "tasks": [
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t000",
+        "payload": "thermal",
+        "position_m": [
+          36.0,
+          44.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 68.0,
+        "id": "t001",
+        "payload": "camera",
+        "position_m": [
+          4.0,
+          28.0
+        ],
+        "priority": 2.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 76.0,
+        "id": "t002",
+        "payload": "camera",
+        "position_m": [
+          12.0,
+          36.0
+        ],
+        "priority": 3.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t003",
+        "payload": "camera",
+        "position_m": [
+          12.0,
+          4.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      }
+    ],
+    "vehicle_class": "multirotor",
+    "vehicles": [
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v000",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          44.0,
+          28.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v001",
+        "mode": "active",
+        "payloads": [
+          "camera"
+        ],
+        "position_m": [
+          12.0,
+          28.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v002",
+        "mode": "active",
+        "payloads": [
+          "camera"
+        ],
+        "position_m": [
+          28.0,
+          28.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v003",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          36.0,
+          44.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "wind_m_s": 0.3
+  },
+  {
+    "accel_m_s2": 2.0,
+    "altitude_m": 20.0,
+    "capacity_wh": 20.0,
+    "cell_m": 8.0,
+    "collision_m": 1.0,
+    "delay_s": 1.0,
+    "dropout": 0.1,
+    "dt_s": 1.0,
+    "dynamics": "kinematic",
+    "family": "training-open",
+    "faults": {
+      "localization_loss_s": null,
+      "low_battery_vehicle": null
+    },
+    "frame": "ENU",
+    "horizon_s": 80.0,
+    "hover_w": 180.0,
+    "id": "map-23-n16-p1-kinematic",
+    "localization_sigma_m": 0.1,
+    "move_w_per_m_s2": 2.0,
+    "obstacles_m": [],
+    "profile": 1,
+    "schema": "ae04-scenario-v1",
+    "seed": 23,
+    "separation_m": 2.5,
+    "size_m": 48.0,
+    "speed_m_s": 5.0,
+    "tasks": [
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t000",
+        "payload": "thermal",
+        "position_m": [
+          36.0,
+          44.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 68.0,
+        "id": "t001",
+        "payload": "camera",
+        "position_m": [
+          4.0,
+          28.0
+        ],
+        "priority": 2.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 76.0,
+        "id": "t002",
+        "payload": "camera",
+        "position_m": [
+          12.0,
+          36.0
+        ],
+        "priority": 3.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t003",
+        "payload": "camera",
+        "position_m": [
+          12.0,
+          4.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 68.0,
+        "id": "t004",
+        "payload": "thermal",
+        "position_m": [
+          20.0,
+          36.0
+        ],
+        "priority": 2.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 76.0,
+        "id": "t005",
+        "payload": "camera",
+        "position_m": [
+          20.0,
+          44.0
+        ],
+        "priority": 3.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t006",
+        "payload": "camera",
+        "position_m": [
+          4.0,
+          20.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 68.0,
+        "id": "t007",
+        "payload": "camera",
+        "position_m": [
+          20.0,
+          12.0
+        ],
+        "priority": 2.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 76.0,
+        "id": "t008",
+        "payload": "thermal",
+        "position_m": [
+          44.0,
+          12.0
+        ],
+        "priority": 3.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t009",
+        "payload": "camera",
+        "position_m": [
+          44.0,
+          28.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 68.0,
+        "id": "t010",
+        "payload": "camera",
+        "position_m": [
+          12.0,
+          20.0
+        ],
+        "priority": 2.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 76.0,
+        "id": "t011",
+        "payload": "camera",
+        "position_m": [
+          36.0,
+          4.0
+        ],
+        "priority": 3.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t012",
+        "payload": "thermal",
+        "position_m": [
+          28.0,
+          4.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 68.0,
+        "id": "t013",
+        "payload": "camera",
+        "position_m": [
+          12.0,
+          28.0
+        ],
+        "priority": 2.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 64.0,
+        "arrival_s": 0.0,
+        "deadline_s": 76.0,
+        "id": "t014",
+        "payload": "camera",
+        "position_m": [
+          44.0,
+          36.0
+        ],
+        "priority": 3.0,
+        "service_s": 2.0
+      },
+      {
+        "area_m2": 16.0,
+        "arrival_s": 0.0,
+        "deadline_s": 60.0,
+        "id": "t015",
+        "payload": "camera",
+        "position_m": [
+          36.0,
+          36.0
+        ],
+        "priority": 1.0,
+        "service_s": 2.0
+      }
+    ],
+    "vehicle_class": "multirotor",
+    "vehicles": [
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v000",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          44.0,
+          28.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v001",
+        "mode": "active",
+        "payloads": [
+          "camera"
+        ],
+        "position_m": [
+          12.0,
+          28.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v002",
+        "mode": "active",
+        "payloads": [
+          "camera"
+        ],
+        "position_m": [
+          28.0,
+          28.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v003",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          36.0,
+          44.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v004",
+        "mode": "active",
+        "payloads": [
+          "camera"
+        ],
+        "position_m": [
+          44.0,
+          12.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v005",
+        "mode": "active",
+        "payloads": [
+          "camera"
+        ],
+        "position_m": [
+          44.0,
+          4.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v006",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          36.0,
+          36.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v007",
+        "mode": "active",
+        "payloads": [
+          "camera"
+        ],
+        "position_m": [
+          20.0,
+          44.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v008",
+        "mode": "active",
+        "payloads": [
+          "camera"
+        ],
+        "position_m": [
+          20.0,
+          12.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v009",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          44.0,
+          36.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v010",
+        "mode": "active",
+        "payloads": [
+          "camera"
+        ],
+        "position_m": [
+          28.0,
+          20.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v011",
+        "mode": "active",
+        "payloads": [
+          "camera"
+        ],
+        "position_m": [
+          12.0,
+          36.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v012",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          36.0,
+          4.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v013",
+        "mode": "active",
+        "payloads": [
+          "camera"
+        ],
+        "position_m": [
+          44.0,
+          44.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v014",
+        "mode": "active",
+        "payloads": [
+          "camera"
+        ],
+        "position_m": [
+          36.0,
+          12.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "covariance_m2": 0.010000000000000002,
+        "id": "v015",
+        "mode": "active",
+        "payloads": [
+          "camera",
+          "thermal"
+        ],
+        "position_m": [
+          20.0,
+          28.0
+        ],
+        "soc": 1.0,
+        "timestamp_s": 0.0,
+        "velocity_m_s": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "wind_m_s": 0.3
+  }
+]

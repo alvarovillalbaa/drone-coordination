@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="410" viewBox="0 0 760 410">
+<rect width="760" height="410" fill="white"/><text x="40" y="25" font-family="sans-serif">Synthetic completion and observed collision risk; 95% map bootstrap</text>
+<path d="M50 60 V330 H350" fill="none" stroke="black"/>
+<text x="50" y="50" font-family="sans-serif">completion_fraction (max 1)</text>
+<path d="M70 330.0 V80.0" stroke="#555"/><circle cx="70" cy="184.16666666666666" r="3" fill="#555"/>
+<path d="M155 330.0 V189.375" stroke="#555"/><circle cx="155" cy="241.45833333333331" r="3" fill="#555"/>
+<path d="M240 330.0 V91.71875" stroke="#555"/><circle cx="240" cy="184.16666666666666" r="3" fill="#555"/>
+<path d="M325 330.0 V105.390625" stroke="#555"/><circle cx="325" cy="255.13020833333331" r="3" fill="#555"/>
+<polyline points="70,184.16666666666666 155,241.45833333333331 240,184.16666666666666 325,255.13020833333331" fill="none" stroke="#555"/>
+<path d="M70 330.0 V80.0" stroke="#1673b1"/><circle cx="70" cy="184.16666666666666" r="3" fill="#1673b1"/>
+<path d="M155 330.0 V80.0" stroke="#1673b1"/><circle cx="155" cy="205.0" r="3" fill="#1673b1"/>
+<path d="M240 330.0 V80.0" stroke="#1673b1"/><circle cx="240" cy="168.54166666666666" r="3" fill="#1673b1"/>
+<path d="M325 330.0 V330.0" stroke="#1673b1"/><circle cx="325" cy="330.0" r="3" fill="#1673b1"/>
+<polyline points="70,184.16666666666666 155,205.0 240,168.54166666666666 325,330.0" fill="none" stroke="#1673b1"/>
+<path d="M70 330.0 V142.5" stroke="#a53e00"/><circle cx="70" cy="246.66666666666669" r="3" fill="#a53e00"/>
+<path d="M155 330.0 V158.125" stroke="#a53e00"/><circle cx="155" cy="241.45833333333331" r="3" fill="#a53e00"/>
+<path d="M240 330.0 V87.8125" stroke="#a53e00"/><circle cx="240" cy="199.79166666666666" r="3" fill="#a53e00"/>
+<path d="M325 330.0 V118.0859375" stroke="#a53e00"/><circle cx="325" cy="193.28125" r="3" fill="#a53e00"/>
+<polyline points="70,246.66666666666669 155,241.45833333333331 240,199.79166666666666 325,193.28125" fill="none" stroke="#a53e00"/>
+<path d="M70 330.0 V205.0" stroke="#24813b"/><circle cx="70" cy="246.66666666666669" r="3" fill="#24813b"/>
+<path d="M155 330.0 V173.75" stroke="#24813b"/><circle cx="155" cy="225.83333333333331" r="3" fill="#24813b"/>
+<path d="M240 330.0 V83.90625" stroke="#24813b"/><circle cx="240" cy="176.35416666666666" r="3" fill="#24813b"/>
+<path d="M325 330.0 V330.0" stroke="#24813b"/><circle cx="325" cy="330.0" r="3" fill="#24813b"/>
+<polyline points="70,246.66666666666669 155,225.83333333333331 240,176.35416666666666 325,330.0" fill="none" stroke="#24813b"/>
+<text x="65" y="350" font-family="sans-serif">4</text>
+<text x="150" y="350" font-family="sans-serif">16</text>
+<text x="235" y="350" font-family="sans-serif">64</text>
+<text x="320" y="350" font-family="sans-serif">256</text>
+<path d="M420 60 V330 H720" fill="none" stroke="black"/>
+<text x="420" y="50" font-family="sans-serif">collision_pair_steps (max 88)</text>
+<path d="M440 330.0 V330.0" stroke="#555"/><circle cx="440" cy="330.0" r="3" fill="#555"/>
+<path d="M525 330.0 V330.0" stroke="#555"/><circle cx="525" cy="330.0" r="3" fill="#555"/>
+<path d="M610 330.0 V330.0" stroke="#555"/><circle cx="610" cy="330.0" r="3" fill="#555"/>
+<path d="M695 330.0 V330.0" stroke="#555"/><circle cx="695" cy="330.0" r="3" fill="#555"/>
+<polyline points="440,330.0 525,330.0 610,330.0 695,330.0" fill="none" stroke="#555"/>
+<path d="M440 330.0 V330.0" stroke="#1673b1"/><circle cx="440" cy="330.0" r="3" fill="#1673b1"/>
+<path d="M525 330.0 V330.0" stroke="#1673b1"/><circle cx="525" cy="330.0" r="3" fill="#1673b1"/>
+<path d="M610 330.0 V330.0" stroke="#1673b1"/><circle cx="610" cy="330.0" r="3" fill="#1673b1"/>
+<path d="M695 330.0 V330.0" stroke="#1673b1"/><circle cx="695" cy="330.0" r="3" fill="#1673b1"/>
+<polyline points="440,330.0 525,330.0 610,330.0 695,330.0" fill="none" stroke="#1673b1"/>
+<path d="M440 330.0 V330.0" stroke="#a53e00"/><circle cx="440" cy="330.0" r="3" fill="#a53e00"/>
+<path d="M525 330.0 V330.0" stroke="#a53e00"/><circle cx="525" cy="330.0" r="3" fill="#a53e00"/>
+<path d="M610 330.0 V330.0" stroke="#a53e00"/><circle cx="610" cy="330.0" r="3" fill="#a53e00"/>
+<path d="M695 330.0 V80.0" stroke="#a53e00"/><circle cx="695" cy="188.90151515151516" r="3" fill="#a53e00"/>
+<polyline points="440,330.0 525,330.0 610,330.0 695,188.90151515151516" fill="none" stroke="#a53e00"/>
+<path d="M440 330.0 V330.0" stroke="#24813b"/><circle cx="440" cy="330.0" r="3" fill="#24813b"/>
+<path d="M525 330.0 V330.0" stroke="#24813b"/><circle cx="525" cy="330.0" r="3" fill="#24813b"/>
+<path d="M610 330.0 V330.0" stroke="#24813b"/><circle cx="610" cy="330.0" r="3" fill="#24813b"/>
+<path d="M695 330.0 V330.0" stroke="#24813b"/><circle cx="695" cy="330.0" r="3" fill="#24813b"/>
+<polyline points="440,330.0 525,330.0 610,330.0 695,330.0" fill="none" stroke="#24813b"/>
+<text x="435" y="350" font-family="sans-serif">4</text>
+<text x="520" y="350" font-family="sans-serif">16</text>
+<text x="605" y="350" font-family="sans-serif">64</text>
+<text x="690" y="350" font-family="sans-serif">256</text>
+<text x="50" y="390" fill="#555" font-family="sans-serif">greedy</text>
+<text x="230" y="390" fill="#1673b1" font-family="sans-serif">auction</text>
+<text x="410" y="390" fill="#a53e00" font-family="sans-serif">decentralized</text>
+<text x="590" y="390" fill="#24813b" font-family="sans-serif">learned</text>
+</svg>

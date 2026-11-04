@@ -1,0 +1,95 @@
+{
+  "commands": [
+    {
+      "command": [
+        "-c",
+        "import socket,ssl;\ntry: socket.socket()\nexcept RuntimeError: print('PASS network denial')\nelse: raise AssertionError('socket creation allowed')"
+      ],
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "PASS network denial\n"
+    },
+    {
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/unit"
+      ],
+      "exit_code": 0,
+      "stderr_tail": "................\n----------------------------------------------------------------------\nRan 16 tests in 0.042s\n\nOK\n",
+      "stdout_tail": ""
+    },
+    {
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/regression"
+      ],
+      "exit_code": 0,
+      "stderr_tail": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.007s\n\nOK\n",
+      "stdout_tail": ""
+    },
+    {
+      "command": [
+        "-m",
+        "drone_coordination",
+        "--fleet",
+        "4"
+      ],
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\"result\": {\"aborted\": false, \"accepted_plans\": 9, \"bid_operations\": 11, \"collision_pair_s\": 0.0, \"collision_pair_steps\": 0, \"communication_bytes\": 2720, \"completed_task_ids\": [\"t000\", \"t001\", \"t002\", \"t003\"], \"completed_tasks\": 4, \"completion_fraction\": 1.0, \"coverage_fraction\": 1.0, \"deadline_misses\": 0, \"dropped_plans\": 0, \"dynamics\": \"kinematic\", \"energy_per_completed_task_wh\": 4.040433774335336, \"energy_wh\": 16.161735097341342, \"fallback_reasons\": {\"hold_no_current_task\": 298}, \"fallback_steps\": 298, \"family\": \"open\", \"final_states\": [{\"covariance_m2\": 0.0, \"energy_wh\": 4.018888888888883, \"id\": \"v000\", \"mode\": \"active\", \"payloads\": [\"camera\", \"thermal\"], \"position_m\": [4.0, 12.0], \"soc\": 0.7990555555555596, \"timestamp_s\": 80.0, \"velocity_m_s\": [0.0, 0.0]}, {\"covariance_m2\": 0.0, \"energy_wh\": 4.018888888888883, \"id\": \"v001\", \"mode\": \"active\", \"payloads\": [\"camera\", \"thermal\"], \"position_m\": [20.0, 12.0], \"soc\": 0.7990555555555596, \"timestamp_s\": 80.0, \"velocity_m_s\": [0.0, 0.0]}, {\"covariance_m2\": 0.0, \"energy_wh\": 4.077655272119108, \"id\": \"v002\", \"mode\": \"active\", \"payloads\": [\"camera\", \"thermal\"], \"position_m\": [36.0, 44.0], \"soc\": 0.796117236394048, \"timestamp_s\": 80.0, \"velocity_m_s\": [0.0, 0.0]}, {\"covariance_m2\": 0.0, \"energy_wh\": 4.046302047444467, \"id\": \"v003\", \"mode\": \"active\", \"payloads\": [\"camera\", \"thermal\"], \"position_m\": [20.0, 44.0], \"soc\": 0.7976848976277803, \"timestamp_s\": 80.0, \"velocity_m_s\": [0.0, 0.0]}], \"fleet\": 4, \"geofence_steps\": 0, \"local_rejections\": 0, \"makespan_censored\": false, \"makespan_s\": 9.0, \"method\": \"greedy\", \"min_separation_m\": 8.481640349231352, \"nearest_separation_p05_m_censored_at_5m\": 5.0, \"obstacle_steps\": 0, \"planning_timeouts\": 0, \"profile\": 0, \"rejected_plans\": 1, \"scenario_id\": \"map-0-n4-p0-kinematic\", \"scheduled_tasks\": 4, \"seed\": 0, \"separation_pair_steps\": 0, \"separation_violation_pair_s\": 0.0}, \"timing\": {\"max_planning_s\": 2.558401320129633e-05, \"p95_planning_s\": 1.2167030945420265e-05, \"planning_seconds\": [2.558401320129633e-05, 1.2167030945420265e-05, 4.749977961182594e-06, 5.332985892891884e-06, 3.4580007195472717e-06, 3.374996595084667e-06, 3.3329706639051437e-06, 3.2919924706220627e-06, 3.2919924706220627e-06, 3.374996595084667e-06], \"wall_budget_s_per_proposal\": 2.0}}\n"
+    },
+    {
+      "command": [
+        "scripts/replay.py",
+        "pilot-v1"
+      ],
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "pilot-v1 verified 1 / 48\n{'status': 'PASS', 'protocol': 'ae04-replay-v2', 'stage': 'pilot-v1', 'scheduled_slots_recomputed': 48, 'source_binding': 'original freeze.json validated', 'latency_input_sha256': 'c5a2445aded2a4ee158d27e5c9191646615186f9c9a127856524c999959de693', 'outcome_sha256': '7aa2bbf108181f85cb8c73f05787965da30fd26cc3c889b5b0d51d2adb9e5d2e', 'numeric_comparison': 'Discrete exact; 2e-11 absolute + relative floats', 'proof': 'All assignments, trajectories, events and metrics recomputed under the original measured latency input; no outcome copy-through.', 'fresh_timing_replication': False}\n"
+    },
+    {
+      "command": [
+        "scripts/replay.py",
+        "main-v1"
+      ],
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "main-v1 verified 1 / 480\nmain-v1 verified 97 / 480\nmain-v1 verified 193 / 480\nmain-v1 verified 289 / 480\nmain-v1 verified 385 / 480\n{'status': 'PASS', 'protocol': 'ae04-replay-v2', 'stage': 'main-v1', 'scheduled_slots_recomputed': 480, 'source_binding': 'original freeze.json validated', 'latency_input_sha256': '41b21cf9ac6d4717f584479d0fb813fd0c6894331f947a4ccd4b93d662b195f2', 'outcome_sha256': '687ea16d431b5a00b70634063c8d805b2c19f0d1e651d17e1c089feaa85d0489', 'numeric_comparison': 'Discrete exact; 2e-11 absolute + relative floats', 'proof': 'All assignments, trajectories, events and metrics recomputed under the original measured latency input; no outcome copy-through.', 'fresh_timing_replication': False}\n"
+    },
+    {
+      "command": [
+        "scripts/analyze.py",
+        "main-v1",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "PASS analysis main-v1\n"
+    },
+    {
+      "command": [
+        "scripts/verify.py"
+      ],
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{'stage': 'main-v1', 'scheduled_slots_checked': 480, 'frames_checked': 3200, 'vehicle_intervals_checked': 220800, 'max_decimal_energy_absolute_residual_wh': 7.549516567451064e-15, 'max_decimal_dynamics_absolute_residual_m': 2.842170943040401e-14, 'refinement': [{'fleet': 2, 'method': 'greedy', 'resolutions': [{'dt_s': 1.0, 'completion': 1.0, 'energy_wh': 8.130636631042394, 'collisions': 0}, {'dt_s': 0.5, 'completion': 0.5, 'energy_wh': 8.128269045127233, 'collisions': 0}, {'dt_s': 0.25, 'completion': 1.0, 'energy_wh': 8.101360355492375, 'collisions': 0}], 'energy_relative_1s_vs_quarter': 0.0036137480948087303}, {'fleet': 2, 'method': 'auction', 'resolutions': [{'dt_s': 1.0, 'completion': 1.0, 'energy_wh': 8.130636631042394, 'collisions': 0}, {'dt_s': 0.5, 'completion': 0.5, 'energy_wh': 8.128269045127233, 'collisions': 0}, {'dt_s': 0.25, 'completion': 1.0, 'energy_wh': 8.101360355492375, 'collisions': 0}], 'energy_relative_1s_vs_quarter': 0.0036137480948087303}, {'fleet': 2, 'method': 'decentralized', 'resolutions': [{'dt_s': 1.0, 'completion': 1.0, 'energy_wh': 8.170321490882277, 'collisions': 0}, {'dt_s': 0.5, 'completion': 1.0, 'energy_wh': 8.157836045407409, 'collisions': 0}, {'dt_s': 0.25, 'completion': 1.0, 'energy_wh': 8.140916920838313, 'collisions': 0}], 'energy_relative_1s_vs_quarter': 0.0036119481785518125}, {'fleet': 2, 'method': 'learned', 'resolutions': [{'dt_s': 1.0, 'completion': 1.0, 'energy_wh': 8.130636631042394, 'collisions': 0}, {'dt_s': 0.5, 'completion': 0.5, 'energy_wh': 8.128269045127233, 'collisions': 0}, {'dt_s': 0.25, 'completion': 1.0, 'energy_wh': 8.101360355492375, 'collisions': 0}], 'energy_relative_1s_vs_quarter': 0.0036137480948087303}, {'fleet': 8, 'method': 'greedy', 'resolutions': [{'dt_s': 1.0, 'completion': 0.625, 'energy_wh': 32.399760360734454, 'collisions': 0}, {'dt_s': 0.5, 'completion': 0.75, 'energy_wh': 32.338711913014556, 'collisions': 0}, {'dt_s': 0.25, 'completion': 1.0, 'energy_wh': 32.375307382400315, 'collisions': 4}], 'energy_relative_1s_vs_quarter': 0.000755297178967702}, {'fleet': 8, 'method': 'auction', 'resolutions': [{'dt_s': 1.0, 'completion': 1.0, 'energy_wh': 32.44716912760711, 'collisions': 1}, {'dt_s': 0.5, 'completion': 1.0, 'energy_wh': 32.28354575718587, 'collisions': 0}, {'dt_s': 0.25, 'completion': 1.0, 'energy_wh': 32.24052675190072, 'collisions': 0}], 'energy_relative_1s_vs_quarter': 0.006409398248873585}, {'fleet': 8, 'method': 'decentralized', 'resolutions': [{'dt_s': 1.0, 'completion': 0.75, 'energy_wh': 32.40615148152885, 'collisions': 0}, {'dt_s': 0.5, 'completion': 0.625, 'energy_wh': 32.20335445825746, 'collisions': 0}, {'dt_s': 0.25, 'completion': 0.625, 'energy_wh': 32.210758488549814, 'collisions': 0}], 'energy_relative_1s_vs_quarter': 0.006066078606888298}, {'fleet': 8, 'method': 'learned', 'resolutions': [{'dt_s': 1.0, 'completion': 0.875, 'energy_wh': 32.42652316144003, 'collisions': 29}, {'dt_s': 0.5, 'completion': 0.875, 'energy_wh': 32.31755706952603, 'collisions': 0}, {'dt_s': 0.25, 'completion': 0.875, 'energy_wh': 32.24362183023547, 'collisions': 280}], 'energy_relative_1s_vs_quarter': 0.005672480969028474}], 'physical_validation': False}\n"
+    }
+  ],
+  "elapsed_s": 240.24629525002092,
+  "fresh_installation": false,
+  "fresh_timing_replication": false,
+  "network": "socket creation and DNS denied",
+  "physical_validation": false,
+  "protocol": "ae04-source-export-v3",
+  "python": "Python 3.11.16",
+  "source": "git archive without .git or siblings",
+  "source_revision": "baae9ba56f30f1966df57daa103e6eb91ccab336",
+  "status": "PASS",
+  "temporary_export": "removed on exit"
+}

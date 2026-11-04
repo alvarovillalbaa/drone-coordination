@@ -1,0 +1,11 @@
+{
+  "attempted": 480,
+  "failed": 0,
+  "finished_at": "2026-11-04T22:45:48.279616+00:00",
+  "freeze_sha256": "983823c73f113c6877f89bac288f590460f9f384ceff4913a86671ef227c2879",
+  "runs_sha256": "687ea16d431b5a00b70634063c8d805b2c19f0d1e651d17e1c089feaa85d0489",
+  "scheduled": 480,
+  "stage": "main-v1",
+  "timings_sha256": "41b21cf9ac6d4717f584479d0fb813fd0c6894331f947a4ccd4b93d662b195f2",
+  "unattempted": 0
+}

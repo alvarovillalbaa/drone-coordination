@@ -1,0 +1,8 @@
+{
+  "runtime": "CPython >=3.11, <3.14",
+  "primary_interpreter": "CPython 3.12",
+  "dependencies": [],
+  "external_calls": 0,
+  "dependency_lock": "standard-library-only-v1",
+  "numeric_replay": "Discrete values exact; finite float tolerance 2e-11 absolute + 2e-11 relative. Host timing excluded."
+}

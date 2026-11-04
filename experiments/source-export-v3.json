@@ -1,0 +1,19 @@
+{
+  "deviation": "The v2 network blocker replaced socket.socket with a function; importing unittest.mock -> asyncio -> ssl then failed to subclass it. Preserve failed receipt and original v2 source. v3 denies construction with a socket subclass, verifies SSL import and socket denial, and changes no simulation or replay comparisons.",
+  "protocol_id": "ae04-source-export-v3",
+  "replay_protocol": "experiments/replay-v2.json",
+  "required_checks": [
+    "socket denial and SSL import",
+    "16 unit tests",
+    "2 replay-clock regression tests",
+    "CLI fixture",
+    "48 pilot slots recomputed",
+    "480 main slots recomputed",
+    "analysis check",
+    "independent representative numerical verification"
+  ],
+  "source_bindings": {
+    "scripts/source_export_v3.py": "b6bd5f3e30b81052d9b99491be26e7e231b7c5bb7523565b7ced752f6b0f986f"
+  },
+  "supersedes": "source-export-v2.py"
+}
