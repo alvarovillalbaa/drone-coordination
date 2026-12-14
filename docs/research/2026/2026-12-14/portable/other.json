@@ -1,0 +1,190 @@
+[
+  {
+    "source": "successors/continuous-motion-v1/verification.json",
+    "original_sha256": "a874fcbd6978336db2c90c50f1e15e06d20c7e0818b6a735cd29f45c661df6a7",
+    "content": {
+      "checks": [
+        {
+          "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=successors/continuous-motion-v1/src:src python3.12 -m unittest discover -s successors/continuous-motion-v1/tests",
+          "name": "successor-focused-tests",
+          "status": "PASS",
+          "tests": 15
+        },
+        {
+          "completed": 96,
+          "failed": 0,
+          "name": "successor96-original-latency-audit",
+          "scheduled": 96,
+          "status": "PASS"
+        },
+        {
+          "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src python3.12 successors/continuous-motion-v1/scripts/audit_study.py replay",
+          "comparison": "All successor values and per-slot recomputed-trace digests exactly equal on Python3.12.14",
+          "name": "successor96-exact-replay",
+          "status": "PASS"
+        },
+        {
+          "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src python3.12 -m unittest discover -s tests/unit",
+          "name": "original-unit-tests",
+          "status": "PASS",
+          "tests": 16
+        },
+        {
+          "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src python3.12 -m unittest discover -s tests/regression",
+          "name": "original-regression-tests",
+          "status": "PASS",
+          "tests": 2
+        },
+        {
+          "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src python3.12 scripts/verify.py",
+          "frames": 3200,
+          "maximum_decimal_dynamics_absolute_residual_m": 2.842170943040401e-14,
+          "maximum_decimal_energy_absolute_residual_wh": 7.549516567451064e-15,
+          "name": "original-numerical-verification",
+          "physical_validation": false,
+          "scheduled_slots": 480,
+          "status": "PASS",
+          "vehicle_intervals": 220800
+        },
+        {
+          "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src python3.12 scripts/replay.py main-v1",
+          "latency_sha256": "41b21cf9ac6d4717f584479d0fb813fd0c6894331f947a4ccd4b93d662b195f2",
+          "name": "original480-latency-replay",
+          "outcome_sha256": "687ea16d431b5a00b70634063c8d805b2c19f0d1e651d17e1c089feaa85d0489",
+          "scheduled_slots_recomputed": 480,
+          "status": "PASS"
+        },
+        {
+          "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src python3.12 scripts/analyze.py main-v1 --check",
+          "name": "original-analysis-check",
+          "status": "PASS"
+        },
+        {
+          "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:../research-contracts/src {python312} scripts/check_contracts.py --contracts-repo ../research-contracts",
+          "envelopes": 13,
+          "environment": "Existing compatible read-only validator; no install",
+          "linked_bundle": "PASS",
+          "name": "original-FND01-validation",
+          "status": "PASS",
+          "tamper_rejections": 3
+        },
+        {
+          "frozen_code_files": 15,
+          "name": "original-frozen-hashes-and-discovery",
+          "note": "Original later replay/FND scripts are already additional root-discovery members beyond main freeze; all15 frozen hashes remain exact.",
+          "status": "PASS",
+          "successor_paths_in_original_discovery": 0
+        },
+        {
+          "name": "git-diff-check-and-new-text-whitespace",
+          "status": "PASS"
+        },
+        {
+          "copied_exports": 0,
+          "installed_environments": 0,
+          "measured_free_gib_rounded": 4.1,
+          "name": "source-export-replay",
+          "original_command_not_run": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src python3.12 scripts/source_export_v3.py --python python3.11",
+          "preflight_command": "python3 '{storage_guard}' preflight --need-gib 0.02",
+          "preflight_exit_code": 2,
+          "required_including_reserve_gib_rounded": 30.0,
+          "status": "NOT_RUN_STORAGE_GUARD",
+          "successor_export": "No new source export created; no export replay proof"
+        }
+      ],
+      "development_failures_preserved": [
+        "Pre-freeze runner test fixture initially raised4TypeErrors because a stored function became a bound method; corrected to staticmethod and15tests passed before freezing.",
+        "Pre-freeze root review found unbounded extreme-scale sqrt conversion and skipped pruned chord-only accounting; corrected and tested before first freeze/outcomes.",
+        "A later diagnostic incorrectly assumed current original discovery inventory equaled main freeze inventory; it failed because5original later replay/FND scripts already exist. Corrected check verifies all15frozen hashes and successor exclusion without altering original inventories."
+      ],
+      "evidence": {
+        "analysis.json": "edae8750c73a523e5c1344f3099b5fc4b7df850d07d31e46b952c7b73dc92aee",
+        "freeze.json": "11293e68423902df66da9f5f381b5995f73dd97d188ac36dd025c39d1f9dca06",
+        "protocol.json": "9f8da8f652b1eb30ae80b3d0349cd5fb7ff992c71bed3ecbcfe79d86242fa33f",
+        "receipt.json": "74573d131b88a174bdb56cbad07fe2e4f05ed87bcc760ab4e519fc110e210466",
+        "results.json.gz": "728d09a68ed5a9725f96af793760173ac9ad193f4202ae8e03e5b5e7480b199c"
+      },
+      "evidence_status": "IN_PLACE_REPLAY_PASS_EXPORT_PENDING_STORAGE",
+      "limits": [
+        "Authored T2 low-order paths only; numerical enclosures exclude endpoint closure discrepancy/model error/metrology.",
+        "No new independent maps, fresh timing, empirical aircraft validation, avoidance behavior improvement or threshold-count difference in actual96-slot cohort.",
+        "Original source-export historical receipts remain historical; current export gate unverified under failed reserve."
+      ],
+      "measurement_summary": {
+        "analytic_reproduction": {
+          "analytic_strict_half_m_duration_s": 0.4550898605622274,
+          "continuous": {
+            "minimum_distance_m_lower": 0.0,
+            "minimum_distance_m_upper": 0.0,
+            "thresholds": {
+              "collision": {
+                "duration_s_lower": 0.45508986056120193,
+                "duration_s_upper": 0.4550898605630209,
+                "status": "violation"
+              }
+            }
+          },
+          "original_chord_minimum_m": 1.0
+        },
+        "attempted_slots": 96,
+        "completed_slots": 96,
+        "conservatively_pruned_pair_intervals": 104976,
+        "failed_slots": 0,
+        "frames_checked": 7680,
+        "fresh_timing_replication": false,
+        "maximum_endpoint_closure_residual_m": 7.363901155521546e-15,
+        "new_independent_maps": 0,
+        "original_comparison": "Discrete exact; common.compare float tolerance2e-11*(1+max(abs(a),abs(b)))",
+        "original_latency_samples_consumed": 960,
+        "original_map_seeds": 12,
+        "original_retained_frames_compared": 640,
+        "pair_intervals_checked": 111360,
+        "physical_validation": false,
+        "polynomial_pair_intervals": 6384,
+        "scheduled_slots": 96,
+        "status": "PASS",
+        "thresholds": {
+          "collision": {
+            "chord_only_pair_intervals": 0,
+            "curved_only_definite_pair_intervals": 0,
+            "definite_violation_pair_intervals": 111,
+            "duration_pair_s_lower": 107.23527779813685,
+            "duration_pair_s_upper": 107.23527779814594,
+            "indeterminate_pair_intervals": 0,
+            "original_chord_violation_pair_intervals": 111
+          },
+          "separation": {
+            "chord_only_pair_intervals": 0,
+            "curved_only_definite_pair_intervals": 0,
+            "definite_violation_pair_intervals": 939,
+            "duration_pair_s_lower": 920.201518580112,
+            "duration_pair_s_upper": 920.2015185801502,
+            "indeterminate_pair_intervals": 0,
+            "original_chord_violation_pair_intervals": 939
+          }
+        },
+        "vehicle_intervals_checked": 38400,
+        "version": "ae04-continuous-motion/1.0.0"
+      },
+      "recorded_at": "2026-11-16T20:33:51.781388+00:00",
+      "version": "ae04-continuous-motion/1.0.0"
+    }
+  },
+  {
+    "source": "successors/tracking-tube-v1/development.json",
+    "original_sha256": "24a2016daebfecc883d460fa42ab71b78eb462b294cac5ade18c65d3766d3205",
+    "content": {
+      "controls_per_runtime": 23,
+      "development_receipt_sha256": "940262a19b4969b278c28149083bd4bc3866077354c1426d44fba890f0d26a3e",
+      "new_dependencies": 0,
+      "new_independent_maps": 0,
+      "runtimes": [
+        "{python312}",
+        "{bin}/python3.11"
+      ],
+      "source_tracking_matrix_computed_before_freeze": false,
+      "status": "PASS",
+      "version": "ae04/tracking-tube-development/1.0.0"
+    }
+  }
+]
