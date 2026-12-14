@@ -1,0 +1,37 @@
+{
+  "OS_syscall_namespace_claimed": false,
+  "checks": [
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "successors/tracking-tube-v1/replay.py",
+        "replay",
+        "44fa6762172f61d5d29c02d3bbe1207dc3c20fbcba001897963220e82b08efec",
+        "9eb82528f3cb973e151f29ffe6aaf5f335546a50ae19810a79f6f6410024e5dd",
+        "9ca13878343acb0bd293539442fc957af2b8ab26b9c8d42e4a3b53be67700621"
+      ],
+      "elapsed_s": 22.863103458003025,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "tracking-tube 4 /96\ntracking-tube 8 /96\ntracking-tube 12 /96\ntracking-tube 16 /96\ntracking-tube 20 /96\ntracking-tube 24 /96\ntracking-tube 28 /96\ntracking-tube 32 /96\ntracking-tube 36 /96\ntracking-tube 40 /96\ntracking-tube 44 /96\ntracking-tube 48 /96\ntracking-tube 52 /96\ntracking-tube 56 /96\ntracking-tube 60 /96\ntracking-tube 64 /96\ntracking-tube 68 /96\ntracking-tube 72 /96\ntracking-tube 76 /96\ntracking-tube 80 /96\ntracking-tube 84 /96\ntracking-tube 88 /96\ntracking-tube 92 /96\ntracking-tube 96 /96\n{\"status\": \"PASS\", \"sha256\": \"9eb82528f3cb973e151f29ffe6aaf5f335546a50ae19810a79f6f6410024e5dd\", \"bytes\": 235411}\nPython socket/DNS denial probes: 3 PASS; no OS syscall sandbox claimed\n"
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "successors/tracking-tube-v1/replay.py",
+        "audit-replay",
+        "44fa6762172f61d5d29c02d3bbe1207dc3c20fbcba001897963220e82b08efec",
+        "9eb82528f3cb973e151f29ffe6aaf5f335546a50ae19810a79f6f6410024e5dd",
+        "9ca13878343acb0bd293539442fc957af2b8ab26b9c8d42e4a3b53be67700621"
+      ],
+      "elapsed_s": 60.64773708299617,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "tracking-tube 4 /96\ntracking-tube 8 /96\ntracking-tube 12 /96\ntracking-tube 16 /96\ntracking-tube 20 /96\ntracking-tube 24 /96\ntracking-tube 28 /96\ntracking-tube 32 /96\ntracking-tube 36 /96\ntracking-tube 40 /96\ntracking-tube 44 /96\ntracking-tube 48 /96\ntracking-tube 52 /96\ntracking-tube 56 /96\ntracking-tube 60 /96\ntracking-tube 64 /96\ntracking-tube 68 /96\ntracking-tube 72 /96\ntracking-tube 76 /96\ntracking-tube 80 /96\ntracking-tube 84 /96\ntracking-tube 88 /96\ntracking-tube 92 /96\ntracking-tube 96 /96\n{\"status\": \"PASS\", \"sha256\": \"9ca13878343acb0bd293539442fc957af2b8ab26b9c8d42e4a3b53be67700621\", \"bytes\": 25647}\nPython socket/DNS denial probes: 3 PASS; no OS syscall sandbox claimed\n"
+    }
+  ],
+  "socket_DNS_denial_probes_per_phase": 3,
+  "status": "PASS"
+}

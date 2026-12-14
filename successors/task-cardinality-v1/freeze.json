@@ -1,0 +1,20 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "2e7d3a04abef874cd35bfa4309a01ae766a558e7bd8d0a1810f6a3f8315488d1",
+    "audit.py": "88807bc993ed736fb5a14e30c889360277194351bd849e70566303d5814bcd89",
+    "deviation.md": "2db28451160d6e09c496c4ae65f45103977d127bf2b7865582d81e6061c236c4",
+    "inherit.py": "9ad6a84adbb2f8c2e3959abf2e6f53f6df274eedaf3aa972e2d210ea4137ba60",
+    "protocol.json": "ac620f1d4aa41e0237d38544e6cda454f8055038ef3b3d5d45733ce478f94e32",
+    "record.py": "dcc27c6643084094d138ecc8f580e583db827bfad104b2c42832fc8371e2d4bb",
+    "reference.md": "4cbde973906bb52e1b94253d161c2b47cd493da9e50dd5696aee76e6a7a5ef47",
+    "search.py": "89c089a868e63295a83ab5f60a3700a4c8096cc970e3f9cc761deefbb43448ad",
+    "source-binding.json": "4ad08f8bbdb603c1981395d92678d5b209bf0063799841b39c14a23831293089",
+    "study.py": "b3f81f297f64adff9d543aef9c01ed693f4326e132e11bdd90bc708b148fc0de",
+    "tests/unit/test_cardinality.py": "c5e49bf32402805ab59a098f1de6b16200b65e7c72591de1a5f4f0e521817c88"
+  },
+  "recorded_at": "2026-11-20T13:50:32.474204+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "ae04/task-cardinality/1.0.0"
+}

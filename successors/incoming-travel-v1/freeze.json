@@ -1,0 +1,18 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "8f70ace328dd7787f1eb5f9158db5deb83701ed0140eb95a902e2188b3b280bd",
+    "bounds.py": "9e720edf21d50239e9527c72c466a6b0d6624ebba01e691384775d1231b7d77b",
+    "protocol.json": "9d3254406429f2ed4cacc5fecafa765c149292b072e2c24891aa5d39c7664724",
+    "record.py": "3167dae84f7e5b1214cb6a930294b796d725d7410f05c94d8f4f743355f91995",
+    "reference.md": "1e54c7c5f856b9d5cd7e74f1dbdc7cab1cf9fd549dd904e265d01fb73d93e271",
+    "source-binding.json": "be0622095e3246bf0047e4ef2552670e7b0541d81e3125c72c8b9d27c1b14c50",
+    "source.py": "ce33a63a71612f38a316452ea0630b529729c0589f0d8fd21e18f44c0a73e0f3",
+    "study.py": "10958e62f76c317052645aff1d0ea9b0907297386db1d66bda7a8f39f76c1b0a",
+    "tests/unit/test_incoming.py": "ba5c8979809bf301b391b2e6b9398f67201412352c01f5fa86fefd92db0586fa"
+  },
+  "recorded_at": "2026-11-21T21:13:46.261458+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "ae04/incoming-travel/1.0.0"
+}

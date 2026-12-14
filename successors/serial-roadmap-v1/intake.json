@@ -1,0 +1,12 @@
+{
+  "scope":"Read-only exposed endpoint intake before this protocol;not confirmatory evidence",
+  "source_checkpoint":"docs/results/2026/11-19/cubic-geometry-verification.json",
+  "source_checkpoint_sha256":"84d86f84ea23dfa8c4bbd5e9dd3bc3b06abb53fd9792c3c6176b61540537cafd",
+  "source_slots":96,
+  "endpoint_compatible_slots":39,
+  "endpoint_incompatible_slots":57,
+  "nonexclusive_final_reason_counts":{"geofence":50,"obstacle":10,"separation":12},
+  "source_geometry_violations_with_compatible_endpoints":10,
+  "all_slots_retained":true,
+  "intake_used_as_execution_input":false
+}

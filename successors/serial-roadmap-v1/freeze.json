@@ -1,0 +1,21 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "9566a219b4846e830f12b3fcb67f27c53e76fb97f7d457a4feb5856645eb2286",
+    "audit_plans.py": "5fc35b1a6250fdb8d9a039547c32f21dc3c4f0bc3793faebaea8f06a92e31cbe",
+    "intake.json": "a5f861b72d9510b5680478254f7f1ec41a3fb817a7b615d7945e07b1798cebe3",
+    "plan_study.py": "ea7608f3684d3c8d7c62648fbc920dc98fe88afb984a0f65f746c40790688a45",
+    "protocol.json": "009f36e28940702307cc508896bc9a2ee9988cec560acb594ae2d7d651fdc61e",
+    "reference.md": "b1efa5be38d1a8e7e39a50ab9b662ccbb16b2192e6f07f1c1700864c03301d58",
+    "roadmap.py": "92127d16b2614b23876755b92892f6e9656773f2a12fb516a9f721e5cd98627e",
+    "route_audit.py": "c8adeed8a8d28e4e937c89262d57a1cac304ccb9fdb35984ce03bf7ada4704da",
+    "routed_inputs.py": "5d8af7071a18ee5ed7223e3af40ae179a1b414d1e3bedc44a9d3afa7ebd217e4",
+    "routed_records.py": "ab78eb01b593310dbb76bb8a073caf0d51d8309ec010b383041722b61e85a2af",
+    "source-binding.json": "8f3dba80d4d25722461f5b0c4ef525d8ce75110caaae47b0c340db34c0ed2495",
+    "tests/unit/test_routes.py": "942f8c6ce0b7b6f9f49b10b54231b72f48adb3585f60493ff54afa6a4658748e"
+  },
+  "recorded_at": "2026-11-19T18:51:14.804821+00:00",
+  "source_and_endpoint_intake_already_exposed": true,
+  "version": "ae04/serial-roadmap/1.0.0"
+}

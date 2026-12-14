@@ -1,0 +1,276 @@
+[
+  {
+    "source": "docs/results/2026/11-18/tracking-tube-analysis-checks.json",
+    "original_sha256": "b2306ae27f324445014fe66d7e0981c3275cbee5935e18c6304f5a0ba6d6e1a7",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/drone-coordination/successors/tracking-tube-v1/analysis.py",
+            "--check"
+          ],
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"version\": \"ae04/tracking-tube/1.0.0\", \"freeze_sha256\": \"44fa6762172f61d5d29c02d3bbe1207dc3c20fbcba001897963220e82b08efec\", \"study_sha256\": \"9eb82528f3cb973e151f29ffe6aaf5f335546a50ae19810a79f6f6410024e5dd\", \"independent_sha256\": \"9ca13878343acb0bd293539442fc957af2b8ab26b9c8d42e4a3b53be67700621\", \"status\": \"PASS\", \"scheduled_slots\": 96, \"original_map_seeds\": 12, \"new_independent_maps\": 0, \"new_measurements\": 0, \"frames_checked\": 7680, \"original_latency_samples_consumed\": 960, \"original_retained_frames_compared\": 640, \"pair_intervals_checked\": 111360, \"card_threshold_pair_checks\": 890880, \"aggregate\": [{\"card_id\": \"nominal\", \"threshold\": \"collision\", \"ROBUST_CLEAR\": 111249, \"BALL_OVERLAP\": 111, \"INDETERMINATE\": 0, \"aabb_clear\": 111234, \"polynomial_checks\": 126, \"nominal_clear_lost\": 0}, {\"card_id\": \"nominal\", \"threshold\": \"separation\", \"ROBUST_CLEAR\": 110421, \"BALL_OVERLAP\": 939, \"INDETERMINATE\": 0, \"aabb_clear\": 110399, \"polynomial_checks\": 961, \"nominal_clear_lost\": 0}, {\"card_id\": \"small\", \"threshold\": \"collision\", \"ROBUST_CLEAR\": 111103, \"BALL_OVERLAP\": 257, \"INDETERMINATE\": 0, \"aabb_clear\": 110991, \"polynomial_checks\": 369, \"nominal_clear_lost\": 146}, {\"card_id\": \"small\", \"threshold\": \"separation\", \"ROBUST_CLEAR\": 110417, \"BALL_OVERLAP\": 943, \"INDETERMINATE\": 0, \"aabb_clear\": 110387, \"polynomial_checks\": 973, \"nominal_clear_lost\": 4}, {\"card_id\": \"medium\", \"threshold\": \"collision\", \"ROBUST_CLEAR\": 110775, \"BALL_OVERLAP\": 585, \"INDETERMINATE\": 0, \"aabb_clear\": 110643, \"polynomial_checks\": 717, \"nominal_clear_lost\": 474}, {\"card_id\": \"medium\", \"threshold\": \"separation\", \"ROBUST_CLEAR\": 110390, \"BALL_OVERLAP\": 970, \"INDETERMINATE\": 0, \"aabb_clear\": 110337, \"polynomial_checks\": 1023, \"nominal_clear_lost\": 31}, {\"card_id\": \"large\", \"threshold\": \"collision\", \"ROBUST_CLEAR\": 110370, \"BALL_OVERLAP\": 990, \"INDETERMINATE\": 0, \"aabb_clear\": 110290, \"polynomial_checks\": 1070, \"nominal_clear_lost\": 879}, {\"card_id\": \"large\", \"threshold\": \"separation\", \"ROBUST_CLEAR\": 109788, \"BALL_OVERLAP\": 1572, \"INDETERMINATE\": 0, \"aabb_clear\": 109635, \"polynomial_checks\": 1725, \"nominal_clear_lost\": 633}], \"independent_counts\": {\"EXACT_WITNESS_CONFIRMED\": 6367, \"INDEPENDENT_CLEAR_UNRESOLVED\": 0, \"PRIMARY_INDETERMINATE_RETAINED\": 0, \"STURM_CLEAR_CONFIRMED\": 597, \"axis_boxes\": 76800, \"broad_phase_pair_proofs\": 883916, \"polynomial_coefficients\": 34820}, \"grouped_readback_predicates\": 11616, \"CSV_fields_read_back\": 10816, \"physical_validation\": false, \"physical_error_bound_coverage\": false, \"fresh_timing_replication\": false, \"policy_changed\": false, \"operating_authority\": \"none\", \"interpretation\": \"Ball overlap is loss of clearance for an authored relaxed discrepancy family, not a new observed collision, calibrated risk or feasible aircraft perturbation.\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/drone-coordination/successors/tracking-tube-v1/analysis.py",
+            "--refusals"
+          ],
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"in_memory_claim_refusals\": 10}\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/drone-coordination/successors/tracking-tube-v1/analysis.py",
+            "--check"
+          ],
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"version\": \"ae04/tracking-tube/1.0.0\", \"freeze_sha256\": \"44fa6762172f61d5d29c02d3bbe1207dc3c20fbcba001897963220e82b08efec\", \"study_sha256\": \"9eb82528f3cb973e151f29ffe6aaf5f335546a50ae19810a79f6f6410024e5dd\", \"independent_sha256\": \"9ca13878343acb0bd293539442fc957af2b8ab26b9c8d42e4a3b53be67700621\", \"status\": \"PASS\", \"scheduled_slots\": 96, \"original_map_seeds\": 12, \"new_independent_maps\": 0, \"new_measurements\": 0, \"frames_checked\": 7680, \"original_latency_samples_consumed\": 960, \"original_retained_frames_compared\": 640, \"pair_intervals_checked\": 111360, \"card_threshold_pair_checks\": 890880, \"aggregate\": [{\"card_id\": \"nominal\", \"threshold\": \"collision\", \"ROBUST_CLEAR\": 111249, \"BALL_OVERLAP\": 111, \"INDETERMINATE\": 0, \"aabb_clear\": 111234, \"polynomial_checks\": 126, \"nominal_clear_lost\": 0}, {\"card_id\": \"nominal\", \"threshold\": \"separation\", \"ROBUST_CLEAR\": 110421, \"BALL_OVERLAP\": 939, \"INDETERMINATE\": 0, \"aabb_clear\": 110399, \"polynomial_checks\": 961, \"nominal_clear_lost\": 0}, {\"card_id\": \"small\", \"threshold\": \"collision\", \"ROBUST_CLEAR\": 111103, \"BALL_OVERLAP\": 257, \"INDETERMINATE\": 0, \"aabb_clear\": 110991, \"polynomial_checks\": 369, \"nominal_clear_lost\": 146}, {\"card_id\": \"small\", \"threshold\": \"separation\", \"ROBUST_CLEAR\": 110417, \"BALL_OVERLAP\": 943, \"INDETERMINATE\": 0, \"aabb_clear\": 110387, \"polynomial_checks\": 973, \"nominal_clear_lost\": 4}, {\"card_id\": \"medium\", \"threshold\": \"collision\", \"ROBUST_CLEAR\": 110775, \"BALL_OVERLAP\": 585, \"INDETERMINATE\": 0, \"aabb_clear\": 110643, \"polynomial_checks\": 717, \"nominal_clear_lost\": 474}, {\"card_id\": \"medium\", \"threshold\": \"separation\", \"ROBUST_CLEAR\": 110390, \"BALL_OVERLAP\": 970, \"INDETERMINATE\": 0, \"aabb_clear\": 110337, \"polynomial_checks\": 1023, \"nominal_clear_lost\": 31}, {\"card_id\": \"large\", \"threshold\": \"collision\", \"ROBUST_CLEAR\": 110370, \"BALL_OVERLAP\": 990, \"INDETERMINATE\": 0, \"aabb_clear\": 110290, \"polynomial_checks\": 1070, \"nominal_clear_lost\": 879}, {\"card_id\": \"large\", \"threshold\": \"separation\", \"ROBUST_CLEAR\": 109788, \"BALL_OVERLAP\": 1572, \"INDETERMINATE\": 0, \"aabb_clear\": 109635, \"polynomial_checks\": 1725, \"nominal_clear_lost\": 633}], \"independent_counts\": {\"EXACT_WITNESS_CONFIRMED\": 6367, \"INDEPENDENT_CLEAR_UNRESOLVED\": 0, \"PRIMARY_INDETERMINATE_RETAINED\": 0, \"STURM_CLEAR_CONFIRMED\": 597, \"axis_boxes\": 76800, \"broad_phase_pair_proofs\": 883916, \"polynomial_coefficients\": 34820}, \"grouped_readback_predicates\": 11616, \"CSV_fields_read_back\": 10816, \"physical_validation\": false, \"physical_error_bound_coverage\": false, \"fresh_timing_replication\": false, \"policy_changed\": false, \"operating_authority\": \"none\", \"interpretation\": \"Ball overlap is loss of clearance for an authored relaxed discrepancy family, not a new observed collision, calibrated risk or feasible aircraft perturbation.\"}\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/drone-coordination/successors/tracking-tube-v1/analysis.py",
+            "--refusals"
+          ],
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"in_memory_claim_refusals\": 10}\n"
+        }
+      ],
+      "in_memory_claim_refusals_per_runtime": 10,
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/tracking-tube-development-checks.json",
+    "original_sha256": "940262a19b4969b278c28149083bd4bc3866077354c1426d44fba890f0d26a3e",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "successors/tracking-tube-v1/tests/unit"
+          ],
+          "elapsed_s": 0.38934079199680127,
+          "returncode": 0,
+          "stderr": ".......................\n----------------------------------------------------------------------\nRan 23 tests in 0.003s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "successors/tracking-tube-v1/tests/unit"
+          ],
+          "elapsed_s": 0.7425815000024159,
+          "returncode": 0,
+          "stderr": ".......................\n----------------------------------------------------------------------\nRan 23 tests in 0.004s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "source_tracking_matrix_computed": false,
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/tracking-tube-first-audit-command.json",
+    "original_sha256": "45b1fff6f4a4a5394d3c73b44ec2ba40c6338abd1fb58245fd198b8ba0f0caf2",
+    "content": {
+      "command": [
+        "{python312}",
+        "-B",
+        "successors/tracking-tube-v1/experiment.py",
+        "audit",
+        "--freeze-sha256",
+        "44fa6762172f61d5d29c02d3bbe1207dc3c20fbcba001897963220e82b08efec",
+        "--study-sha256",
+        "9eb82528f3cb973e151f29ffe6aaf5f335546a50ae19810a79f6f6410024e5dd"
+      ],
+      "elapsed_s": 26.818234083999414,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "tracking-tube 4 /96\ntracking-tube 8 /96\ntracking-tube 12 /96\ntracking-tube 16 /96\ntracking-tube 20 /96\ntracking-tube 24 /96\ntracking-tube 28 /96\ntracking-tube 32 /96\ntracking-tube 36 /96\ntracking-tube 40 /96\ntracking-tube 44 /96\ntracking-tube 48 /96\ntracking-tube 52 /96\ntracking-tube 56 /96\ntracking-tube 60 /96\ntracking-tube 64 /96\ntracking-tube 68 /96\ntracking-tube 72 /96\ntracking-tube 76 /96\ntracking-tube 80 /96\ntracking-tube 84 /96\ntracking-tube 88 /96\ntracking-tube 92 /96\ntracking-tube 96 /96\n{\"status\": \"PASS\", \"sha256\": \"9ca13878343acb0bd293539442fc957af2b8ab26b9c8d42e4a3b53be67700621\", \"bytes\": 25647}\n"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/tracking-tube-first-capture-command.json",
+    "original_sha256": "ea781dfc4db3673c75692fb1038247c88fe7897788c4e21a8dd27b9d3dfe00be",
+    "content": {
+      "command": [
+        "{python312}",
+        "-B",
+        "successors/tracking-tube-v1/experiment.py",
+        "capture",
+        "--freeze-sha256",
+        "44fa6762172f61d5d29c02d3bbe1207dc3c20fbcba001897963220e82b08efec"
+      ],
+      "elapsed_s": 10.568765083007747,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "tracking-tube 4 /96\ntracking-tube 8 /96\ntracking-tube 12 /96\ntracking-tube 16 /96\ntracking-tube 20 /96\ntracking-tube 24 /96\ntracking-tube 28 /96\ntracking-tube 32 /96\ntracking-tube 36 /96\ntracking-tube 40 /96\ntracking-tube 44 /96\ntracking-tube 48 /96\ntracking-tube 52 /96\ntracking-tube 56 /96\ntracking-tube 60 /96\ntracking-tube 64 /96\ntracking-tube 68 /96\ntracking-tube 72 /96\ntracking-tube 76 /96\ntracking-tube 80 /96\ntracking-tube 84 /96\ntracking-tube 88 /96\ntracking-tube 92 /96\ntracking-tube 96 /96\n{\"status\": \"PASS\", \"sha256\": \"9eb82528f3cb973e151f29ffe6aaf5f335546a50ae19810a79f6f6410024e5dd\", \"bytes\": 235411}\n"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/tracking-tube-native-checks.json",
+    "original_sha256": "b5c71daaf81b7f56db9aa870a27ab4bc52c881e37b348dcd07471522b8adb11f",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "elapsed_s": 0.17110916700039525,
+          "returncode": 0,
+          "stderr": "................\n----------------------------------------------------------------------\nRan 16 tests in 0.067s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/regression"
+          ],
+          "elapsed_s": 0.1555827499978477,
+          "returncode": 0,
+          "stderr": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.011s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/verify.py"
+          ],
+          "elapsed_s": 3.2643849169980967,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{'stage': 'main-v1', 'scheduled_slots_checked': 480, 'frames_checked': 3200, 'vehicle_intervals_checked': 220800, 'max_decimal_energy_absolute_residual_wh': 7.549516567451064e-15, 'max_decimal_dynamics_absolute_residual_m': 2.842170943040401e-14, 'refinement': [{'fleet': 2, 'method': 'greedy', 'resolutions': [{'dt_s': 1.0, 'completion': 1.0, 'energy_wh': 8.130636631042394, 'collisions': 0}, {'dt_s': 0.5, 'completion': 0.5, 'energy_wh': 8.128269045127233, 'collisions': 0}, {'dt_s': 0.25, 'completion': 1.0, 'energy_wh': 8.101360355492375, 'collisions': 0}], 'energy_relative_1s_vs_quarter': 0.0036137480948087303}, {'fleet': 2, 'method': 'auction', 'resolutions': [{'dt_s': 1.0, 'completion': 1.0, 'energy_wh': 8.130636631042394, 'collisions': 0}, {'dt_s': 0.5, 'completion': 0.5, 'energy_wh': 8.128269045127233, 'collisions': 0}, {'dt_s': 0.25, 'completion': 1.0, 'energy_wh': 8.101360355492375, 'collisions': 0}], 'energy_relative_1s_vs_quarter': 0.0036137480948087303}, {'fleet': 2, 'method': 'decentralized', 'resolutions': [{'dt_s': 1.0, 'completion': 1.0, 'energy_wh': 8.170321490882277, 'collisions': 0}, {'dt_s': 0.5, 'completion': 1.0, 'energy_wh': 8.157836045407409, 'collisions': 0}, {'dt_s': 0.25, 'completion': 1.0, 'energy_wh': 8.140916920838313, 'collisions': 0}], 'energy_relative_1s_vs_quarter': 0.0036119481785518125}, {'fleet': 2, 'method': 'learned', 'resolutions': [{'dt_s': 1.0, 'completion': 1.0, 'energy_wh': 8.130636631042394, 'collisions': 0}, {'dt_s': 0.5, 'completion': 0.5, 'energy_wh': 8.128269045127233, 'collisions': 0}, {'dt_s': 0.25, 'completion': 1.0, 'energy_wh': 8.101360355492375, 'collisions': 0}], 'energy_relative_1s_vs_quarter': 0.0036137480948087303}, {'fleet': 8, 'method': 'greedy', 'resolutions': [{'dt_s': 1.0, 'completion': 0.625, 'energy_wh': 32.399760360734454, 'collisions': 0}, {'dt_s': 0.5, 'completion': 0.75, 'energy_wh': 32.338711913014556, 'collisions': 0}, {'dt_s': 0.25, 'completion': 1.0, 'energy_wh': 32.375307382400315, 'collisions': 4}], 'energy_relative_1s_vs_quarter': 0.000755297178967702}, {'fleet': 8, 'method': 'auction', 'resolutions': [{'dt_s': 1.0, 'completion': 1.0, 'energy_wh': 32.44716912760711, 'collisions': 1}, {'dt_s': 0.5, 'completion': 1.0, 'energy_wh': 32.28354575718587, 'collisions': 0}, {'dt_s': 0.25, 'completion': 1.0, 'energy_wh': 32.24052675190072, 'collisions': 0}], 'energy_relative_1s_vs_quarter': 0.006409398248873585}, {'fleet': 8, 'method': 'decentralized', 'resolutions': [{'dt_s': 1.0, 'completion': 0.75, 'energy_wh': 32.40615148152885, 'collisions': 0}, {'dt_s': 0.5, 'completion': 0.625, 'energy_wh': 32.20335445825746, 'collisions': 0}, {'dt_s': 0.25, 'completion': 0.625, 'energy_wh': 32.210758488549814, 'collisions': 0}], 'energy_relative_1s_vs_quarter': 0.006066078606888298}, {'fleet': 8, 'method': 'learned', 'resolutions': [{'dt_s': 1.0, 'completion': 0.875, 'energy_wh': 32.42652316144003, 'collisions': 29}, {'dt_s': 0.5, 'completion': 0.875, 'energy_wh': 32.31755706952603, 'collisions': 0}, {'dt_s': 0.25, 'completion': 0.875, 'energy_wh': 32.24362183023547, 'collisions': 280}], 'energy_relative_1s_vs_quarter': 0.005672480969028474}], 'physical_validation': False}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/replay.py",
+            "pilot-v1"
+          ],
+          "elapsed_s": 54.081563416999415,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "pilot-v1 verified 1 / 48\n{'status': 'PASS', 'protocol': 'ae04-replay-v2', 'stage': 'pilot-v1', 'scheduled_slots_recomputed': 48, 'source_binding': 'original freeze.json validated', 'latency_input_sha256': 'c5a2445aded2a4ee158d27e5c9191646615186f9c9a127856524c999959de693', 'outcome_sha256': '7aa2bbf108181f85cb8c73f05787965da30fd26cc3c889b5b0d51d2adb9e5d2e', 'numeric_comparison': 'Discrete exact; 2e-11 absolute + relative floats', 'proof': 'All assignments, trajectories, events and metrics recomputed under the original measured latency input; no outcome copy-through.', 'fresh_timing_replication': False}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/replay.py",
+            "main-v1"
+          ],
+          "elapsed_s": 894.6472759999888,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "main-v1 verified 1 / 480\nmain-v1 verified 97 / 480\nmain-v1 verified 193 / 480\nmain-v1 verified 289 / 480\nmain-v1 verified 385 / 480\n{'status': 'PASS', 'protocol': 'ae04-replay-v2', 'stage': 'main-v1', 'scheduled_slots_recomputed': 480, 'source_binding': 'original freeze.json validated', 'latency_input_sha256': '41b21cf9ac6d4717f584479d0fb813fd0c6894331f947a4ccd4b93d662b195f2', 'outcome_sha256': '687ea16d431b5a00b70634063c8d805b2c19f0d1e651d17e1c089feaa85d0489', 'numeric_comparison': 'Discrete exact; 2e-11 absolute + relative floats', 'proof': 'All assignments, trajectories, events and metrics recomputed under the original measured latency input; no outcome copy-through.', 'fresh_timing_replication': False}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/analyze.py",
+            "main-v1",
+            "--check"
+          ],
+          "elapsed_s": 21.924294875003397,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "PASS analysis main-v1\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/check_contracts.py",
+            "--contracts-repo",
+            "../research-contracts"
+          ],
+          "elapsed_s": 0.5838773750001565,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{'status': 'PASS', 'envelopes': 13, 'linked_bundle': 'PASS', 'tamper_rejections': 3, 'environment': 'Existing compatible read-only FND-01 validator, no installation'}\n"
+        }
+      ],
+      "source_export_or_fresh_installation": "NOT_EXECUTED_storage_guard_failed",
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/tracking-tube-replay-python312.json",
+    "original_sha256": "d170958dee174d2ac3dcebb3cf21cdf3ed3d64efbc5a4cbd55a30bcf6b2fd08e",
+    "content": {
+      "OS_syscall_namespace_claimed": false,
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "successors/tracking-tube-v1/replay.py",
+            "replay",
+            "44fa6762172f61d5d29c02d3bbe1207dc3c20fbcba001897963220e82b08efec",
+            "9eb82528f3cb973e151f29ffe6aaf5f335546a50ae19810a79f6f6410024e5dd",
+            "9ca13878343acb0bd293539442fc957af2b8ab26b9c8d42e4a3b53be67700621"
+          ],
+          "elapsed_s": 18.386101124997367,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "tracking-tube 4 /96\ntracking-tube 8 /96\ntracking-tube 12 /96\ntracking-tube 16 /96\ntracking-tube 20 /96\ntracking-tube 24 /96\ntracking-tube 28 /96\ntracking-tube 32 /96\ntracking-tube 36 /96\ntracking-tube 40 /96\ntracking-tube 44 /96\ntracking-tube 48 /96\ntracking-tube 52 /96\ntracking-tube 56 /96\ntracking-tube 60 /96\ntracking-tube 64 /96\ntracking-tube 68 /96\ntracking-tube 72 /96\ntracking-tube 76 /96\ntracking-tube 80 /96\ntracking-tube 84 /96\ntracking-tube 88 /96\ntracking-tube 92 /96\ntracking-tube 96 /96\n{\"status\": \"PASS\", \"sha256\": \"9eb82528f3cb973e151f29ffe6aaf5f335546a50ae19810a79f6f6410024e5dd\", \"bytes\": 235411}\nPython socket/DNS denial probes: 3 PASS; no OS syscall sandbox claimed\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "successors/tracking-tube-v1/replay.py",
+            "audit-replay",
+            "44fa6762172f61d5d29c02d3bbe1207dc3c20fbcba001897963220e82b08efec",
+            "9eb82528f3cb973e151f29ffe6aaf5f335546a50ae19810a79f6f6410024e5dd",
+            "9ca13878343acb0bd293539442fc957af2b8ab26b9c8d42e4a3b53be67700621"
+          ],
+          "elapsed_s": 47.453875499995775,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "tracking-tube 4 /96\ntracking-tube 8 /96\ntracking-tube 12 /96\ntracking-tube 16 /96\ntracking-tube 20 /96\ntracking-tube 24 /96\ntracking-tube 28 /96\ntracking-tube 32 /96\ntracking-tube 36 /96\ntracking-tube 40 /96\ntracking-tube 44 /96\ntracking-tube 48 /96\ntracking-tube 52 /96\ntracking-tube 56 /96\ntracking-tube 60 /96\ntracking-tube 64 /96\ntracking-tube 68 /96\ntracking-tube 72 /96\ntracking-tube 76 /96\ntracking-tube 80 /96\ntracking-tube 84 /96\ntracking-tube 88 /96\ntracking-tube 92 /96\ntracking-tube 96 /96\n{\"status\": \"PASS\", \"sha256\": \"9ca13878343acb0bd293539442fc957af2b8ab26b9c8d42e4a3b53be67700621\", \"bytes\": 25647}\nPython socket/DNS denial probes: 3 PASS; no OS syscall sandbox claimed\n"
+        }
+      ],
+      "socket_DNS_denial_probes_per_phase": 3,
+      "status": "PASS"
+    }
+  }
+]

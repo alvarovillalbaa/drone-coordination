@@ -1,2 +1,5 @@
 # Preserve exact quoted ZIP source bytes, including Markdown hard breaks.
 docs/sources/*.md whitespace=-blank-at-eol
+# Historical CSV files have byte-bound CRLF digests.
+/docs/results/2026/11-18/tracking-tube-slots.csv -text
+/docs/results/2026/11-18/tracking-tube-totals.csv -text

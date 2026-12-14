@@ -1,0 +1,21 @@
+{
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "550181ed7e4ee0f4914d6ff0b17bc3594bf68a75ca62cbc592fc0ff83ce20428",
+    "audit.py": "6caee1586800f8262c2484792b57e9454c7ddcaa88ea4e6a44aee18ffa9b2acc",
+    "engine.py": "43c7b1d64e2e1f9452811fb2990e3309bffaa39787a39af40dc813865c2056a4",
+    "history.py": "8296046972166ff053f7f7405bad7ae968e4b33561c279138c06051ecd386318",
+    "kernel.py": "fbd76dd858ae7869aedd12c7bbfe7c5df914b592c55be0e804abd555a0b96cdb",
+    "protocol.json": "2416ecb3dbacda962c54469eed0e37557d1a20b74b3cd0f4aa7c4589977ca3a2",
+    "records.py": "a8cc6a17d662612eb8f98923be47f82cdd00c6d410a9ca27208fae50608dc1e0",
+    "reference.md": "314a1aa23f13464e49f19c27741efc745f84ae2a69c14e71fccdb4330ce3fa89",
+    "reference.py": "30c0422e699249b085dea4ceffeaa31c14f741c54c7c25660a3f3d71d54555eb",
+    "source-binding.json": "a708417f351168f1917d622d5342e7f1a771098191456d88050676075a8d4509",
+    "source.py": "1826d83f46f1b57748b05b9ad5d5df15568e19ca2101ef22df6807122267e9db",
+    "study.py": "5f7888e76336aa5d92d2438fe629ea388d49ecb428357da45201b286617ba93a",
+    "tests/test_cumulative.py": "8ab6b36d00f8a0ab502261faca19b7e4bf3b89456dbc49f2e17adff2e1460d6c"
+  },
+  "local_freeze_before_first_new_matrix": true,
+  "recorded_at": "2026-11-19T02:15:12.383167+00:00",
+  "version": "ae04/cumulative-tracking/1.0.0"
+}

@@ -1,0 +1,65 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 770,
+      "mtime_ns": "1795116327108891252",
+      "sha256": "de4399eb1eb479b295946f4415c03c983c8fda6a8c4cae9087f1ef780026ef7e"
+    },
+    "audit_service.py": {
+      "bytes": 3416,
+      "mtime_ns": "1795116326870507267",
+      "sha256": "83758fe0f7afdc9d1753f9925354449823a84e6d7499c43c1a40e6574553584c"
+    },
+    "freeze.json": {
+      "bytes": 1275,
+      "mtime_ns": "1795116408197858317",
+      "sha256": "ab442316a5fc6cc905ab52e2cd2f556322dc262996f4798f1308e9dbf2bf4857"
+    },
+    "protocol.json": {
+      "bytes": 1542,
+      "mtime_ns": "1795116326910092171",
+      "sha256": "33a1cb4bf347c87924654b7606766d57dc3aa595e36132d03ca5e2e58f267485"
+    },
+    "reference.md": {
+      "bytes": 3864,
+      "mtime_ns": "1795116326986096743",
+      "sha256": "4b1641a7560d7c5076020009a95658f8aca62b0539035de9657dbd053fab1fa4"
+    },
+    "service_audit.py": {
+      "bytes": 8206,
+      "mtime_ns": "1795116326791957348",
+      "sha256": "d5066ebe5401cd706032d9e575e843f8d9b29b15388100fce981f9edc1effebf"
+    },
+    "service_inputs.py": {
+      "bytes": 1622,
+      "mtime_ns": "1795116204162781491",
+      "sha256": "47165174ad4c84dcbec4684505d6666721a8571575130c4090922a0f33226991"
+    },
+    "service_planner.py": {
+      "bytes": 5725,
+      "mtime_ns": "1795116326754046938",
+      "sha256": "038305b3df76437e146c07b10849b153c0fa6be9dfb8c46d98626f95c82900d3"
+    },
+    "service_records.py": {
+      "bytes": 1790,
+      "mtime_ns": "1795116204007481982",
+      "sha256": "53dcc1cb8628e7fcb40c7fa3c21b4c54b79291e461f8062a21ddcf7057e36934"
+    },
+    "service_study.py": {
+      "bytes": 2547,
+      "mtime_ns": "1795116326830826403",
+      "sha256": "d5cb28f5fac61a8e738c8ca1a3b659518e21b3a40ccb9f7e176e147b35595150"
+    },
+    "source-binding.json": {
+      "bytes": 35642,
+      "mtime_ns": "1795116408195029672",
+      "sha256": "be43c777b71566afd53fe908fc48abc040df797c8b3c6bc5c37064d10ea9f5fc"
+    },
+    "tests/unit/test_service.py": {
+      "bytes": 7608,
+      "mtime_ns": "1795116407468067045",
+      "sha256": "e30e631be089d65d1ba866786a027b8a859f87d4ca6f052cfad398a68a46e048"
+    }
+  },
+  "freeze_sha256": "ab442316a5fc6cc905ab52e2cd2f556322dc262996f4798f1308e9dbf2bf4857"
+}
