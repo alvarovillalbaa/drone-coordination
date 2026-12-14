@@ -1,0 +1,13 @@
+{
+  "completed_slots": 96,
+  "failed_slots": 0,
+  "freeze_sha256": "11293e68423902df66da9f5f381b5995f73dd97d188ac36dd025c39d1f9dca06",
+  "fresh_timing_replication": false,
+  "physical_validation": false,
+  "proof": "Additional model-conditional pair measurement, full recomputation under unchanged original measured latency input; original outcomes compared, not execution inputs.",
+  "python": "3.12.14",
+  "recorded_at": "2026-11-16T20:27:43.171305+00:00",
+  "results_sha256": "728d09a68ed5a9725f96af793760173ac9ad193f4202ae8e03e5b5e7480b199c",
+  "scheduled_slots": 96,
+  "version": "ae04-continuous-motion/1.0.0"
+}

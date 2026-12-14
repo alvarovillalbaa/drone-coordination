@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "16cbe6b8783c1205791d5c0af29ec9a1b4e7f71f166b1ca508e5cf658685efd3",
+    "audit.py": "5584e6e2109b76fbc70ece5cdfe3551a4c67fc529fba61a3da801b85fa4c30d1",
+    "kernel.py": "ca9447f35a17bb1e5e8cd1b89bebf51cab7c1a9c9434c5ca15fada8bf77c92f1",
+    "protocol.json": "5f0f5b05fedf492c07aebb44e26647dc61b587be3bd8bed08f5ac8d95c463be7",
+    "record.py": "7a56ee592f26cba36bc44c292d28357dfe6bebe837a3f533f4db16e9c287c188",
+    "reference.md": "8397af929419be2960c3efcf237a2eaa90f7c3a84ec97f9ff918ea3f1f07eab0",
+    "source-binding.json": "8ee2baa5da6fe7e45453846146e1e432402a8f35637ded4cdb9632554263e13e",
+    "source.py": "2f0413c83c1c905ca15ce7d5f2dddfd7d939cd0915081078cddbb6cb1982b2e5",
+    "study.py": "0669e293d3edad80633f70a585b8f020ed29ca6ff036225524e496558dc95db6",
+    "tests/unit/test_reference.py": "34ee56562663d69b4c8c9520cc8b670f3718868e84413a6453233532bbe0cb03"
+  },
+  "recorded_at": "2026-11-19T17:52:37.827118+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "ae04/cubic-reference/1.0.0"
+}
