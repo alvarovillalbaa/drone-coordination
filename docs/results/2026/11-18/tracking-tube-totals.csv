@@ -1,0 +1,9 @@
+card_id,threshold,ROBUST_CLEAR,BALL_OVERLAP,INDETERMINATE,aabb_clear,polynomial_checks,nominal_clear_lost
+nominal,collision,111249,111,0,111234,126,0
+nominal,separation,110421,939,0,110399,961,0
+small,collision,111103,257,0,110991,369,146
+small,separation,110417,943,0,110387,973,4
+medium,collision,110775,585,0,110643,717,474
+medium,separation,110390,970,0,110337,1023,31
+large,collision,110370,990,0,110290,1070,879
+large,separation,109788,1572,0,109635,1725,633

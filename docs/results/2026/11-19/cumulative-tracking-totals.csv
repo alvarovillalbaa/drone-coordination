@@ -1,0 +1,17 @@
+domain,card,threshold,slots,pair_intervals,clear,overlap,indeterminate,local_clear_lost,slots_with_overlap,whole_time_histories
+local,nominal,collision,96,111360,111249,111,0,0,7,0
+local,nominal,separation,96,111360,110421,939,0,0,16,0
+local,small,collision,96,111360,111103,257,0,0,8,0
+local,small,separation,96,111360,110417,943,0,0,17,0
+local,medium,collision,96,111360,110775,585,0,0,13,0
+local,medium,separation,96,111360,110390,970,0,0,20,0
+local,large,collision,96,111360,110370,990,0,0,21,0
+local,large,separation,96,111360,109788,1572,0,0,27,0
+cumulative,nominal,collision,96,111360,111249,111,0,0,7,7
+cumulative,nominal,separation,96,111360,110421,939,0,0,16,16
+cumulative,small,collision,96,111360,20410,90950,0,90693,96,96
+cumulative,small,separation,96,111360,19499,91861,0,90918,96,96
+cumulative,medium,collision,96,111360,12442,98918,0,98333,96,96
+cumulative,medium,separation,96,111360,11959,99401,0,98431,96,96
+cumulative,large,collision,96,111360,8171,103189,0,102199,96,96
+cumulative,large,separation,96,111360,7922,103438,0,101866,96,96
