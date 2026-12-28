@@ -1,0 +1,27 @@
+{
+  "version": "ae04/incoming-travel/1.0.0",
+  "question": "Does a necessary incoming-travel scheduling bound close exposed count gaps in the unchanged fixed-route serial-service class?",
+  "registration": "Before first complete new cohort calculation;all old inputs/outcomes and both7..8gaps already exposed. No independent or confirmatory cohort.",
+  "source_scenarios": 24,
+  "source_tasks": 120,
+  "count_roles": 48,
+  "grid_spacings_m": ["8", "4"],
+  "maximum_endpoint_ticks": 512,
+  "maximum_new_evidence_bytes": 8388608,
+  "model": "Exactly task-cardinality-v1/task-service-v1:one moving vehicle,service-only canonical direct/BFSroutes,rest-to-rest C1cubic legs,quarter-second leg times,source payloads/releases/dwell/finish deadlines,cutoff and all-active hover/motion energy. No new paths,parking,parallel service or changed scientific coefficient.",
+  "endpoint_lemma": "A leg displacement length L and duration T satisfies T>=3L/(2V) and T>=sqrt(6L/A). For any concatenation of such rest-to-rest legs,triangle inequality and sum(sqrt(Li))>=sqrt(sum(Li)) imply the same necessary inequalities for total duration and endpoint displacement. Total duration is a quarter multiple. The least integer k with36*d2<=V^2*k^2 and9216*d2<=A^2*k^4 is a necessary endpoint tick lower bound,not generally a feasible routed duration.",
+  "origins": "For task j,the moving vehicle starts at its initial site or a different already-served task site. Relax to all initial sites of payload-compatible vehicles and every other source task site,including future/unreachable/incompatible predecessor sites. This is a superset. Exclude j itself unless another literal origin has the same coordinates. Take the least endpoint bound over the complete origin set. No compatible vehicle means that task cannot be selected.",
+  "scheduling_relaxation": "Every selected service consumes at least incoming lower time plus source dwell. The source class starts travel no earlier than task release. Forward exact subset scheduling therefore uses finish=max(previous_finish,release)+processing_lower under source deadline and min(source cutoff,all-vehicle hover-only energy horizons). Ignore future motion energy,geometry,reservations and predecessor/assignment consistency. Earlier relaxed finish dominates later finish. Max feasible subset cardinality is a necessary count upper,not an attaining route.",
+  "combined_result": "Retain every parent48row and attaining witness by exact identity. New upper is min(parent certified upper,new root travel-relaxation upper);lower is unchanged parent attained count. Contradiction is failure. Equality gives exact optimum only within the original fixed serial family. No new service sequence or parent-gap erasure.",
+  "audit": "Separate direct integer-square/fourth-root thresholds and backward last-job subset recurrence reconstruct every origin,job,subset and combined row. Reopen parent canonical proof in place and separately reconstruct all48selected witnesses/202services with accepted orientation-BFS/minimal-leg/polynomial-energy APIs. Do not import new primary study/bounds or parent primary planner. Earlier full upper proofs are hash-bound accepted evidence,not reexecuted new searches. Fraction,source/world construction,written derivation and accepted geometry APIs are shared.",
+  "unit_roles": {"time": "s", "position": "m", "distance_squared": "m2", "energy": "Wh", "task_count": "1"},
+  "limits": [
+    "Reused authored24scenarios/12maps/120tasks,48grid roles and prior192ideal reference roles are not new measurements or independent trials.",
+    "Only maximum task count in the accepted fixed-route all-active serial service class. No arbitrary-motion,parallel/parking/landing optimum or physical impossibility claim.",
+    "Offline full task/release knowledge remains. No fair online/native/learned-policy superiority or planning-latency claim.",
+    "The lower times are necessary end-to-end inequalities. Relaxed schedules and origin minima do not define jointly feasible vehicle assignments,routes or energies.",
+    "Old witnesses and upper certificates are reused. Selected routes,times,dwell and all-fleet energy are independently read back;the complete earlier upper search is not reexecuted.",
+    "No physical sensing,wind,tracking,actuation,fault recovery,landing or energy calibration. No hardware,operating authority,publication,installation,new source body or recovered-laptop merge. Source export/fresh installation remain storage-gated."
+  ],
+  "failure_policy": "Exclusive first study/audit outcomes. Preserve all48roles,old7..8gaps,failures and source bytes. Scientific changes after freeze require a successor and deviation;never overwrite a failed first capture."
+}

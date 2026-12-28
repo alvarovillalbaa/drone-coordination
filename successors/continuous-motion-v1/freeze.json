@@ -1,0 +1,21 @@
+{
+  "frozen_at": "2026-11-16T20:27:33.855555+00:00",
+  "inputs": {
+    "experiments/main-v1/allocators.json": "014d4271cc6b95ea01ebc2e9974f2a4c0747f075ff609baf3d7b05641131366f",
+    "experiments/main-v1/cases.json.gz": "8bd3cb10512f8984b8cb415afe3f0306e615abbf5cc2dbb1795386dc3082423b",
+    "experiments/main-v1/freeze.json": "983823c73f113c6877f89bac288f590460f9f384ceff4913a86671ef227c2879",
+    "experiments/main-v1/protocol.json": "565ec69c67eaaf6ac5a5f115b304f42c14d2a3becdaa614668abd2ea18ae21a9",
+    "experiments/replay-v2.json": "27e81e58529c825130031a6dff1b0bc8351992cb668fa8160dacce4486bff7b6",
+    "results/main-v1/receipt.json": "87f5db631c1a974e40f6ba5251494ccad41501aafab11a5d988148f21a386ca2",
+    "results/main-v1/runs.json.gz": "687ea16d431b5a00b70634063c8d805b2c19f0d1e651d17e1c089feaa85d0489",
+    "results/main-v1/timings.json": "41b21cf9ac6d4717f584479d0fb813fd0c6894331f947a4ccd4b93d662b195f2"
+  },
+  "source": {
+    "successors/continuous-motion-v1/protocol.json": "9f8da8f652b1eb30ae80b3d0349cd5fb7ff992c71bed3ecbcfe79d86242fa33f",
+    "successors/continuous-motion-v1/scripts/audit_study.py": "ac31441d71dcf9fa45bcbadf76462b5f218cfba5ff50f2dc36e83991d4ad30c7",
+    "successors/continuous-motion-v1/src/continuous_motion.py": "7d24771379915ff99b095647dab3f651a359ad6a3ce98c6fefc152af0add9391",
+    "successors/continuous-motion-v1/tests/test_audit_study.py": "ed08746fb0dadfb4ebce1a994139b295db75b93bb930590a037f92a3564ddc86",
+    "successors/continuous-motion-v1/tests/test_continuous_motion.py": "201b2309a482dcc72d82be9d2251bb74d17efdb23e30aebbba095c609659f02a"
+  },
+  "version": "ae04-continuous-motion/1.0.0"
+}

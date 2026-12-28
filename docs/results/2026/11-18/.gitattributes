@@ -1,0 +1,3 @@
+# Historical CSV files have byte-bound CRLF digests.
+/tracking-tube-slots.csv -text
+/tracking-tube-totals.csv -text

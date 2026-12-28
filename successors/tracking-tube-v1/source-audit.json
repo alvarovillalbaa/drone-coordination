@@ -1,0 +1,15 @@
+{
+  "version": "ae04/tracking-tube-source-audit/1.0.0",
+  "accessed_on": "2026-11-18",
+  "primary_context": {
+    "url": "https://arxiv.org/abs/1909.12498v3",
+    "title": "The Convex Geometry of Integrator Reach Sets",
+    "authors": ["Shadi Haddad", "Abhishek Halder"],
+    "content_read": "Official arXiv title, authors, version history and abstract only.",
+    "use": "General context that bounded-input integrator reach sets are studied. Our additive error bound is derived directly by double integration.",
+    "full_text_read_or_formula_imported": false
+  },
+  "data": "Previously frozen authored T2 AE-04 scenarios, latency tapes and nominal continuous-motion trace hashes. No new physical data or external package.",
+  "physical_error_bound_coverage": false,
+  "new_independent_validation_population": false
+}

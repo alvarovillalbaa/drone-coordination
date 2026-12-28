@@ -1,0 +1,33 @@
+{
+  "version":"ae04/cubic-reference/1.0.0",
+  "question":"Can a declared offline C1 cubic reference through all unchanged native position knots respect the numerical ground-speed/acceleration caps,and what uniform time dilation is sufficient?",
+  "scheduled_slots":96,
+  "expected_vehicle_histories":480,
+  "expected_cubic_segments":38400,
+  "source":"Original24acceleration cases and four methods with exact original planning-latency tapes;replay every assignment/outcome/frame and compare the accepted complete trace hashes. Exposed source outcomes are controls,not new observations.",
+  "knot_rule":"All81position knots per vehicle are exact source binary64 coordinates. Initial/final derivatives are zero. At an internal knot use the mean of the two one-sided ground-velocity derivatives only if both neighboring intervals are active;otherwise use zero. A stopped source interval therefore remains exactly constant. This uses future source intervals and is an offline reference construction,not a causal controller or policy replay.",
+  "interpolant":"Unique cubic Hermite connector at fixed source dt with endpoint positions and selected derivatives. C1 joins and rest endpoints are exact;acceleration is piecewise affine and bounded almost everywhere,with one-sided endpoint limits. Acceleration/jerk continuity is not required. No physical rotor,tracking or saturation claim.",
+  "caps":"Apply the source numerical speed_m_s and accel_m_s2 values to the entire constructed ground-space reference as a new explicit diagnostic. The old source speed cap concerned stored commanded/air-relative velocity;this does not retroactively change its semantics or admit physical ground limits.",
+  "primary":"For each480vehicle history,cover every squared-speed quartic on every unit step by exact rational Bernstein/de Casteljau cells. Lower bounds are attained rational point values. Affine-acceleration squared norm has its exact maximum at a step endpoint. Retain all covers,witnesses,peaks,source join/closure diagnostics and per-history statuses.",
+  "speed_squared_relative_width":"1/100000000",
+  "speed_squared_absolute_width":"1/10000000000",
+  "maximum_depth":48,
+  "maximum_refinements_per_vehicle":20000,
+  "audit_root_width_bits":80,
+  "dilation":"Uniform slowing lambda>=1 preserves the constructed geometric curve:velocity scales1/lambda and acceleration1/lambda^2. Thus lambda^4=max(1,q_v^2/Vcap^4,q_a/Acap^2). Enclose each minimal lambda by dyadic fourth roots with64bits;verify the rational upper choice directly. One common fleet factor is the max of its vehicle factors. Target lambda relative interval width<=1ppm.",
+  "independent_audit":"Shared original replay,finite source curve reconstruction and the written knot rule are explicit. Reconstruct each cubic via an independent exact linear solve and reconstruct squared speed from five point samples. Independently prove every upper bound by a quadratic-vector convex hull or pinned immutable Sturm critical-root isolation with rational interval evaluation. Check the lower point,all joins/stopped segments,cover partition and each quartic scaling inequality without importing the primary kernel. The old Sturm backend is reused proof code,not a new independent implementation.",
+  "stopping":"All96slots,480histories,38400segments retained. Exclusive first writes;preserve failures and unresolved comparisons. No case exclusion,knot/gain/rate tuning or code change after freeze without a successor/deviation.",
+  "phase_wall_seconds":2400,
+  "maximum_report_bytes":4194304,
+  "maximum_new_evidence_bytes":33554432,
+  "units":{"position":"m","velocity":"m/s","acceleration":"m/s2","time":"s","dilation":"1"},
+  "resource_scope":"Bounded in-place stdlib arithmetic and evidence;no installation,source-tree copy,build,worktree,DB,provider call or Storage Guard override.",
+  "limits":[
+    "New offline authored references on already exposed synthetic trajectories;not new independent missions,measurements or physical calibration.",
+    "A common uniform slowing is optimal only among uniform slowings of this fixed constructed curve. It is not a time-optimal trajectory or a minimum-acceleration interpolant.",
+    "Interior paths change. Original collision/obstacle/geofence,completion,service,energy and timing outcomes do not transfer. Global slowing changes deadlines,task arrival synchronization,latencies,wind time and the80s mission budget;the native mission is not rerun on the new curve.",
+    "No closed-loop tracking,actuator allocation,finite jerk,wind response,physical speed/acceleration coverage or flight qualification follows. Pair separation and geometry need separate checks.",
+    "Exact source endpoint closure and derivative jumps include binary64 effects;nonzero raw differences are not measured aircraft impulses or physical fault counts.",
+    "Local freeze follows exposure to prior results and is not external preregistration. No hardware,operating authority,publication or recovered-laptop merge. Source export/fresh installation remain storage-gated."
+  ]
+}

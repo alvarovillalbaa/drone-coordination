@@ -1,0 +1,6 @@
+{
+  "method": "Existing export function with its writer replaced by exact-byte comparison; original source and payload files unchanged.",
+  "original_envelopes_recomputed_and_compared_without_writes": 14,
+  "source_export_or_fresh_installation": false,
+  "status": "PASS"
+}

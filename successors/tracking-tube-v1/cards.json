@@ -1,0 +1,13 @@
+{
+  "schema_version": "ae04/tracking-tube-cards/1.0.0",
+  "evidence_class": "authored_T2_sensitivity",
+  "units": {"position": "m", "velocity": "m/s", "acceleration": "m/s2"},
+  "norm": "Euclidean per-vehicle discrepancy bounds, not componentwise bounds or statistical confidence radii",
+  "cards": [
+    {"id": "nominal", "position": "0", "velocity": "0", "acceleration": "0"},
+    {"id": "small", "position": "1/20", "velocity": "1/20", "acceleration": "1/10"},
+    {"id": "medium", "position": "1/4", "velocity": "1/10", "acceleration": "1/4"},
+    {"id": "large", "position": "1", "velocity": "1/5", "acceleration": "1/2"}
+  ],
+  "physical_coverage_verified": false
+}

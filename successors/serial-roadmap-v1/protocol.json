@@ -1,0 +1,33 @@
+{
+  "version":"ae04/serial-roadmap/1.0.0",
+  "question":"Can a finite conservative serial roadmap construct new C1 point references preserving every source start/final pose,while distinguishing incompatible endpoints from failure of that planning family?",
+  "source_slots":96,
+  "grid_spacings_m":["8","4"],
+  "scheduled_planning_rows":192,
+  "registration":"All native histories,parent geometry outcomes and the39/57endpoint intake are exposed before freeze. No untouched holdout or external preregistration. Retain all96slots at both resolutions,including every refusal.",
+  "inputs":"Replay original24acceleration cases and four methods under the frozen original planning-latency tapes. Source poses come from actual recomputed initial/final frames. Old geometry flags are comparison metadata,not planning inputs. Native final poses are required retrospective endpoints,not inferred task intent.",
+  "endpoint_gate":"All initial/final poses must lie in the inclusive source fence and outside closed source obstacles with native-rounded0.6padding. All initial/final pairs must have Euclidean distance>=source separation_m,which dominates collision_m. Any violating endpoint yields ENDPOINT_INFEASIBLE with every exact witness:it rules out any reference preserving those simultaneous endpoints under these model constraints.",
+  "roadmap":"Axis-aligned lattice anchored at source cell_m/2 and ending at size-cell_m/2,with spacings8/4m. Four-neighbor grid edges plus direct endpoint-to-endpoint and both endpoint-to-every-grid-vertex links. Endpoint duplicates of grid coordinates remain distinct vertex IDs. Edges must avoid closed rectangles and stay in the inclusive fence,using exact rational arithmetic.",
+  "coordination":"At most one vehicle moves at a time;each vehicle makes one complete start-to-final move and then holds its goal. A subset mask fixes every other vehicle at its start or goal. Reserve a closed square of halfwidth separation_m around each stationary vehicle. This conservatively excludes the Euclidean disk and can refuse otherwise feasible joint paths. No temporary parking or simultaneous motion.",
+  "search":"Lexicographic depth-first search of monotone subset masks with memoized failed states. For a candidate move,try the direct edge,then breadth-first reachability on the stated roadmap. Positive plans retain their chosen order/paths only and claim no global optimality. NO_SERIAL_ROADMAP retains a closed set of failed masks and every attempted move's reachable path or blocked-endpoint/closed-vertex-cut certificate. This is family infeasibility,not continuous-space or physical impossibility.",
+  "timing":"Every nonzero straight leg uses p(u)=a+(b-a)(3u^2-2u^3),with rest at both endpoints. Choose the smallest positive quarter-second tick countk satisfying(9/4)*distance_squared<=Vcap^2*(k/4)^2 and36*distance_squared<=Acap^2*(k/4)^4. All legs are serialized;zero-length graph edges consume no time. Hold final poses until max(arrival_time,source80s). Report the source-horizon comparison separately from route existence;do not prune search by time.",
+  "maximum_vertices":128,
+  "maximum_route_queries":1024,
+  "maximum_leg_ticks":512,
+  "phase_wall_seconds":2400,
+  "maximum_report_bytes":4194304,
+  "maximum_new_evidence_bytes":33554432,
+  "independent_audit":"No planner import. Reconstruct grid and adjacency separately. Verify closed segment/rectangle intersections by orientation tests,not primary parameter clipping. Independently check Euclidean segment-to-stationary-point minima. Verify every endpoint refusal,positive path and complete failed-mask/cut certificate. Check exact analytic speed/acceleration and minimal integer tick inequalities,source/final equality,C1rest joins and complete timing. Original replay/source adapter,written family and serialized record format are shared;no formal proof assistant.",
+  "nesting":"Every coarse grid edge can be subdivided into fine edges and endpoint links remain,so coarse route existence implies fine existence under this family. Check this for every source slot. Durations need not improve:the fine witness may stop at more vertices and search does not optimize time.",
+  "stopping":"All192planning rows,all failure witnesses and horizon failures remain. Exclusive first writes preserve complete prior rows and the current slot on exceptions. No postcapture threshold,goal,grid,order,budget or source change without a successor/deviation.",
+  "units":{"position":"m","speed":"m/s","acceleration":"m/s2","time":"s"},
+  "resource_scope":"Existing stdlib runtimes,bounded in-place evidence;no installation,source-tree export,worktree,DB,provider call or Storage Guard override.",
+  "limits":[
+    "Retrospective offline endpoint reference planning,not native task allocation,mission replay,causal policy evaluation or physical flight.",
+    "Only start/final poses are preserved. Intermediate visits,dwell,task intent/deadlines,energy,communication,wind,fault/landing chronology and native scores do not transfer. All source misses remain in old evidence.",
+    "Closed square reservations and a fixed finite lattice/one-move serialization are conservative restrictions. A family refusal is not global infeasibility;temporary parking or simultaneous paths may work.",
+    "Cubic legs are C1with bounded one-sided acceleration,not finite jerk or identified actuator/attitude dynamics. Source numerical ground-reference caps/body padding are not calibrated physical ratings or error coverage.",
+    "Endpoint certificates and reference witnesses qualify only the declared exact finite-coefficient point model. No new independent maps,measurements,hardware,operating authority,publication or recovered-laptop merge.",
+    "Source export/fresh installation stay storage-gated. Parent outcomes,negative learned-policy findings and failures remain immutable."
+  ]
+}

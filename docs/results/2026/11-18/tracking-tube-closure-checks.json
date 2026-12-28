@@ -1,0 +1,18 @@
+{
+  "checks": [
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": ""
+    }
+  ],
+  "frozen_and_transitive_source_closure_reopened": true,
+  "new_text_files_checked": 39,
+  "prior_owner_non_navigation_sha256_bytes_mtime_preserved": 98,
+  "status": "PASS"
+}

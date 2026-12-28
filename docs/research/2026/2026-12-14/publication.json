@@ -1,0 +1,248 @@
+{
+  "scope": "Local source comparison. No assertion of physical validation or a complete independent historical replay.",
+  "remote_base": "af55f7439b70c8be5b831e4ff9e5b488134570f6",
+  "local_parent": "cfa6d3fc010ef6c8fecba2e6395740c6549ed40a",
+  "review": "Retain authored methods, protocols and evidence. External source bodies require documented reuse. Exclude machine-specific content. Keep failed attempts. Original frozen receipts remain at their historical paths.",
+  "omissions": {
+    "docs/results/2026/11-18/tracking-tube-analysis-checks.json": {
+      "sha256": "b2306ae27f324445014fe66d7e0981c3275cbee5935e18c6304f5a0ba6d6e1a7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/tracking-tube-development-checks.json": {
+      "sha256": "940262a19b4969b278c28149083bd4bc3866077354c1426d44fba890f0d26a3e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/tracking-tube-first-audit-command.json": {
+      "sha256": "45b1fff6f4a4a5394d3c73b44ec2ba40c6338abd1fb58245fd198b8ba0f0caf2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/tracking-tube-first-capture-command.json": {
+      "sha256": "ea781dfc4db3673c75692fb1038247c88fe7897788c4e21a8dd27b9d3dfe00be",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/tracking-tube-native-checks.json": {
+      "sha256": "b5c71daaf81b7f56db9aa870a27ab4bc52c881e37b348dcd07471522b8adb11f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/tracking-tube-replay-python312.json": {
+      "sha256": "d170958dee174d2ac3dcebb3cf21cdf3ed3d64efbc5a4cbd55a30bcf6b2fd08e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cubic-geometry-development.json": {
+      "sha256": "501045f131182603bdd13e35ac011430918e21a550e47f8b0385bfee6b7313f1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cubic-geometry-first.json": {
+      "sha256": "066d0af4f6a2763596df2b8607c16bccc21a0b6c94ea68883105f414146d45a7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cubic-geometry-native.json": {
+      "sha256": "6d2d3ec80fb93d61086076630ebc68eb9faca916585eecd853cd9c56d3cb3e62",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cubic-geometry-python311.json": {
+      "sha256": "a48af6f4358b214552a57d4d768fe74c9c149c05c3ccc169e95a637c1d37e08a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cubic-geometry-python312.json": {
+      "sha256": "9c02a681f8ddba130691654aa542fac03627ca94b7b869be8d49693e5b502103",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cubic-geometry-readbacks.json": {
+      "sha256": "4f912e197c1e73dd409951ccadb79b67b338ba7216e0d00632d736d8f7783457",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cubic-geometry-verification.json": {
+      "sha256": "804d77e58d5676d289f8ef8b6090b15e09726af7f5d83c1b4dd87b76ebce89a6",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cubic-reference-development-v2.json": {
+      "sha256": "3c8f06366cb181de0820fa275d81775357896f9b685e6f74e9db163ffef143d7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cubic-reference-development.json": {
+      "sha256": "842778dabf880ac84bcb0825cc0677965dc6499f02b357a1aaee54a79602d90e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cubic-reference-first.json": {
+      "sha256": "15b0f89e967cdec733477124d947ec90754f0a1ff8b6fe5cec89ee65f37b997d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cubic-reference-native.json": {
+      "sha256": "26e985605162b661a94aa7f0e9fb975406eaff5d931475b676ef01f5ae6aaaac",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cubic-reference-python311.json": {
+      "sha256": "65a8193fbb5af514a98b3b1e4d5751280f73781b59a8620a41d2d1290bcd2869",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cubic-reference-python312.json": {
+      "sha256": "bdc8d79e8d4134a111f9b2d8ac34652f3b92197a20a5d07d41e4f1e144171eeb",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cubic-reference-readbacks.json": {
+      "sha256": "848e1325a72202f097f82e1626cbe787aa86fabdde649c3d27f96fec105df99a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cubic-reference-verification.json": {
+      "sha256": "2c8c1b8dc5327072aa74cd7152b7ba6078d63ce9f8c83328716ffe1c94bec3d7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cumulative-tracking-development-controls.json": {
+      "sha256": "31aceaab7bb33389294148829becfb11bca6b8972b4027f653928540773e99cb",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cumulative-tracking-first-phases.json": {
+      "sha256": "edf09a52b3ea00115002cbea31ee9b93fb32963235d1323c9c0ebd30e60113cd",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cumulative-tracking-native-baseline.json": {
+      "sha256": "3a5a8f08edf1981f8d4f00db17ab57a9018b7d74d28d0d37e8e03ae54bfa6fe4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cumulative-tracking-replay-python311.json": {
+      "sha256": "656683a2ded81cda6b2fc229b5542399cc0ec713309d653a0460bbae31ae4d43",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cumulative-tracking-replay-python312.json": {
+      "sha256": "312c036b6a224f5403a2416d02c71d434623c41795418a9dba68724a2bfd4faa",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cumulative-tracking-runtime-readbacks.json": {
+      "sha256": "070c796ffb373d4df273952fa307b7b1e6189194f54345e1c3aaa5c61f2ee7c4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/serial-roadmap-development.json": {
+      "sha256": "508eb85587fc632d89b9ac4448da08a7da9d3a574ba890b4a57804f19e0f5d9a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/serial-roadmap-first.json": {
+      "sha256": "b42a2544d6ceadbf0bdba9b7dc7a98f9721fc5ba7fbb3fb44763dbeb78b28aa1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/serial-roadmap-native.json": {
+      "sha256": "f2a2c0e7cf4db4e6f2f794b1980cc560e0650d6ba13a273f150873e59cbb1df1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/serial-roadmap-python311.json": {
+      "sha256": "8b06a9f7fbe315e0e74d459369c1e44d9637c77cffef71be0adf96ca5f14a4dc",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/serial-roadmap-python312.json": {
+      "sha256": "120dd9a0676ca1184bf1dff5cf7c60f8e01252cecfdd69efc154677769c54143",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/serial-roadmap-readbacks.json": {
+      "sha256": "7e21ff143b0e42a4382fee03c59f73a5af184c3c66599ab5b345b8acc9938770",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/serial-roadmap-verification.json": {
+      "sha256": "2a8ead3154724511a83614d5e78a679b3531085c3a15c001d4fd8da7b10fa972",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/task-service-development.json": {
+      "sha256": "cea4fcbf00a260ef16409a82a6bab069f2d2dea334d472d9bf49f7e1fbf82e42",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/task-service-first.json": {
+      "sha256": "e7ecdbfe90eadb0735118c0601ccf6f4d773c1000e8a7b41e6cc76d0807c6c78",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/task-service-native.json": {
+      "sha256": "6ce4221ce17d8edba9026c5d18851866e32bca097e8df0a9c33cb3010a31be3e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/task-service-python311.json": {
+      "sha256": "c28a02b580c7fb8c43ce814a169237f785b93569c492159767776c1c1d85c19b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/task-service-python312.json": {
+      "sha256": "479b1339a2ede96d42901ab967889a7d103843ebed86366b91a5053a910bb209",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/task-service-readbacks.json": {
+      "sha256": "23c5378b57ae6d945f236e3d6d87160e6747423fe826feb5605638ac7bdcbddf",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/task-service-verification.json": {
+      "sha256": "0d0d1225f312ab33ff99605d87ed549e9b249705e24cefbe712425a407be7981",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/task-cardinality-development.json": {
+      "sha256": "90249729179daaa94436f02234333d5e8271af1f75f921bf68815f72d342c02f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/task-cardinality-first.json": {
+      "sha256": "66a394133934fa040edae194ee96bddcc5d2fa065642d79698061b72ac15bf8c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/task-cardinality-native.json": {
+      "sha256": "3e74f6fc6b42cd9fee9a4c7b87b8ff2322db6bf8d34a984d21d74a1348ee65fd",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/task-cardinality-python311.json": {
+      "sha256": "d34c1ccddcfb614cfb88ba7266ebee424935a28cb7401f4e3e9771434ced6bb5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/task-cardinality-python312.json": {
+      "sha256": "f1d5d18535668931347148e92d24a1a9548550c72600e67a4547c58da0c79d2e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/task-cardinality-readbacks.json": {
+      "sha256": "35a376b29e54039f7545dd936fa41192440f79c091361b4991d51c61599a5dec",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/task-cardinality-verification.json": {
+      "sha256": "4d5b45247a96a3b5ee406032486fd6f2145780bc1089e70a012101efc12036fe",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/incoming-travel-development-02.json": {
+      "sha256": "6bfab0fb363eca8bcc377fcc79ee8beac271960f2fe7af0858ad35dfe010c0e6",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/incoming-travel-exact-readback.json": {
+      "sha256": "9c8022cf7521b49c16c41fc1eecc604e7430114fbc69119039697c71cac11030",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/incoming-travel-first.json": {
+      "sha256": "44887b0e5d82c40f73dcdb9a80085611350618f65685f13386ce13b1483729b6",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/incoming-travel-native.json": {
+      "sha256": "cd703b18240c0444980c97a7d974c4657b3bf8a0972c65dcbe3a989a4316b4da",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/incoming-travel-python311.json": {
+      "sha256": "ebb38cee70c417a20887f3bf426848e362c52afa6ef4581cac386cb7187f682e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/incoming-travel-python312.json": {
+      "sha256": "1c166e261e39f1ed564f506179ad45829c8a50fde79ffbcbf93fd7b797777f06",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/incoming-travel-readbacks.json": {
+      "sha256": "edffc4970b5b56d7325538124e4c2111737cbd802888ee3bb0fc00e5ba21d6ae",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/incoming-travel-supporting.json": {
+      "sha256": "b71ba8980212a03c44524483cf1768871a08f56c34e57f5143b9f0c4984f9cd7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/incoming-travel-verification.json": {
+      "sha256": "6700832766514fd16ab18d300ff47da8d7a65d1257a631ad4bd3c34e4859eef1",
+      "reason": "host or secret pattern"
+    },
+    "successors/continuous-motion-v1/results.json.gz": {
+      "sha256": "728d09a68ed5a9725f96af793760173ac9ad193f4202ae8e03e5b5e7480b199c",
+      "reason": "source material"
+    },
+    "successors/continuous-motion-v1/verification.json": {
+      "sha256": "a874fcbd6978336db2c90c50f1e15e06d20c7e0818b6a735cd29f45c661df6a7",
+      "reason": "host or secret pattern"
+    },
+    "successors/tracking-tube-v1/development.json": {
+      "sha256": "24a2016daebfecc883d460fa42ab71b78eb462b294cac5ade18c65d3766d3205",
+      "reason": "host or secret pattern"
+    }
+  }
+}

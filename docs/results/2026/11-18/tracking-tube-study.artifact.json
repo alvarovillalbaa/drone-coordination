@@ -1,0 +1,38 @@
+{
+  "artifact_id": "ae04-tracking-tube-study",
+  "artifact_type": "ContinuousTrackingBallStudy",
+  "evidence_class": "derived",
+  "limitations": [
+    "Authored T2 sensitivity bounds on the same 96 slots and 12 exposed maps; no new observation, independent map or policy change.",
+    "ROBUST_CLEAR is conditional on the declared additive error balls and exact nominal coefficient model. BALL_OVERLAP is loss of that guarantee, not a new observed collision or physically feasible aircraft perturbation.",
+    "Local error reanchoring at each 1 s tick is an assumption, not verified sensor updates, packet age or physical uncertainty coverage.",
+    "Nominal source replay and model derivation are shared; separate convolution, rational witnesses and Sturm minima check arithmetic, not aircraft validity.",
+    "No physical deployment, flight qualification, source export, fresh installation, publication or recovered-laptop merge. FND validates structure and local integrity only."
+  ],
+  "payload_path": "successors/tracking-tube-v1/results/study.json",
+  "payload_schema": "urn:ae04:tracking-tube:study:1.0.0",
+  "payload_sha256": "9eb82528f3cb973e151f29ffe6aaf5f335546a50ae19810a79f6f6410024e5dd",
+  "producer_version": "1.0.0",
+  "project_id": "AE-04",
+  "provenance": {
+    "created_at": "2026-11-18T17:08:50.939083+00:00",
+    "parent_artifact_ids": [
+      "ae04-traces",
+      "ae04-tracking-tube-cards"
+    ],
+    "producer_revision": "sha256:44fa6762172f61d5d29c02d3bbe1207dc3c20fbcba001897963220e82b08efec",
+    "source_refs": [
+      "urn:sha256:bd336e0365fd789097c8377cd136d8e2581ffebfc495a2acabb9f910e34133ba",
+      "docs/model.md",
+      "successors/tracking-tube-v1/reference.md"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "acceleration": "m/s2",
+    "position": "m ENU",
+    "squared_margin": "m2",
+    "time": "s",
+    "velocity": "m/s"
+  }
+}

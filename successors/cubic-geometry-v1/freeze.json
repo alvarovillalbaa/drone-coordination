@@ -1,0 +1,21 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "d0a526626c7839e42e21ef945b0ae4ae0194a60081c2aa501a342aef2a80665e",
+    "audit_capture.py": "83ff37cd51921f6191c546aba29dfb092f4209d1f40958fdc895e3256efc50fa",
+    "capture.py": "3480b413f44e56028a109dee23faf2c79df2f3a3c907b56a5baf9773617e35d3",
+    "decision_codec.py": "2ababfbccf997f0135be41f7518daf3e2a11c0efb693d9aee5851bef5de6e827",
+    "geometry_kernel.py": "182fd884a2696d640e33c09b876ddb819c8612305a90b811f6bb81699b0aa14f",
+    "independent.py": "d571bde36e99eeb42af68b3ec1a702d4dc5f727488450096e5316ad54bd63a52",
+    "input_tree.py": "0ad3b9c8cb3399c9ea9243d3fc27b562f8fcfcd1427540a17edd6fb72ad9fc3b",
+    "ledger.py": "a82959df40e73c3daf3ea73963726297fd1a2bef2d90cd8b9ef60b50b0a3ad32",
+    "protocol.json": "565df23ca27815afc3c1f22ed4c4b3b7f784b825664ed4d485be63f6365578ec",
+    "reference.md": "b7a5b715843409e377de3c414bf55a48f91ed53dc371bd0e496aa70c6ead793f",
+    "source-binding.json": "bc23418e309ad6474b21796fddac4eb93008047f7c500976ae7d989fa970533d",
+    "tests/unit/test_geometry.py": "f525949b7da06924dbdd7f19f9a6f9eab735783320000647aa0ea89305a5624b"
+  },
+  "recorded_at": "2026-11-19T18:20:17.304118+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "ae04/cubic-geometry/1.0.0"
+}

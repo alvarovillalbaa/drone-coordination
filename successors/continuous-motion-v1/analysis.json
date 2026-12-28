@@ -1,0 +1,66 @@
+{
+  "analytic_reproduction": {
+    "analytic_strict_half_m_duration_s": 0.4550898605622274,
+    "continuous": {
+      "minimum_distance_m_lower": 0.0,
+      "minimum_distance_m_upper": 0.0,
+      "thresholds": {
+        "collision": {
+          "duration_s_lower": 0.45508986056120193,
+          "duration_s_upper": 0.4550898605630209,
+          "status": "violation"
+        }
+      }
+    },
+    "original_chord_minimum_m": 1.0
+  },
+  "attempted_slots": 96,
+  "completed_slots": 96,
+  "conservatively_pruned_pair_intervals": 104976,
+  "failed_slots": 0,
+  "frames_checked": 7680,
+  "freeze_sha256": "11293e68423902df66da9f5f381b5995f73dd97d188ac36dd025c39d1f9dca06",
+  "fresh_timing_replication": false,
+  "largest_absolute_chord_minimum_difference": {
+    "absolute_difference_m": 0.14190266095486592,
+    "arm": "auction",
+    "chord_minimum_m": 17.254158842742253,
+    "continuous_minimum_m_lower": 17.112256181787036,
+    "continuous_minimum_m_upper": 17.112256181787387,
+    "scenario_id": "map-1009-n2-p1-acceleration"
+  },
+  "maximum_endpoint_closure_residual_m": 7.363901155521546e-15,
+  "new_independent_maps": 0,
+  "original_comparison": "Discrete exact; common.compare float tolerance2e-11*(1+max(abs(a),abs(b)))",
+  "original_latency_samples_consumed": 960,
+  "original_map_seeds": 12,
+  "original_retained_frames_compared": 640,
+  "pair_intervals_checked": 111360,
+  "physical_validation": false,
+  "polynomial_pair_intervals": 6384,
+  "results_sha256": "728d09a68ed5a9725f96af793760173ac9ad193f4202ae8e03e5b5e7480b199c",
+  "scheduled_slots": 96,
+  "status": "PASS",
+  "thresholds": {
+    "collision": {
+      "chord_only_pair_intervals": 0,
+      "curved_only_definite_pair_intervals": 0,
+      "definite_violation_pair_intervals": 111,
+      "duration_pair_s_lower": 107.23527779813685,
+      "duration_pair_s_upper": 107.23527779814594,
+      "indeterminate_pair_intervals": 0,
+      "original_chord_violation_pair_intervals": 111
+    },
+    "separation": {
+      "chord_only_pair_intervals": 0,
+      "curved_only_definite_pair_intervals": 0,
+      "definite_violation_pair_intervals": 939,
+      "duration_pair_s_lower": 920.201518580112,
+      "duration_pair_s_upper": 920.2015185801502,
+      "indeterminate_pair_intervals": 0,
+      "original_chord_violation_pair_intervals": 939
+    }
+  },
+  "vehicle_intervals_checked": 38400,
+  "version": "ae04-continuous-motion/1.0.0"
+}
