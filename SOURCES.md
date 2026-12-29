@@ -2,7 +2,7 @@
 
 Last updated: 2026-11-04
 
-The ZIP snapshot owns research intent and acceptance. Files beside this register
+The ZIP snapshot owns research intent and acceptance. Files under [docs/sources/](docs/sources/)
 are exact extracted bytes from `eng-research-specs-2026-10-28.zip`; the Notion
 source was not independently retrieved. Mission, power, communication and noise
 coefficients are authored synthetic T2 assumptions, with no empirical provenance.
@@ -25,3 +25,16 @@ Method references do not validate authored vehicle coefficients or prove flight
 applicability. All research exchanges are versioned files; no sibling import is
 required at runtime. AE-01/EN-02 cards and FND-02 providers are optional and are
 not claimed as tested integrations here.
+
+
+## Study inputs
+
+The [original specification](docs/sources/AE-04-drone-coordination.md) records the proposed scope. Use the [current research unit](docs/research/drone-coordination/README.md) to distinguish proposed questions from measured outcomes.
+
+- [01-research-method.md](docs/sources/01-research-method.md)
+- [02-interface-contracts.md](docs/sources/02-interface-contracts.md)
+- [03-execution-plan.md](docs/sources/03-execution-plan.md)
+
+## Publication evidence
+
+The [publication review](docs/results/2026/12-14/publication.json) records the source comparison and its limits. The [portable records](docs/results/2026/12-14/portable/README.md) are derivatives for review. Keep the original inputs for replay. See the [additional provenance review](docs/results/2026/12-14/additional-review.md).

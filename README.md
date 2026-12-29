@@ -136,3 +136,5 @@ recomputes all 96 original acceleration slots under those same latency tapes and
 audits within-step quadratic separation. It preserves the original chord
 approximation and outcomes; its numerical bounds are conditional on the model,
 not aircraft measurement or safety evidence.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
