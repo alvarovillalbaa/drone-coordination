@@ -2,7 +2,7 @@
 
 Last updated: 2026-11-04
 
-The ZIP snapshot owns research intent and acceptance. Files under [docs/sources/](docs/sources/)
+The ZIP snapshot owns research intent and acceptance. Files under [docs/provenance/](docs/provenance/)
 are exact extracted bytes from `eng-research-specs-2026-10-28.zip`; the Notion
 source was not independently retrieved. Mission, power, communication and noise
 coefficients are authored synthetic T2 assumptions, with no empirical provenance.
@@ -29,12 +29,16 @@ not claimed as tested integrations here.
 
 ## Study inputs
 
-The [original specification](docs/sources/AE-04-drone-coordination.md) records the proposed scope. Use the [current research unit](docs/research/drone-coordination/README.md) to distinguish proposed questions from measured outcomes.
+The [original specification](docs/provenance/AE-04-drone-coordination.md) records the proposed scope. Use the [current research unit](docs/research/drone-coordination/README.md) to distinguish proposed questions from measured outcomes.
 
-- [01-research-method.md](docs/sources/01-research-method.md)
-- [02-interface-contracts.md](docs/sources/02-interface-contracts.md)
-- [03-execution-plan.md](docs/sources/03-execution-plan.md)
+- [01-research-method.md](docs/provenance/01-research-method.md)
+- [02-interface-contracts.md](docs/provenance/02-interface-contracts.md)
+- [03-execution-plan.md](docs/provenance/03-execution-plan.md)
 
 ## Publication evidence
 
 The [publication review](docs/results/2026/12-14/publication.json) records the source comparison and its limits. The [portable records](docs/results/2026/12-14/portable/README.md) are derivatives for review. Keep the original inputs for replay. See the [additional provenance review](docs/results/2026/12-14/additional-review.md).
+
+## Frozen evidence
+
+The [replay guide](docs/runbooks/frozen-replay.md) maps the original inputs to their current locations. Historical paths and hashes in receipts refer to the [published snapshot](https://github.com/alvarovillalbaa/drone-coordination/tree/bbe938b527020c2004768dd91122d61579a1edad).
