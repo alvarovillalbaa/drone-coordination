@@ -1,6 +1,6 @@
 # Civilian mapping coverage references
 
-- [Study definition](docs/provenance/AE-04-drone-coordination.md)
+- [Study definition](docs/sources/AE-04-drone-coordination.md)
 - [Research questions](docs/research/drone-coordination/README.md)
 - [docs/model.md](docs/model.md)
 - [docs/acceptance.md](docs/acceptance.md)

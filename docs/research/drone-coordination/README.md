@@ -7,7 +7,7 @@
 
 ## Hypotheses
 
-Working interpretation of the [study scope](../../../docs/provenance/AE-04-drone-coordination.md). A nominal completion count may conceal gaps in actual survey coverage.
+Working interpretation of the [study scope](../../../docs/sources/AE-04-drone-coordination.md). A nominal completion count may conceal gaps in actual survey coverage.
 
 ## Reasoning
 
