@@ -4,7 +4,7 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Aerospace
 <!-- project-family:end -->
 
-Use the [source register](SOURCES.md) for new work. The [replay guide](docs/runbooks/frozen-replay.md) identifies immutable inputs and explains how to recover the original publication.
+Use the [source register](SOURCES.md) for new work. Run `python3 -B successors/source-layout-v2/study.py replay` to check the [version 2 study](successors/source-layout-v2/README.md). Before running historical commands below, [stage the published layout](docs/runbooks/frozen-replay.md). Commands that need Git use the pinned revision in the guide.
 
 Last updated: 2026-11-21
 
@@ -110,7 +110,7 @@ git diff --check
 fixture; `--trace` includes per-step replay frames. Invalid inputs exit 2.
 The native Python APIs are `scenario()`, `allocate()`, `validate_plan()`, `run()`
 and `integrate()`. [Model and contract reference](docs/model.md) defines units,
-limits and fallback semantics. The [spec](docs/sources/AE-04-drone-coordination.md),
+limits and fallback semantics. The [spec](docs/provenance/AE-04-drone-coordination.md),
 [acceptance map](docs/acceptance.md), [thesis](reports/thesis.md) and
 [release status](docs/release-status.json) define the delivery boundary.
 
